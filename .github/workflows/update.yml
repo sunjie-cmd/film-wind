@@ -1,0 +1,59 @@
+name: 更新情报快照
+
+on:
+  schedule:
+    # UTC。+8 小时 = 北京时间 08:00 / 12:00 / 16:00 / 20:00
+    - cron: '0 0,4,8,12 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: snapshot-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 准备 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: 准备 Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: 采集并校验
+        run: |
+          set +e
+          python3 scripts/update.py 2>&1 | tee -a "$GITHUB_STEP_SUMMARY"
+          code=${PIPESTATUS[0]}
+          if [ "$code" = "2" ]; then
+            echo "::warning::数据校验不通过，已保留上一版快照，网站继续使用旧数据"
+            exit 2
+          fi
+          if [ "$code" != "0" ]; then
+            echo "::error::采集运行失败（退出码 $code），已保留上一版快照"
+            exit 1
+          fi
+
+      - name: 提交并上线
+        run: |
+          if git diff --quiet -- snapshot.json; then
+            echo "快照无变化，跳过提交"
+            exit 0
+          fi
+          git config user.name  "film-wind-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add snapshot.json
+          git commit -m "chore: 更新情报快照 $(TZ=Asia/Shanghai date '+%Y-%m-%d %H:%M')"
+          git push

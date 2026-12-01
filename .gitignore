@@ -1,0 +1,9 @@
+# 采集器的临时产物（真正的快照是仓库根目录的 snapshot.json）
+scripts/snapshot.json
+scripts/snapshot.json.tmp
+snapshot.prev.json
+
+# 系统垃圾
+.DS_Store
+__pycache__/
+*.pyc

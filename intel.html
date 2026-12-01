@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>影视风向情报台 · 阿婕的AI / OPC</title>
+<style>
+:root{
+  --paper:#f3f4ef; --card:#fbfbf7; --ink:#121a17; --muted:#52605a; --faint:#8f9c94;
+  --line:#d7dbd2; --line2:#b8c0b6; --chip:#e9ece4; --frost:#eef1ea;
+  --accent:#175a46; --accent-soft:#e6efe9; --blue:#2c4a57; --blue-soft:#e8eef0;
+  --green:#176b52; --amber:#6d6a45; --amber-soft:#f2efe2;
+  --red:#a82738; --red-soft:#f6e7e9;
+  --brick:#8f2d32; --gold:#b08a3e;
+  --frame:#46584f; --frame-text:#f1f1e8;
+  --serif:"Iowan Old Style","Baskerville","Times New Roman","Songti SC","STSong","Noto Serif CJK SC",Georgia,serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font:13.5px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  -webkit-font-smoothing:antialiased;letter-spacing:.01em}
+.rk,.heat,.delta,#dateLabel,.kpi b,.num{font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+a:hover{color:var(--accent)}
+button{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+input{font:inherit}
+.shell{max-width:1180px;margin:0 auto;padding:26px 22px 46px}
+
+/* brand + header */
+.brandbar{display:flex;align-items:center;gap:11px;flex-wrap:wrap;padding-bottom:13px;margin-bottom:18px;border-bottom:1px solid var(--line2)}
+.brandmark{font-size:17px;font-weight:800;letter-spacing:.1em;background:var(--ink);color:#fff;border-radius:2px;padding:5px 11px}
+.brandtag{font-size:12px;color:var(--muted)}
+.brandtag b{color:var(--ink);font-weight:700}
+.topbar{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.topbar h1{margin:0;font-size:22px;font-weight:750;letter-spacing:-.01em}
+.topbar .sub{margin:5px 0 0;font-size:12px;color:var(--muted)}
+.topbar .sub b{color:var(--ink);font-variant-numeric:tabular-nums}
+.top-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.datebar{display:flex;align-items:center;gap:5px;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:3px 5px;font-size:12.5px;font-weight:650}
+.datebar .arrow{width:25px;height:25px;border-radius:2px;color:var(--muted);font-size:15px;line-height:1}
+.datebar .arrow:hover:not(:disabled){background:var(--chip);color:var(--ink)}
+.datebar .arrow:disabled{opacity:.3;cursor:not-allowed}
+#dateLabel{font-variant-numeric:tabular-nums;min-width:86px;text-align:center}
+.ghost{font-size:12px;color:var(--muted);padding:7px 11px;border:1px solid var(--line);border-radius:2px;background:var(--card)}
+.ghost:hover{color:var(--ink);border-color:var(--line2)}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:11px;color:var(--green);font-weight:650}
+.live i{width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block}
+
+/* morning brief */
+.brief{margin-top:16px;background:var(--card);border:1px solid var(--line);border-left:2px solid var(--accent);border-radius:2px;padding:14px 16px}
+.brief-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}
+.brief-head h2{margin:0;font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+.brief-head span{font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums}
+.brief ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.brief li{font-size:12px;line-height:1.6;color:var(--muted);border-left:1px solid var(--line);padding-left:11px}
+.brief li:first-child{border-left:0;padding-left:0}
+.brief li b{display:block;font-size:10.5px;color:var(--accent);margin-bottom:2px;letter-spacing:.1em}
+
+/* kpi */
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:12px}
+.kpi{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--ink);border-radius:2px;padding:11px 13px}
+.kpi span{font-size:10.5px;color:var(--muted);letter-spacing:.08em}
+.kpi b{display:block;font-size:24px;line-height:1.25;font-weight:750;font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.kpi small{font-size:10.5px;color:var(--faint)}
+.kpi.alert b{color:var(--red)}
+
+/* toolbar */
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:20px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:4px;flex-wrap:wrap}
+.tab{font-size:12.5px;color:var(--muted);padding:7px 12px;border-radius:2px;font-weight:600}
+.tab:hover{background:var(--chip)}
+.tab.active{background:var(--ink);color:#fff}
+.searchbar{display:flex;align-items:center;gap:7px;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:0 11px;min-width:270px;flex:0 1 320px}
+.searchbar:focus-within{border-color:var(--accent)}
+.searchbar span{color:var(--faint);font-size:15px}
+.searchbar input{flex:1;min-width:0;border:0;outline:0;background:transparent;padding:9px 0;font-size:12.5px;color:var(--ink)}
+.searchbar input::placeholder{color:var(--faint)}
+.searchbar button{font-size:16px;color:var(--faint);padding:2px 4px}
+
+/* layout */
+.grid{display:grid;grid-template-columns:minmax(0,1fr) 286px;gap:20px;align-items:start}
+@media(max-width:940px){.grid{grid-template-columns:1fr}.brief ul{grid-template-columns:1fr;gap:8px}.brief li{border-left:0;padding-left:0}}
+.section{margin-bottom:22px}
+.section-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:9px}
+.section-head h2{margin:0;font-size:13px;font-weight:750;letter-spacing:.04em}
+.section-head .hint{font-size:11px;color:var(--faint)}
+
+/* cluster cards */
+.cluster{background:var(--card);border:1px solid var(--line);border-left:2px solid transparent;border-radius:2px;margin-bottom:8px;overflow:hidden;transition:border-color .15s,background .15s}
+.cluster:hover{border-color:var(--line2);border-left-color:var(--accent)}
+.cluster.open{border-left-color:var(--accent)}
+.crow{display:grid;grid-template-columns:26px minmax(0,1fr) 92px 22px;gap:10px;align-items:center;padding:12px 14px;cursor:pointer}
+.crow:hover{background:var(--chip)}
+.rk{font-size:11px;color:var(--faint);font-variant-numeric:tabular-nums;align-self:start;padding-top:3px}
+.cname{font-size:16.5px;font-weight:720;letter-spacing:-.01em;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.cname .sub{font-size:11.5px;font-weight:600;color:var(--muted)}
+.tags{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}
+.tag{font-size:10px;font-weight:700;line-height:1.3;padding:2px 6px;border-radius:2px;background:var(--chip);color:var(--muted)}
+.tag.hot{background:var(--accent-soft);color:var(--accent)}
+.tag.rise{background:var(--blue-soft);color:var(--blue)}
+.tag.warn{background:var(--red-soft);color:var(--red)}
+.tag.good{background:var(--accent-soft);color:var(--green)}
+.trendbox{text-align:right}
+.heat{font-size:19px;font-weight:750;font-variant-numeric:tabular-nums;line-height:1.1}
+.heat small{font-size:10px;color:var(--faint);font-weight:500}
+.delta{font-size:10.5px;font-weight:700;font-variant-numeric:tabular-nums}
+.up{color:var(--red)}.down{color:var(--green)}
+.spark{width:84px;height:22px;display:block;margin:2px 0 0 auto}
+.chev{color:var(--faint);font-size:12px;transition:transform .18s}
+.cluster.open .chev{transform:rotate(180deg);color:var(--ink)}
+.judgment{margin:0 14px 10px;padding:8px 10px;background:var(--amber-soft);border-left:2px solid var(--amber);border-radius:0;font-size:12px;line-height:1.6;color:#334e60}
+.judgment b{color:var(--accent)}
+.action{display:flex;align-items:center;gap:8px;margin:0 14px 12px;font-size:11.5px;color:var(--muted);flex-wrap:wrap}
+.action .abtn{font-size:11px;font-weight:700;color:var(--blue);background:var(--blue-soft);border-radius:2px;padding:3px 7px}
+.action .abtn.avoid{color:var(--red);background:var(--red-soft)}
+.detail{display:none;padding:0 14px 13px;border-top:1px dashed var(--line)}
+.cluster.open .detail{display:block}
+.src{display:grid;grid-template-columns:78px minmax(0,1fr);gap:9px;padding:9px 0;border-bottom:1px solid var(--line)}
+.src:last-child{border-bottom:0}
+.src .media{font-size:11px;font-weight:700;color:var(--ink);background:var(--paper);border:1px solid var(--line2);border-radius:0;padding:2px 6px;height:fit-content;text-align:center}
+.src .ttl{font-size:12.5px;font-weight:650;line-height:1.5}
+.src .ttl:hover{color:var(--accent)}
+.src .ttl::after{content:" ↗";font-size:10px;color:var(--faint)}
+.src .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;font-size:11px;color:var(--muted)}
+.src .row em{font-style:normal;color:var(--blue);background:var(--blue-soft);border-radius:2px;padding:1px 5px}
+.src .ev{margin-top:4px;font-size:11.5px;line-height:1.55;color:#3c5364;background:#eef2f6;border-radius:0;border-left:1px solid var(--line2);padding:4px 7px}
+
+/* generic card */
+.card{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:13px 14px;margin-bottom:9px}
+.card h3{margin:0;font-size:14px;font-weight:700;line-height:1.5}
+.card .meta{font-size:11px;color:var(--muted);margin-top:4px}
+
+/* timeline */
+.timeline{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:15px;margin-bottom:10px}
+.tl-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.tl-head h3{margin:0;font-size:15px;font-weight:720}
+.tl-head .stage{font-size:11px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:2px;padding:2px 7px}
+.tl-note{font-size:12px;color:var(--muted);margin:8px 0 12px}
+.stages{display:flex;align-items:center;gap:0;overflow-x:auto;padding-bottom:4px}
+.stage-node{position:relative;display:flex;flex-direction:column;align-items:center;gap:5px;min-width:66px;flex:0 0 auto}
+.stage-node::after{content:"";position:absolute;top:6px;left:50%;width:100%;height:1px;background:var(--line2);z-index:0}
+.stage-node:last-child::after{display:none}
+.stage-node i{position:relative;z-index:1;width:10px;height:10px;border-radius:0;background:var(--card);border:1px solid var(--line2);display:block;transform:rotate(45deg)}
+.stage-node.done i{background:var(--frame);border-color:var(--frame)}
+.stage-node.now i{background:var(--accent);border-color:var(--accent);box-shadow:0 0 0 4px var(--accent-soft)}
+.stage-node span{font-size:10.5px;color:var(--faint);white-space:nowrap}
+.stage-node.done span,.stage-node.now span{color:var(--ink);font-weight:650}
+
+/* table */
+.tbl{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden;font-size:12.5px}
+.tbl th{text-align:left;font-size:10.5px;color:var(--muted);font-weight:700;letter-spacing:.08em;background:var(--chip);padding:10px 12px;border-bottom:1px solid var(--line)}
+.tbl td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:middle}
+.tbl tr:last-child td{border-bottom:0}
+.tbl td b{font-weight:700}
+.tbl .num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.rankpill{display:inline-flex;width:20px;height:20px;align-items:center;justify-content:center;border-radius:2px;background:var(--chip);font-size:10.5px;font-weight:700;color:var(--muted)}
+.rankpill.top{background:var(--accent);color:#fff}
+
+/* aside */
+.aside-card{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:13px 14px;margin-bottom:11px}
+.aside-card h2{margin:0 0 10px;font-size:12px;font-weight:750;letter-spacing:.04em}
+.todo{display:flex;gap:8px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line);font-size:12px;line-height:1.5}
+.todo:last-child{border-bottom:0}
+.todo input{margin:2px 0 0;accent-color:var(--accent);flex:0 0 auto}
+.todo label{cursor:pointer;flex:1}
+.todo.done label{text-decoration:line-through;color:var(--faint)}
+.todo .t{display:block;font-size:10px;color:var(--blue);font-weight:700;margin-top:2px}
+.research-item{padding:9px 0;border-bottom:1px solid var(--line)}
+.research-item:last-of-type{border-bottom:0}
+.research-top{display:flex;gap:8px;align-items:flex-start}
+.research-top input{margin:2px 0 0;accent-color:var(--accent);flex:0 0 auto}
+.research-top label{cursor:pointer;flex:1;min-width:0}
+.research-item.done label .r-title{text-decoration:line-through;color:var(--faint)}
+.r-title{display:block;font-family:var(--serif);font-size:13px;line-height:1.4}
+.r-meta{display:block;font-size:10px;color:var(--muted);margin-top:2px;line-height:1.5}
+.r-unit{display:block;font-size:10px;color:var(--brick);margin-top:4px;line-height:1.5}
+.r-links{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px;padding-left:21px}
+.r-links a{font-size:9.5px;letter-spacing:.02em;border:1px solid var(--line);padding:3px 6px;color:var(--blue);text-decoration:none;background:rgba(255,255,255,.35)}
+.r-links a:hover{border-color:var(--frame);color:var(--frame)}
+.alert-item{border-left:2px solid var(--red);background:var(--red-soft);border-radius:0;padding:8px 10px;margin-bottom:8px;font-size:12px;line-height:1.55}
+.alert-item:last-child{margin-bottom:0}
+.alert-item b{display:block;font-size:12.5px;color:var(--red)}
+.alert-item span{color:#6b4350;font-size:11px}
+.cov-list{display:flex;flex-wrap:wrap;gap:5px}
+.cov-list span{font-size:10.5px;background:var(--chip);border-radius:2px;padding:2px 6px;color:var(--muted)}
+.cov-list span.on{background:var(--blue-soft);color:var(--blue);font-weight:650}
+
+/* search results */
+.searchpanel{background:var(--card);border:1px solid var(--line);border-radius:2px;padding:13px 14px;margin-bottom:18px}
+.searchpanel .sp-head{font-size:12px;color:var(--muted);margin-bottom:9px}
+.sres{display:block;padding:9px 0;border-bottom:1px solid var(--line);font-size:12.5px}
+.sres:last-child{border-bottom:0}
+.sres .type{font-size:10px;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:2px;padding:1px 5px;margin-right:6px}
+.sres .m{font-size:11px;color:var(--muted);margin-top:3px}
+mark{background:#d3e2ee;padding:0 2px;border-radius:0;color:var(--ink)}
+
+/* footer / modal */
+.foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:24px;padding-top:14px;border-top:1px solid var(--line);font-size:11px;color:var(--faint)}
+.modal{display:none;position:fixed;inset:0;background:rgba(10,20,30,.55);z-index:30;align-items:center;justify-content:center;padding:18px}
+.modal.show{display:flex}
+.panel{background:var(--card);border:1px solid var(--line2);border-radius:3px;width:100%;max-width:620px;max-height:82vh;overflow:auto;padding:20px 21px}
+.panel-head{display:flex;align-items:center;justify-content:space-between}
+.panel h2{margin:0;font-size:17px}
+.panel .close{width:30px;height:30px;border-radius:2px;background:var(--chip);font-size:17px}
+.panel dl{font-size:12.5px;line-height:1.7;margin:12px 0 0}
+.panel dt{font-weight:750;margin-top:13px}
+.panel dd{margin:3px 0 0;color:var(--muted)}
+.hidden{display:none!important}
+
+/* ============================================================
+   华侨大学新传学院 · 冷冽数据室 — 视觉层
+   学术线索：学院派衬线 / 论文式章节 / 米白纸底 / 克制框体
+   只保留学术骨架与数据可读性，不叠加装饰性风格
+   ============================================================ */
+body{counter-reset:sec;
+  background-color:var(--paper);
+  background-image:
+    linear-gradient(rgba(23,90,70,.022) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(23,90,70,.016) 1px,transparent 1px);
+  background-size:42px 42px}
+.shell{position:relative}
+
+/* 品牌铭牌 · 红砖与校色 */
+.brandbar{position:relative;padding:11px 14px 12px;margin-bottom:20px;
+  background:var(--card);border-top:3px solid var(--brick);
+  border-bottom:1px solid var(--line2)}
+.brandmark{font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:.16em;
+  background:var(--frame);color:var(--frame-text);padding:6px 12px;border-bottom:2px solid var(--gold)}
+.brandtag{font-family:var(--mono);font-size:11px;letter-spacing:.05em;color:var(--muted)}
+.brandtag b{color:var(--ink);font-weight:700}
+.brand-seal{margin-left:auto;font-family:var(--mono);font-size:9.5px;letter-spacing:.14em;
+  color:var(--muted);border:1px solid var(--line2);border-left:3px solid var(--accent);
+  padding:5px 9px;background:var(--paper);max-width:100%}
+
+/* 衬线标题 · 学院 */
+.topbar h1{font-family:var(--serif);font-size:27px;font-weight:700;letter-spacing:.02em;line-height:1.2}
+.topbar .sub{font-family:var(--mono);font-size:11px;letter-spacing:.04em}
+.topbar .sub b{color:var(--accent)}
+
+/* 章节编号 · 论文式 */
+.section{counter-increment:sec;position:relative}
+.section-head{align-items:flex-end}
+.section-head h2{font-family:var(--serif);font-size:15px;font-weight:700;letter-spacing:.04em}
+.section-head h2::before{content:counter(sec,decimal-leading-zero) " / ";
+  font-family:var(--mono);font-size:11px;font-weight:600;letter-spacing:.08em;color:var(--accent);margin-right:5px}
+.section-head h2::after{content:"";display:block;width:38px;height:0;
+  border-top:2px solid var(--frame);border-bottom:1px solid var(--gold);margin-top:6px}
+.section-head .hint{font-family:var(--mono);font-size:10.5px;letter-spacing:.03em}
+
+/* 简报 · 研究札记 */
+.brief{position:relative;background:var(--card);border:1px solid var(--line2);
+  border-left:3px solid var(--brick);padding:16px 18px}
+.brief::after{content:"RESEARCH NOTE / 03";position:absolute;bottom:7px;right:12px;
+  font-family:var(--mono);font-size:8.5px;letter-spacing:.18em;color:var(--faint);opacity:.75}
+.brief-head h2{font-family:var(--serif);font-size:13px;letter-spacing:.16em;font-weight:700}
+.brief-head span{font-family:var(--mono)}
+.brief li b{font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+
+/* KPI · 克制的仪表 */
+.kpi{border:1px solid var(--line2);border-top:3px solid var(--frame);padding:12px 14px}
+.kpi::after{content:none}
+.kpi span{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase}
+.kpi b{font-family:var(--mono);font-size:26px;letter-spacing:-.05em;font-weight:600;color:var(--ink)}
+.kpi small{font-family:var(--mono);font-size:10px}
+.kpi.alert b{color:var(--red)}
+
+/* 标签栏 · 学院切页 */
+.tab{font-family:var(--mono);font-size:11px;letter-spacing:.06em;padding:8px 11px;border:1px solid transparent}
+.tab.active{background:var(--frame);color:var(--frame-text);border-color:var(--frame);box-shadow:none}
+.searchbar input{font-family:var(--mono);font-size:12px}
+
+/* 卡片 · 去装饰，只留边界 */
+.card,.cluster,.timeline,.tbl,.aside-card,.searchpanel{border:1px solid var(--line2)}
+.card::before,.cluster::before,.timeline::before{content:none}
+.card h3{font-family:var(--serif);font-size:15px;letter-spacing:.02em}
+.cname{font-family:var(--serif);font-size:18px;letter-spacing:.02em;font-weight:700}
+.aside-card h2{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase}
+
+/* 表格 · 学术数据集 */
+.tbl th{background:var(--frame);color:var(--frame-text);border-top:2px solid var(--gold);
+  font-family:var(--mono);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.tbl tr:hover td{background:rgba(23,90,70,.045)}
+.rankpill,.rk,.heat,.delta,#dateLabel,.num,.kpi b,.src .media{font-family:var(--mono)}
+.rankpill{font-weight:600}
+.rankpill.top{background:var(--brick);color:#fff}
+
+/* 标签 · 分类学 */
+.tag,.sres .type{font-family:var(--mono);font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+.action .abtn{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase}
+.judgment{font-family:var(--serif);font-size:12.5px}
+
+/* 脚注 */
+.foot{font-family:var(--mono);font-size:10px;letter-spacing:.06em;border-top:3px double var(--line2)}
+.panel h2{font-family:var(--serif);font-size:19px;letter-spacing:.04em}
+.panel dt{font-family:var(--serif);font-size:13.5px}
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="brandbar">
+    <span class="brandmark">一帧情报</span>
+    <span class="brandtag">影视行业风向情报台 · <b>阿婕的AI · OPC 情报中枢</b></span>
+    <span class="brand-seal" title="华侨大学新闻与传播学院 · School of Journalism &amp; Communication, Huaqiao University">SCHOOL OF JOURNALISM &amp; COMMUNICATION · HUAQIAO UNIVERSITY</span>
+  </div>
+
+  <header class="topbar">
+    <div>
+      <h1>影视风向情报台</h1>
+      <p class="sub" id="subline">—</p>
+    </div>
+    <div class="top-actions">
+      <span class="live" id="liveState"><i></i>连接数据网关…</span>
+      <div class="datebar">
+        <button class="arrow" id="prev" aria-label="前一天">‹</button>
+        <span id="dateLabel">—</span>
+        <button class="arrow" id="next" aria-label="后一天">›</button>
+      </div>
+      <button class="ghost" id="methodOpen">口径</button>
+    </div>
+  </header>
+
+  <section class="brief">
+    <div class="brief-head"><h2>今日 3 分钟简报</h2><span id="briefTime">—</span></div>
+    <ul id="briefList"></ul>
+  </section>
+
+  <div class="kpis" id="kpis"></div>
+
+  <div class="toolbar">
+    <div class="tabs" id="tabs"></div>
+    <div class="searchbar">
+      <span aria-hidden="true">⌕</span>
+      <input id="searchInput" type="search" placeholder="全库搜项目、公司、平台、人、事件…" autocomplete="off">
+      <button id="searchClear" class="hidden" aria-label="清空">×</button>
+    </div>
+  </div>
+
+  <section class="searchpanel hidden" id="searchPanel"></section>
+
+  <div class="grid">
+    <main id="main"></main>
+    <aside id="aside"></aside>
+  </div>
+
+  <footer class="foot">
+    <span id="footMeta">—</span>
+    <span>阿婕的AI · OPC 情报中枢 · ACADEMIC LINEAGE / SCHOOL OF JOURNALISM &amp; COMMUNICATION, HUAQIAO UNIVERSITY · 只保留会影响下一步动作的信号</span>
+  </footer>
+</div>
+
+<div class="modal" id="methodModal" role="dialog" aria-modal="true" aria-labelledby="methodTitle">
+  <div class="panel">
+    <div class="panel-head"><h2 id="methodTitle">情报口径</h2><button class="close" id="methodClose" aria-label="关闭">×</button></div>
+    <dl>
+      <dt>什么算「风向」</dt>
+      <dd>36 小时内，2 家及以上信源指向同一个项目、公司、平台或事件；单源但带有定档、备案、融资、人事等硬信息的，单独标为「独家信号」。</dd>
+      <dt>热度怎么算</dt>
+      <dd>信源数 × 0.4 + 媒体权重 × 0.25 + 互动增速 × 0.2 + 榜单位置 × 0.15，归一到 100。热度只用于排序，不代表价值判断。</dd>
+      <dt>阶段怎么判</dt>
+      <dd>预热：1–2 家、无官方物料；爆发：3 家以上或有定档/预告/数据；长尾：超过 72 小时仍在被复述。OPC 优先跟「预热 → 爆发」这一段。</dd>
+      <dt>什么是「行动线索」</dt>
+      <dd>能被 OPC 在 30 分钟内转化为动作的信号：可跟稿的选题、可联系的人、可套利的信息差、需要避开的舆情。每条风向都给出建议动作。</dd>
+      <dt>信源与更新</dt>
+      <dd>当前登记 40 个信源，分为可公开直连、凭证 adapter 与人工核验三类；单源 5 分钟缓存，聚合 60 秒缓存，并保留最近一次成功的静态快照。</dd>
+    </dl>
+    <p class="source-note" style="font-size:11px;color:var(--faint);border-top:1px solid var(--line);padding-top:12px;margin-top:16px">静态示例用于保留信息结构；实时板块取自本地数据网关，口径以各板块标注为准。</p>
+  </div>
+</div>
+
+<script>
+const D = {
+  "2026-11-30": {
+    generated:"08:32",
+    summary:[["跨年档","3 部影片集中定档，营销战已进入第 2 周"],["平台片单","长视频平台 2027 招商会前置，短剧成主赛道"],["监管","微短剧分类分层新规公示，存量题材需复核"]],
+    kpi:[["今日信号",47,"较昨日 +9"],["强风向",6,"2 家以上信源"],["待处理预警",2,"1 条需今天回应"],["行动线索",8,"可 30 分钟内转化"]],
+    clusters:[
+      {rank:1,entity:"《长夜将明》定档",sub:"剧集 · 腾讯视频",type:"项目",verdict:"爆发",stage:"定档",outlets:7,span:"36h",heat:96,delta:14,spark:[42,48,55,61,70,78,86,96],
+       angles:["定档营销","平台招商","主演话题"],
+       judgment:"<b>判断：</b>7 家媒体同时拿到同一版物料，属于平台统一放的定档通稿；真正的差异点在「跨年档对打」，不是剧本身。",
+       action:"跟稿",actionText:"做一版《跨年档三部剧的排布逻辑》，今晚 8 点前可发",
+       sources:[
+        {m:"娱乐资本论",t:"《长夜将明》定档 12 月 18 日，腾讯视频跨年档押注现实题材",ts:"11-30 07:41",a:"定档营销",e:"定档海报与平台招商口径一致，强调「年度现实题材收官之作」",read:"5.2万",share:412},
+        {m:"骨朵网络影视",t:"三部大剧挤进 12 月：跨年档的流量账怎么算",ts:"11-30 06:55",a:"平台招商",e:"同档期三部剧集均有头部平台背景，招商窗口提前至 11 月",read:"3.1万",share:286},
+        {m:"新剧观察",t:"《长夜将明》导演过往作品复盘：现实题材的第二次机会",ts:"11-29 21:20",a:"主创叙事",e:"导演上一部作品播出数据平庸，本次为平台定制项目",read:"1.8万",share:97}
+       ]},
+      {rank:2,entity:"微短剧新规",sub:"政策 · 广电总局",type:"政策",verdict:"爆发",stage:"公示",outlets:6,span:"29h",heat:91,delta:9,spark:[38,44,51,58,66,72,83,91],
+       angles:["分类分层","存量复核","平台责任"],
+       judgment:"<b>判断：</b>新规把审核责任压到平台，短期会影响存量短剧的排期；对 OPC 来说，这是「合规清单」类内容的窗口期。",
+       action:"跟稿",actionText:"出一份《新规对中小制作方的 5 条影响》，明天上午发",
+       sources:[
+        {m:"影视独舌",t:"微短剧分类分层管理公示：平台需承担前置审核责任",ts:"11-30 08:02",a:"政策解读",e:"公示明确按题材与投资额分级，存量作品需在 30 日内完成复核",read:"4.6万",share:731},
+        {m:"三声",t:"新规之后，短剧公司最该改的三件事",ts:"11-29 23:10",a:"行业影响",e:"受访制作方称「投流素材」将成重点核查对象",read:"2.9万",share:204},
+        {m:"DataEye短剧观察",t:"新规公示当周，短剧投流榜出现明显题材迁移",ts:"11-29 19:40",a:"数据观察",e:"逆袭类题材投流占比下降 11 个百分点",read:"1.2万",share:88}
+       ]},
+      {rank:3,entity:"《逆风奔跑》",sub:"电影 · 跨年档",type:"项目",verdict:"持续发酵",stage:"点映",outlets:5,span:"48h",heat:84,delta:-6,spark:[88,92,90,86,84,81,78,84],
+       angles:["点映口碑","票房预测","主演舆情"],
+       judgment:"<b>判断：</b>点映口碑两极，主演负面话题开始被营销号接走；热度回头说明有二次组织传播，不宜现在追高。",
+       action:"避坑",actionText:"暂缓跟稿，改为观察 12 月 3 日票房曲线",
+       sources:[
+        {m:"毒眸",t:"《逆风奔跑》点映开票：跨年档第一张多米诺骨牌",ts:"11-30 07:12",a:"票房预测",e:"点映上座率 71%，但豆瓣短评负面占比达 34%",read:"6.8万",share:519},
+        {m:"猫眼专业版",t:"点映票房破 6000 万，预测总票房下调至 4.2 亿",ts:"11-29 20:30",a:"数据",e:"预测较首日下调 12%",read:"3.4万",share:162},
+        {m:"娱乐资本论",t:"主演争议是否会影响跨年档排片？",ts:"11-29 18:44",a:"舆情",e:"社交平台话题阅读量 1.7 亿，未见平台撤排动作",read:"2.7万",share:233}
+       ]},
+      {rank:4,entity:"爱奇艺 2027 片单",sub:"平台 · 招商会",type:"平台",verdict:"预热",stage:"预热",outlets:4,span:"22h",heat:76,delta:21,spark:[30,34,39,45,52,60,68,76],
+       angles:["片单前瞻","短剧布局","会员策略"],
+       judgment:"<b>判断：</b>片单尚未官宣，但已有 4 家媒体拿到同一批项目代号；这是典型的招商前放风， earliest 信号。",
+       action:"联系",actionText:"联系 2 位参与招商的制片人，确认项目口径",
+       sources:[
+        {m:"界面文娱",t:"爱奇艺 2027 招商会前置：短剧将首次单列赛道",ts:"11-30 06:20",a:"片单前瞻",e:"多位知情人士称短剧预算占比将提升至 18%",read:"2.2万",share:141},
+        {m:"三声",t:"长视频的 2027：会员增长见顶后，片单怎么讲",ts:"11-29 22:05",a:"平台策略",e:"片单叙事从「数量」转向「确定性回报」",read:"1.9万",share:118}
+       ]},
+      {rank:5,entity:"柠萌影视",sub:"公司 · 资本",type:"资本",verdict:"独家信号",stage:"披露",outlets:2,span:"16h",heat:68,delta:4,spark:[54,55,59,58,62,64,66,68],
+       angles:["财报预告","项目储备"],
+       judgment:"<b>判断：</b>项目储备披露与股价异动时间接近，但目前只有 2 家财经号提及，属于可套利的信息差。",
+       action:"观察",actionText:"盯 12 月 5 日业绩说明会，准备一版项目储备对照表",
+       sources:[
+        {m:"36氪",t:"柠萌影视更新项目储备：4 部剧进入拍摄期",ts:"11-29 16:30",a:"项目储备",e:"公告披露 4 部剧中 2 部为平台定制",read:"3.6万",share:96}
+       ]},
+      {rank:6,entity:"《山那边》",sub:"短剧 · 抖音",type:"项目",verdict:"预热",stage:"上线",outlets:3,span:"31h",heat:61,delta:17,spark:[24,29,33,38,44,49,55,61],
+       angles:["投流榜","免费模式"],
+       judgment:"<b>判断：</b>上线 3 天冲进投流榜前三，素材主打「返乡」情绪；OPC 可低成本做拆解型内容。",
+       action:"跟稿",actionText:"拆 3 条投流素材的钩子结构，做图文版",
+       sources:[
+        {m:"DataEye短剧观察",t:"《山那边》三日登顶：返乡题材的投流样本",ts:"11-30 05:48",a:"投流榜",e:"单日投流消耗估算 480 万，素材复用率 62%",read:"1.4万",share:203},
+        {m:"新剧观察",t:"免费短剧的下一轮竞争在「情绪精度」",ts:"11-29 20:15",a:"模式观察",e:"返乡与家庭和解类题材转化率高于平均值",read:"9800",share:74}
+       ]}
+    ],
+    projects:[
+      {name:"《长夜将明》",meta:"剧集 · 腾讯视频 · 12/18 定档",stages:["备案","立项","开机","杀青","定档","播出"],now:4,note:"物料已统一放出，进入营销周期；注意同档期三部剧的排片对冲。"},
+      {name:"《逆风奔跑》",meta:"电影 · 跨年档 · 点映中",stages:["备案","立项","开机","杀青","点映","公映"],now:4,note:"点映口碑分化，预测票房下调；主演舆情为最大变量。"},
+      {name:"《山那边》",meta:"短剧 · 抖音 · 已上线",stages:["立项","开机","杀青","上线","投流","长尾"],now:4,note:"投流榜前三，素材结构值得拆解；生命周期短，建议 48 小时内出稿。"}
+    ],
+    deals:[
+      ["柠萌影视","项目储备更新","4 部进入拍摄期","11-29","项目披露"],
+      ["某头部短剧公司","Pre-A 轮","金额未披露","11-28","融资"],
+      ["华策影视","股权变动","控股股东减持 1.2%","11-27","资本动作"]
+    ],
+    policies:[
+      ["微短剧分类分层管理公示","广电总局","11-30","平台前置审核，存量 30 日内复核"],
+      ["网络视听节目年度审核要点","广电总局","11-26","现实题材与历史题材口径细化"]
+    ],
+    board:[
+      ["剧集","《长夜将明》","腾讯视频","98","+12%"],
+      ["剧集","《长夜将明》之 sibling","爱奇艺","84","+6%"],
+      ["电影","《逆风奔跑》","跨年档","91","-4%"],
+      ["综艺","《声场》第二季","芒果TV","77","+9%"],
+      ["短剧","《山那边》","抖音","88","+21%"]
+    ],
+    alerts:[
+      ["《逆风奔跑》主演舆情","豆瓣短评负面占比 34%，营销号开始接话题；今天需决定是否跟。","高"],
+      ["微短剧存量复核","新规 30 日复核期，合作方项目可能临时调整排期。","中"]
+    ],
+    sources:["娱乐资本论","毒眸","骨朵网络影视","艺恩","三声","影视独舌","新剧观察","界面文娱","36氪","灯塔专业版","猫眼专业版","DataEye短剧观察","Variety","Deadline"],
+    sourceNote:"示例信源池 · 今日命中 14 个"
+  },
+  "2026-11-29": {
+    generated:"08:30",
+    summary:[["跨年档","定档物料开始集中放出，平台口径高度一致"],["资本","两家短剧公司披露融资意向"],["监管","新规征求意见稿流出，行业群讨论激烈"]],
+    kpi:[["今日信号",38,"较昨日 -4"],["强风向",5,"1 家以上信源"],["待处理预警",1,"可延后处理"],["行动线索",6,"可 30 分钟内转化"]],
+    clusters:[
+      {rank:1,entity:"跨年档定档潮",sub:"电影 · 多平台",type:"项目",verdict:"爆发",stage:"定档",outlets:6,span:"40h",heat:92,delta:11,spark:[40,46,52,59,68,75,84,92],
+       angles:["定档营销","档期博弈"],
+       judgment:"<b>判断：</b>三部影片在同一周放物料，说明档期博弈已经结束；接下来看排片，不是看宣传。",
+       action:"跟稿",actionText:"做一份《跨年档排片预测表》，明天可发",
+       sources:[
+        {m:"娱乐资本论",t:"跨年档三部影片同周定档，院线排片意向流出",ts:"11-29 07:20",a:"档期博弈",e:"三部影片均为头部公司主控，档期协调历时两个月",read:"4.1万",share:318},
+        {m:"毒眸",t:"定档海报里的信息量：今年跨年档在讲什么故事",ts:"11-29 06:40",a:"定档营销",e:"三部影片物料均强调「陪伴」与「团圆」",read:"2.8万",share:190}
+       ]},
+      {rank:2,entity:"短剧融资",sub:"资本 · 短剧赛道",type:"资本",verdict:"预热",stage:"披露",outlets:4,span:"26h",heat:79,delta:16,spark:[32,37,44,49,57,64,71,79],
+       angles:["融资","赛道估值"],
+       judgment:"<b>判断：</b>两家短剧公司同期接触资本，说明投流模式仍被看好；可提前准备「短剧公司估值逻辑」选题。",
+       action:"观察",actionText:"整理近半年短剧融资案例，做对照表",
+       sources:[
+        {m:"36氪",t:"两家短剧公司同期接触资本，投流模式再被定价",ts:"11-29 15:10",a:"融资",e:"其中一家估值较上轮翻倍",read:"3.2万",share:121}
+       ]},
+      {rank:3,entity:"《声场》第二季",sub:"综艺 · 芒果TV",type:"平台",verdict:"持续发酵",stage:"录制",outlets:3,span:"44h",heat:72,delta:-3,spark:[78,80,76,74,71,70,69,72],
+       angles:["嘉宾阵容","招商"],
+       judgment:"<b>判断：</b>嘉宾阵容讨论热度回落，招商信息才是硬信号；暂不追内容稿。",
+       action:"观察",actionText:"等招商客户名单公布后再跟",
+       sources:[
+        {m:"界面文娱",t:"《声场》第二季招商启动，冠名权益拆分售卖",ts:"11-28 22:30",a:"招商",e:"权益拆分意味着平台对单笔大额赞助预期下降",read:"1.6万",share:88}
+       ]},
+      {rank:4,entity:"正午阳光新项目",sub:"公司 · 剧集",type:"项目",verdict:"独家信号",stage:"开机",outlets:2,span:"18h",heat:64,delta:8,spark:[48,50,52,55,57,59,62,64],
+       angles:["开机","主创"],
+       judgment:"<b>判断：</b>只有 2 家提及，但主创配置确定；属于可提前布局的选题。",
+       action:"联系",actionText:"找一位跟组记者确认题材与播出平台",
+       sources:[
+        {m:"新剧观察",t:"正午阳光新项目开机，题材转向年代家庭叙事",ts:"11-29 10:05",a:"开机",e:"主创班底为上一部作品原班",read:"1.1万",share:64}
+       ]}
+    ],
+    projects:[
+      {name:"跨年档三部影片",meta:"电影 · 12 月档",stages:["备案","立项","开机","杀青","定档","上映"],now:4,note:"档期已锁定，进入营销阶段。"},
+      {name:"《声场》第二季",meta:"综艺 · 芒果TV",stages:["立项","招商","录制","后期","定档","播出"],now:2,note:"招商权益拆分为当下真实信号。"}
+    ],
+    deals:[["某头部短剧公司","Pre-A 轮接触","估值较上轮翻倍","11-29","融资"],["正午阳光","新项目开机","年代家庭题材","11-29","项目披露"]],
+    policies:[["微短剧分类分层管理征求意见稿","行业流出","11-29","尚未正式公示，待确认"]],
+    board:[["剧集","《长夜将明》","腾讯视频","86","+9%"],["电影","跨年档三部影片","院线","88","+7%"],["综艺","《声场》第二季","芒果TV","74","-3%"],["短剧","《山那边》","抖音","67","+14%"]],
+    alerts:[["征求意见稿真实性待确认","仅行业群流传，未见官方渠道，避免作为定论引用。","中"]],
+    sources:["娱乐资本论","毒眸","骨朵网络影视","艺恩","三声","影视独舌","新剧观察","界面文娱","36氪","灯塔专业版","猫眼专业版","DataEye短剧观察"],
+    sourceNote:"示例信源池 · 今日命中 12 个"
+  },
+  "2026-11-28": {
+    generated:"08:28",
+    summary:[["票房","《逆风奔跑》点映数据成为档期风向标"],["平台","长视频招商会前置信号出现"],["人才","两位主创确认新东家"]],
+    kpi:[["今日信号",42,"较昨日 +6"],["强风向",4,"2 家以上信源"],["待处理预警",1,"低优先级"],["行动线索",5,"可 30 分钟内转化"]],
+    clusters:[
+      {rank:1,entity:"《逆风奔跑》点映",sub:"电影 · 跨年档",type:"项目",verdict:"爆发",stage:"点映",outlets:5,span:"34h",heat:88,delta:19,spark:[36,42,49,57,66,73,81,88],
+       angles:["点映票房","口碑"],
+       judgment:"<b>判断：</b>点映数据是跨年档第一个真实样本，比定档物料更值得跟；但口碑分化已现，稿件要留余地。",
+       action:"跟稿",actionText:"写《点映数据能预示跨年档吗》，今天可发",
+       sources:[
+        {m:"猫眼专业版",t:"《逆风奔跑》点映票房破 4000 万，上座率 71%",ts:"11-28 20:10",a:"数据",e:"点映场次 1.2 万场，上座率高于同档期均值",read:"3.9万",share:204},
+        {m:"毒眸",t:"点映口碑分化，跨年档第一张多米诺骨牌",ts:"11-28 18:25",a:"口碑",e:"豆瓣短评正面与负面基本持平",read:"4.2万",share:317}
+       ]},
+      {rank:2,entity:"长视频招商前置",sub:"平台 · 行业动向",type:"平台",verdict:"预热",stage:"预热",outlets:3,span:"28h",heat:70,delta:12,spark:[30,35,41,47,53,59,65,70],
+       angles:["招商会","片单"],
+       judgment:"<b>判断：</b>招商会前置说明平台现金流压力仍在；短剧单列赛道概率高。",
+       action:"联系",actionText:"向平台朋友确认 2027 片单发布时间",
+       sources:[
+        {m:"界面文娱",t:"长视频平台 2027 招商会提前至 12 月",ts:"11-28 16:40",a:"招商会",e:"三家平台均把短剧列为独立赛道",read:"2.1万",share:132}
+       ]},
+      {rank:3,entity:"主创流动",sub:"人才 · 行业",type:"人物",verdict:"独家信号",stage:"确认",outlets:2,span:"20h",heat:58,delta:5,spark:[42,44,47,49,52,54,56,58],
+       angles:["签约","项目归属"],
+       judgment:"<b>判断：</b>两位主创同期确认新东家，背后是同一部项目；可作为「人才争夺」选题切口。",
+       action:"观察",actionText:"等项目官宣后再出稿",
+       sources:[
+        {m:"影视独舌",t:"两位主创确认加盟同一平台新项目",ts:"11-28 11:30",a:"签约",e:"项目尚未官宣，题材为现实向",read:"9800",share:51}
+       ]}
+    ],
+    projects:[
+      {name:"《逆风奔跑》",meta:"电影 · 点映中",stages:["备案","立项","开机","杀青","点映","公映"],now:4,note:"点映数据为档期首个真实样本。"},
+      {name:"《声场》第二季",meta:"综艺 · 芒果TV",stages:["立项","招商","录制","后期","定档","播出"],now:1,note:"招商前置信号出现。"}
+    ],
+    deals:[["某平台","招商会前置","12 月举办","11-28","平台动作"]],
+    policies:[],
+    board:[["电影","《逆风奔跑》","跨年档","88","+19%"],["剧集","《长夜将明》","腾讯视频","74","+5%"],["综艺","《声场》第二季","芒果TV","62","-2%"],["短剧","《山那边》","抖音","53","+8%"]],
+    alerts:[["点映口碑分化","负面短评占比上升，稿件需留余地。","低"]],
+    sources:["娱乐资本论","毒眸","骨朵网络影视","艺恩","三声","影视独舌","界面文娱","猫眼专业版","DataEye短剧观察"],
+    sourceNote:"示例信源池 · 今日命中 9 个"
+  }
+};
+
+const TABS=[["overview","风向总览"],["live","实时数据"],["gossip","什么吃瓜"],["frontier","行业前沿"],["capital","影视资本"],["projects","项目追踪"],["board","平台榜单"],["alerts","舆情预警"]];
+const LOCAL_GATEWAY=(location.hostname==="127.0.0.1"||location.hostname==="localhost")?"http://127.0.0.1:8787":"";
+const GATEWAY_CANDIDATES=location.protocol==="file:"?[LOCAL_GATEWAY||"http://127.0.0.1:8787"]:(LOCAL_GATEWAY?["",LOCAL_GATEWAY]:[""]);
+const state={date:"2026-11-30",tab:"overview",search:"",open:new Set(),done:new Set(),live:null,liveError:null,liveSource:null,webSearch:null};
+async function apiGet(p){
+  let last=null;
+  for(const base of GATEWAY_CANDIDATES){
+    try{
+      const r=await fetch(base+p,{cache:"no-store"});
+      if(!r.ok)throw new Error("HTTP "+r.status);
+      return await r.json();
+    }catch(e){last=e;}
+  }
+  throw last||new Error("网关不可用");
+}
+const dates=Object.keys(D).sort().reverse();
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmtHeat=x=>Number(x||0)>=10000?(Number(x)/10000).toFixed(1)+"万":String(x||0);
+
+function sparkline(v){
+  const max=Math.max(...v),min=Math.min(...v),span=max-min||1;
+  const pts=v.map((x,i)=>`${(i/(v.length-1)*84).toFixed(1)},${(21-(x-min)/span*17).toFixed(1)}`).join(" ");
+  const color=v[v.length-1]>=v[0]?"#c41e3a":"#1c7a63";
+  return `<svg class="spark" viewBox="0 0 84 22" aria-hidden="true"><polyline points="${pts}" fill="none" stroke="${color}" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+}
+function renderHead(){
+  const d=D[state.date];
+  $("dateLabel").textContent=state.date.slice(5).replace("-"," / ");
+  $("prev").disabled=dates.indexOf(state.date)===dates.length-1;
+  $("next").disabled=dates.indexOf(state.date)===0;
+  $("subline").innerHTML=`今日 <b>${d.kpi[0][1]}</b> 条信号 · <b>${d.kpi[1][1]}</b> 个强风向 · <b>${d.kpi[3][1]}</b> 条行动线索 · 更新于 ${d.generated}`;
+  $("briefTime").textContent=`${state.date} ${d.generated} 生成`;
+  $("briefList").innerHTML=d.summary.map(x=>`<li><b>${esc(x[0])}</b>${esc(x[1])}</li>`).join("");
+  $("kpis").innerHTML=d.kpi.map((k,i)=>`<div class="kpi ${i===2?"alert":""}"><span>${esc(k[0])}</span><b>${esc(k[1])}</b><small>${esc(k[2])}</small></div>`).join("");
+  $("tabs").innerHTML=TABS.map(t=>`<button class="tab ${state.tab===t[0]?"active":""}" data-tab="${t[0]}">${t[1]}</button>`).join("");
+  $("footMeta").textContent=`口径：36h 内 2 家以上信源同题 · ${d.sourceNote}`;
+  const ls=$("liveState");
+  if(state.live){
+    const direct=(state.live.sources||[]).filter(s=>s.mode==="direct").length;
+    const mode=state.liveSource==="snapshot"?"静态快照":(state.live._cache==="hit"?"缓存":"实时");
+    ls.innerHTML=`<i></i>${direct} 源直连 · ${mode}`;
+    const c=state.liveSource==="snapshot"?"var(--gold)":"var(--green)";
+    ls.style.color=c;ls.querySelector("i").style.background=c;
+  }
+  else if(state.liveError){ls.innerHTML='<i></i>网关未连接 · 示例数据';ls.style.color='var(--red)';ls.querySelector('i').style.background='var(--red)';}
+}
+function clusterHTML(c){
+  const key=state.date+"-"+c.rank;
+  const isOpen=state.open.has(key);
+  const deltaCls=c.delta>=0?"up":"down";
+  return `<article class="cluster ${isOpen?"open":""}" data-cluster="${key}">
+    <div class="crow" data-toggle="${key}">
+      <span class="rk">${String(c.rank).padStart(2,"0")}</span>
+      <div><div class="cname">${esc(c.entity)}<span class="sub">${esc(c.sub)}</span></div>
+        <div class="tags"><span class="tag ${c.verdict==="爆发"?"hot":c.verdict==="预热"?"rise":""}">${esc(c.verdict)}</span><span class="tag">${c.outlets} 家信源</span><span class="tag">${esc(c.span)}</span><span class="tag">${esc(c.stage)}</span></div>
+      </div>
+      <div class="trendbox"><div class="heat">${c.heat}<small>热度</small></div><div class="delta ${deltaCls}">${c.delta>=0?"+":""}${c.delta}%</div>${sparkline(c.spark)}</div>
+      <span class="chev">⌄</span>
+    </div>
+    <div class="judgment">${c.judgment}</div>
+    <div class="action"><span class="abtn ${c.action==="避坑"?"avoid":""}">${esc(c.action)}</span><span>${esc(c.actionText)}</span></div>
+    <div class="detail">${c.sources.map(s=>`<div class="src"><span class="media">${esc(s.m)}</span><div><span class="ttl">${esc(s.t)}</span><div class="row"><span>${esc(s.ts)}</span><em>${esc(s.a)}</em><span>阅读 ${esc(s.read)} · 转发 ${s.share}</span></div><div class="ev">核心证据：${esc(s.e)}</div></div></div>`).join("")}</div>
+  </article>`;
+}
+function section(title,hint,body){return `<section class="section"><div class="section-head"><h2>${title}</h2><span class="hint">${hint}</span></div>${body}</section>`;}
+function renderMain(){
+  const d=D[state.date];let h="";
+  if(state.tab==="overview"){
+    const L=state.live;
+    if(L){
+      const top=(L.boxoffice.movies||[]).slice(0,5);
+      const db=(L.douban.movies||[]).slice(0,3);
+      h+=section("实时市场快照","猫眼专业版 / 豆瓣电影 直连 · 每 5 分钟刷新",
+        `<div class="card"><div class="meta" style="margin-bottom:8px;letter-spacing:.08em">猫眼实时票房 TOP5</div><div class="cov-list">${top.map(m=>`<span class="${m.rank===1?"on":""}">${m.rank} ${esc(m.name)} · ${esc(m.box_text)}</span>`).join("")}</div>
+        <div class="meta" style="margin:10px 0 8px;letter-spacing:.08em">豆瓣口碑</div><div class="cov-list">${db.map(m=>`<span>${esc(m.name)} · ${esc(m.rating)}分</span>`).join("")}</div></div>`);
+    }
+    h+=section("今日风向雷达","研判示例 · 点击展开信源与证据",d.clusters.map(clusterHTML).join(""));
+  }else if(state.tab==="live"){
+    const L=state.live;
+    if(!L){
+      h+=section("实时数据","来自猫眼专业版与豆瓣电影","<div class='card'><h3>数据网关未连接</h3><div class='meta'>"+esc(state.liveError||"正在连接…")+"</div><div class='meta'>启动方式：在项目目录运行 <b>node data-gateway.js</b>，然后刷新本页。</div></div>");
+    }else{
+      if(state.liveSource==="snapshot")h+=`<div class="card" style="margin-bottom:10px"><div class="meta">当前为静态快照：${esc(state.liveError||"")}。实时性以快照生成时间为准，启动网关后将自动切回直连。</div></div>`;
+      const bo=L.boxoffice||{},db=L.douban||{};
+      const boxRows=(bo.movies||[]).slice(0,10);
+      const dbRows=(db.movies||[]).slice(0,8);
+      h+=section("猫眼专业版 · 实时票房","公开接口直连 · " + esc((bo.updated_at||"").slice(11,19)) + " 更新 · " + esc(bo._cache||""),
+        "<table class='tbl'><thead><tr><th>#</th><th>影片</th><th>累计票房</th><th class='num'>今日</th><th class='num'>排片占比</th><th class='num'>上座率</th></tr></thead><tbody>"+
+        boxRows.map(m=>`<tr><td><span class="rankpill ${m.rank===1?"top":""}">${m.rank}</span></td><td><b>${esc(m.name)}</b><div class="meta">${esc(m.release||"")}</div></td><td>${esc(m.box_text)}</td><td class="num">${esc(m.today_text)}</td><td class="num">${esc(m.show_rate)}</td><td class="num">${esc(m.avg_seat)}</td></tr>`).join("")+"</tbody></table>");
+      h+=section("豆瓣电影 · 口碑榜","公开榜单直连 · 评分与评价人数",
+        "<table class='tbl'><thead><tr><th>#</th><th>影片</th><th class='num'>评分</th><th class='num'>评价人数</th><th>简介</th></tr></thead><tbody>"+
+        dbRows.map(m=>`<tr><td><span class="rankpill ${m.rank===1?"top":""}">${m.rank}</span></td><td><b>${esc(m.name)}</b></td><td class="num">${esc(m.rating)}</td><td class="num">${esc(m.votes)}</td><td><span class="meta">${esc(m.intro)}</span></td></tr>`).join("")+"</tbody></table>");
+      const M=L.marketing||{},BD=M.baidu||{},DY=M.douyin||{},RS=M.resonance||[],ST=L.streaming||{};
+      let mk="<div class='card'>";
+      (BD.boards||[]).forEach(b=>{
+        mk+="<div class='meta' style='margin:2px 0 6px;letter-spacing:.08em'>"+esc(b.type||"")+" · 百度热搜指数</div>";
+        mk+="<table class='tbl' style='margin-bottom:9px'><thead><tr><th>#</th><th>作品</th><th class='num'>指数</th><th>题材 / 演员</th></tr></thead><tbody>"+
+          (b.items||[]).slice(0,8).map(x=>`<tr><td><span class="rankpill ${x.rank===1?"top":""}">${x.rank}</span></td><td><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b></a></td><td class="num">${esc(x.hot||"—")}</td><td><span class="meta">${esc(x.desc||"—")}</span></td></tr>`).join("")+"</tbody></table>";
+      });
+      mk+="<div class='meta' style='margin:10px 0 6px;letter-spacing:.08em'>爱优腾芒 · 周度冠军观测（公开入口 / 公开快照）</div>";
+      mk+=(ST.signals||[]).length?`<div class="cov-list">${ST.signals.map(x=>`<span class="on"><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.platform)} ${esc(x.title)}</a> · ${esc(x.metric)}</span>`).join("")}</div>`:`<div class="meta">网关未连接或暂无爱优腾芒公开快照。</div>`;
+      mk+="<div class='meta' style='margin-top:6px'>"+esc(ST.note||"")+"</div>";
+      mk+="<div class='meta' style='margin:8px 0 6px;letter-spacing:.08em'>抖音热点 · 影视相关</div>";
+      mk+=(DY.film||[]).length?`<div class="cov-list">${DY.film.map(x=>`<span class="${x.rank<=10?"on":""}">${x.rank} ${esc(x.word)} · ${fmtHeat(x.heat)}</span>`).join("")}</div>`:`<div class="meta">当前 50 条抖音热点中暂无影视相关词条。</div>`;
+      mk+="<div class='meta' style='margin:10px 0 6px;letter-spacing:.08em'>微博话题共振 · 票房影片 × 热搜</div>";
+      mk+=RS.length?`<table class='tbl'><thead><tr><th>影片</th><th>热搜话题</th><th class='num'>热度</th><th>榜位</th></tr></thead><tbody>${RS.map(x=>`<tr><td><b>${esc(x.movie)}</b></td><td><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.word)}</a></td><td class="num">${fmtHeat(x.heat)}</td><td>${esc(x.rank||"—")}</td></tr>`).join("")}</tbody></table>`:`<div class="meta">当前票房影片未与微博文娱 / 风险热搜词条重名。</div>`;
+      mk+="<div class='meta' style='margin-top:9px'>"+esc(M.note||"")+"</div></div>";
+      h+=section("宣发热度 · 可直连信号","百度电影榜 / 爱优腾芒周榜 / 抖音热点 / 微博共振 · 不等于营销投入或投放效果",mk);
+    }
+  }else if(state.tab==="gossip"){
+    const L=state.live;
+    if(!L){
+      h+=section("什么吃瓜","微博热搜 · 大V监控 · 小红书","<div class='card'><h3>数据网关未连接</h3><div class='meta'>启动 node data-gateway.js 后刷新，即可拉取微博文娱热搜。</div></div>");
+    }else{
+      const w=L.weibo||{},wl=L.watchlist||{};
+      const wFresh=String(w.updated_at||'').slice(0,10)===new Date().toISOString().slice(0,10)?"今日":"非今日快照";
+      const ent=w.entertainment||[],top=w.top||[];
+      const hotCls=x=>x.heat>500000?"warn":x.heat>200000?"hot":"";
+      h+=section("文娱热搜 · 实时吃瓜","微博热搜榜" + wFresh + " · 按原生分类与关键词筛文娱词条 · " + esc((w.updated_at||"").slice(11,19)),
+        ent.length?`<div class="card">${ent.map(x=>`<div class="src" style="grid-template-columns:46px minmax(0,1fr) 78px"><span class="media">${esc(x.rank)}</span><div><a class="ttl" href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.word)}</a><div class="row"><span>${esc(x.category||"文娱")}</span><span class="tag ${hotCls(x)}">${esc(x.label||x.source)}</span><span>${esc(x.source)}</span></div></div><div class="trendbox"><div class="heat">${fmtHeat(x.heat)}<small>热度</small></div></div></div>`).join("")}</div>`:`<div class="card"><div class="meta">当前热榜暂无明显文娱词条，稍后刷新再看。</div></div>`);
+      h+=section("微博热搜 TOP10 · 全量对照","微博热搜榜直连 · 作为对照看文娱话题占几席","<div class='cov-list'>"+top.map(x=>`<span class="${ent.some(e=>e.word===x.word)?"on":""}">${x.rank} ${esc(x.word)}</span>`).join("")+"</div>");
+      h+=section("监控清单 · 按天观测位","公众号公开检索入口 + 大V / 小红书凭证观测位",
+        (wl.groups||[]).map(g=>`<div class="card"><h3>${esc(g.platform)} · ${esc(g.name)}</h3><div class="meta">${esc(g.note||"")}</div><div class="cov-list" style="margin-top:8px">${g.accounts.map(a=>g.mode==="public-link"?`<a href="https://weixin.sogou.com/weixin?type=2&query=${encodeURIComponent(a)}" target="_blank" rel="noopener">${esc(a)}</a>`:`<span>${esc(a)}</span>`).join("")}</div><div class="meta" style="margin-top:8px;color:var(--accent)">${g.mode==="public-link"?"公开检索链接 · 非实时订阅":g.mode==="adapter"?"需凭证导入 · 不能公开直连":esc(g.mode)}</div></div>`).join(""));
+      h+=section("边界说明","为什么不是「所有大 V 和小红书」",
+        "<div class='card'><div class='meta'>微博热搜榜有公开 JSON 接口，可直连；公众号文章有公开 mp.weixin 链接与搜狗检索入口，但没有稳定的按账号实时订阅接口。大 V 个人时间线会跳访客系统，小红书笔记流需要签名参数与登录态。因此公众号目前只给公开检索链接，大 V / 小红书只建观测位清单，有凭证时导入当日数据，不伪装实时抓取。影视明星动态同样受此限制，只在词条进入热搜时被捕捉。</div></div>");
+    }
+  }else if(state.tab==="frontier"){
+    const L=state.live;
+    if(!L){
+      h+=section("行业前沿","AI 影视 / 产业变革 / 海外对标","<div class='card'><h3>数据网关未连接</h3><div class='meta'>启动 node data-gateway.js 后刷新，即可载入行业基线、前沿文章与海外票房。</div></div>");
+    }else{
+      const base=L.baseline||{},ins=L.insights||{},ov=L.overseas||{};
+      h+=section("产业基线 · AI 影视","机构公开数据 · 非实时抓取，注明来源","<table class='tbl'><thead><tr><th>指标</th><th>数值</th><th>周期</th><th>来源</th></tr></thead><tbody>"+
+        (base.items||[]).map(x=>`<tr><td><b>${esc(x.metric)}</b></td><td>${esc(x.value)}</td><td>${esc(x.period)}</td><td>${esc(x.source)}</td></tr>`).join("")+"</tbody></table><div class='meta' style='margin-top:6px'>"+esc(base.note||"")+"</div>");
+      h+=section("前沿研判 · 可抓取文章","公开页面直连 · 标题 / 摘要 / 正文线索","<div class='card'>"+
+        (ins.articles||[]).map(a=>`<div class='src' style='grid-template-columns:74px minmax(0,1fr)'><span class='media'>${esc(a.tag)}</span><div><a class='ttl' href='${esc(a.url)}' target='_blank' rel='noopener'>${esc(a.headline||a.title)}</a><div class='row'><span>${esc(a.date||"")}</span><span>${a.ok?"已抓取":"抓取失败"}</span></div><div class='ev'>${esc(a.summary||a.error||"无摘要")}</div></div></div>`).join("")+"</div>");
+      h+=section("海外对标 · 北美周末票房","The Numbers 直连 · " + esc(ov.chart_date||"") + " · " + esc(ov._cache||""),
+        "<table class='tbl'><thead><tr><th>#</th><th>影片</th><th class='num'>周末票房</th><th class='num'>环比</th><th class='num'>院数</th></tr></thead><tbody>"+
+        (ov.movies||[]).map(m=>`<tr><td><span class="rankpill ${m.rank===1?"top":""}">${m.rank}</span></td><td><b>${esc(m.name)}</b></td><td class="num">${esc(m.gross)}</td><td class="num ${String(m.change).startsWith("+")?"up":String(m.change).startsWith("-")?"down":""}">${esc(m.change)}</td><td class="num">${esc(m.theaters)}</td></tr>`).join("")+"</tbody></table>");
+    }
+  }else if(state.tab==="projects"){
+    const IP=state.live?(state.live.ip||{}):{};
+    const lists=IP.lists||[];
+    if(lists.length){
+      const rows=[];
+      lists.forEach(l=>(l.books||[]).slice(0,8).forEach(b=>{
+        const metric=b.metric||b.heat||"";
+        const metricText=metric?(l.platform==="七猫中文网"?metric+"热度":metric):"—";
+        const bits=[b.category,b.words,b.score,b.nutrition].filter(Boolean);
+        rows.push({...b,platform:l.platform||"",list:l.type||"",metricText,meta:bits.join(" · ")});
+      }));
+      h+=section("网文 IP 源头榜 · 改编上游","6 个平台榜单直连 · " + esc((IP.updated_at||"").slice(11,19)) + " · 口径不同，不可横向换算",
+        "<table class='tbl'><thead><tr><th>#</th><th>榜单</th><th>作品</th><th>作者</th><th>平台指标</th><th>题材 / 状态</th></tr></thead><tbody>"+
+        rows.map((b,i)=>{
+          const name=b.url?`<a href="${esc(b.url)}" target="_blank" rel="noopener"><b>${esc(b.name)}</b></a>`:`<b>${esc(b.name)}</b>`;
+          return `<tr><td><span class="rankpill ${b.rank===1?"top":""}">${b.rank}</span></td><td>${esc(b.platform)}<div class="meta">${esc(b.list)}</div></td><td>${name}</td><td>${esc(b.author)}</td><td class="num">${esc(b.metricText)}</td><td><span class="meta">${esc(b.meta||"—")}</span></td></tr>`;
+        }).join("")+"</tbody></table><div class='meta' style='margin-top:6px'>"+esc(IP.note||"")+"</div>");
+    }
+    const PR=IP.platform_rank||{};
+    if((PR.items||[]).length){
+      h+=section("网文 IP 平台版图 · 行业榜","艾媒金榜年度快照 · " + esc(PR.published||"") + " 发布 · 含阅文 / 咪咕",
+        "<table class='tbl'><thead><tr><th>#</th><th>平台</th><th class='num'>综合分</th><th>定位提示</th></tr></thead><tbody>"+
+        PR.items.map(x=>`<tr><td><span class="rankpill ${x.rank===1?"top":""}">${x.rank}</span></td><td><b>${esc(x.name)}</b></td><td class="num">${esc(x.score||"—")}</td><td><span class="meta">${esc(x.note||"")}</span></td></tr>`).join("")+"</tbody></table><div class='meta' style='margin-top:6px'>"+esc(PR.note||"")+" · 数据区间："+esc(PR.period||"")+"</div>");
+    }
+    h+=section("不可直连平台 · 观测位","只列边界，不伪装抓取",
+      "<div class='card'>"+((IP.access||[]).map(a=>`<div class='src' style='grid-template-columns:130px minmax(0,1fr)'><span class='media'>${esc(a.name)}</span><div><div class='ev'>${esc(a.status)}</div></div></div>`).join("")||"<div class='meta'>当前无观测位数据</div>")+"</div>");
+    h+=section("项目生命周期","只标记已经发生或正在发生的阶段",d.projects.map(p=>{
+      const nodes=p.stages.map((s,i)=>`<div class="stage-node ${i<p.now?"done":i===p.now?"now":""}"><i></i><span>${esc(s)}</span></div>`).join("");
+      return `<div class="timeline"><div class="tl-head"><h3>${esc(p.name)}</h3><span class="stage">${esc(p.stages[p.now])}</span></div><div class="tl-note">${esc(p.meta)} · ${esc(p.note)}</div><div class="stages">${nodes}</div></div>`;
+    }).join(""));
+  }else if(state.tab==="capital"){
+    const L=state.live,S=L?(L.stocks||{}):{},R=L?(L.reports||{}):{},F=L?(L.flash||{}):{};
+    h+=section("影视板块行情 · 实时","东方财富 BK0486 · 共 "+esc(S.total||"—")+" 只 · 涨红跌绿",
+      "<table class='tbl'><thead><tr><th>代码</th><th>名称</th><th class='num'>现价</th><th class='num'>涨跌</th><th class='num'>主力净流入</th></tr></thead><tbody>"+
+      (S.stocks||[]).slice(0,20).map(s=>{
+        const ch=Number(s.change)||0,flow=Number(s.main_flow)||0;
+        return `<tr><td>${esc(s.code)}</td><td><b>${esc(s.name)}</b></td><td class="num">${esc(s.price)}</td><td class="num ${ch>0?"up":ch<0?"down":""}">${ch>0?"+":""}${esc(s.change)}%</td><td class="num ${flow>0?"up":flow<0?"down":""}">${flow>0?"+":""}${(flow/10000).toFixed(0)}万</td></tr>`;
+      }).join("")+"</tbody></table>");
+    h+=section("券商研判 · 影视相关","东方财富研报 · 扫描 "+esc(R.total_scanned||"—")+" 篇筛出 "+esc((R.film_reports||[]).length)+" 篇",
+      (R.film_reports||[]).length?`<div class="card">${R.film_reports.map(r=>`<div class="src" style="grid-template-columns:74px minmax(0,1fr)"><span class="media">${esc(r.date)}</span><div><a class="ttl" href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.title)}</a><div class="row"><span>${esc(r.org)}</span><span>${esc(r.stock||r.source)}</span><span>${esc(r.rating||"")}</span></div></div></div>`).join("")}</div>`:`<div class="card"><div class="meta">近 30 天暂无影视相关研报</div></div>`);
+    h+=section("财经快讯 · 影视相关","同花顺 / 新浪 7x24 · 扫描 "+esc(F.total_scanned||"—")+" 条筛出 "+esc((F.film_flash||[]).length)+" 条",
+      (F.film_flash||[]).length?`<div class="card">${F.film_flash.map(x=>`<div class="src" style="grid-template-columns:74px minmax(0,1fr)"><span class="media">${esc(x.source)}</span><div><div class="ttl">${esc(x.title)}</div><div class="row"><span>${esc(x.time||"")}</span></div><div class="ev">${esc(x.digest||"")}</div></div></div>`).join("")}</div>`:`<div class="card"><div class="meta">当前快讯流无影视相关条目</div></div>`);
+    h+=section("项目与资本动作","示例研判 · 可核对的硬信息","<table class='tbl'><thead><tr><th>主体</th><th>事件</th><th>要点</th><th>日期</th><th>类型</th></tr></thead><tbody>"+
+      d.deals.map(r=>`<tr><td><b>${esc(r[0])}</b></td><td>${esc(r[1])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td>${esc(r[4])}</td></tr>`).join("")+"</tbody></table>");
+    h+=section("监管与政策","只收录可追溯的公示或公告",d.policies.length?d.policies.map(p=>`<div class="card"><h3>${esc(p[0])}</h3><div class="meta">${esc(p[1])} · ${esc(p[2])} · ${esc(p[3])}</div></div>`).join(""):`<div class="card"><div class="meta">今日无新增政策信号</div></div>`);
+  }else if(state.tab==="board"){
+    const L=state.live||{},HG=L.hongguo||{},OS=L.overseasShort||{},ST=L.streaming||{};
+    h+=section("红果微短剧 · 热播榜","红果官网公开页直连 · " + esc(HG.updated_text||"等待网关") + " · 热度不是观看人数",
+      (HG.shows||[]).length?"<table class='tbl'><thead><tr><th>#</th><th>剧名</th><th class='num'>热度</th><th class='num'>评分</th><th class='num'>收藏</th><th class='num'>点赞</th><th>标签</th></tr></thead><tbody>"+
+        HG.shows.map(x=>`<tr><td><span class="rankpill ${x.rank===1?"top":""}">${x.rank}</span></td><td><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b></a></td><td class="num">${esc(x.heat)}</td><td class="num">${esc(x.score||"—")}</td><td class="num">${esc(x.favorite||"—")}</td><td class="num">${esc(x.likes||"—")}</td><td><span class="meta">${esc(x.tags||"—")}</span></td></tr>`).join("")+"</tbody></table><div class='meta' style='margin-top:6px'>"+esc(HG.note||"")+"</div>":"<div class='card'><div class='meta'>网关未连接或暂无红果榜单</div></div>");
+    h+=section("海外微短剧 · 商店免费榜","Short Drama Data 公开快照 · 榜位不代表收入或下载量",
+      (OS.boards||[]).length?OS.boards.map(b=>`<table class='tbl' style='margin-bottom:9px'><thead><tr><th>#</th><th>APP</th><th>运营方</th><th class='num'>上期</th><th class='num'>变化</th></tr></thead><tbody>`+
+        b.rows.map(x=>`<tr><td><span class="rankpill">${x.rank}</span></td><td><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b></a></td><td>${esc(x.company||"—")}</td><td class="num">${esc(x.prev||"—")}</td><td class="num ${String(x.trend).startsWith("↑")?"up":String(x.trend).startsWith("↓")?"down":""}">${esc(x.trend||"—")}</td></tr>`).join("")+`</tbody></table><div class='meta' style='margin-top:4px'>${esc(b.board||"")} · 快照 ${esc(b.snapshot||"")}</div>`).join("")+"<div class='meta' style='margin-top:8px'>"+esc(OS.note||"")+"</div>":"<div class='card'><div class='meta'>网关未连接或暂无海外短剧榜</div></div>");
+    h+=section("爱优腾芒 · 周度冠军观测","公开入口 + 可核验公开报道快照 · 不是平台官方实时 API",
+      (ST.signals||[]).length?`<div class="card"><table class='tbl'><thead><tr><th>平台</th><th>作品 / 信号</th><th>口径</th><th>来源</th></tr></thead><tbody>${ST.signals.map(x=>`<tr><td><b>${esc(x.platform)}</b></td><td><a href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.title)}</b></a><div class="meta">${esc(x.desc||"")}</div></td><td>${esc(x.metric||"—")}</td><td><span class="meta">${esc(x.kind||"公开快照")}</span></td></tr>`).join("")}</tbody></table><div class="cov-list" style="margin-top:8px">${(ST.platforms||[]).map(p=>`<a href="${esc(p.rank_url||p.home_url)}" target="_blank" rel="noopener">${esc(p.name)} · 公开入口</a>`).join("")}</div><div class="meta" style="margin-top:8px">${esc(ST.note||"")}</div></div>`:"<div class='card'><div class='meta'>网关未连接或暂无爱优腾芒公开快照。</div></div>");
+    h+="<div class='card'><div class='meta'>口径：红果热度 / 商店榜位 / 猫眼票房 / 豆瓣评分为平台原生指标；爱优腾芒为公开入口与公开周榜快照，非官方实时 API。不同类型不可直接比较。</div></div>";
+  }else{
+    const L=state.live||{},W=L.weibo||{},risk=W.risk||[];
+    const wFresh=String(W.updated_at||'').slice(0,10)===new Date().toISOString().slice(0,10)?"今日":"非今日快照";
+    h+=section("微博实时热搜 · 风险扫描","微博热搜榜" + wFresh + " · 全量词条中筛影视 / 艺人 / 争议信号 · " + esc((W.updated_at||"").slice(11,19)),
+      risk.length?`<div class="card">${risk.map(x=>`<div class='src' style='grid-template-columns:46px minmax(0,1fr) 78px'><span class='media'>${esc(x.rank)}</span><div><a class='ttl' href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.word)}</a><div class='row'><span>${esc(x.category||x.source||"热搜")}</span><span class="tag warn">风险词</span></div></div><div class='trendbox'><div class='heat'>${fmtHeat(x.heat)}<small>热度</small></div></div></div>`).join("")}<div class='meta' style='margin-top:8px'>仅扫描公开热搜榜；大V / 小红书边界见「什么吃瓜」。</div></div>`:`<div class="card"><div class='meta'>当前公开热搜暂无明显影视风险词条；文娱词条见「什么吃瓜」。</div></div>`);
+  }
+  $("main").innerHTML=h;
+}
+function researchProfile(c){
+  const t=[c.entity,c.sub,c.stage,(c.angles||[]).join(" ")].join(" ");
+  if(/定档|档期|招商|片单/.test(t))return{angle:"定档宣发的议程设置与跨平台扩散",unit:"华侨大学新闻与传播学院 · 影视传播 / 中国传媒大学 · 媒介经营",query:"定档营销 议程设置 跨平台传播 剧集"};
+  if(/新规|政策|监管|合规|公示|审核/.test(t))return{angle:"网络视听监管与平台合规责任",unit:"华侨大学新闻与传播学院 · 媒介法规 / 中国传媒大学 · 网络视听",query:"微短剧 分类分层 监管 平台责任"};
+  if(/点映|票房|口碑|预测|评分/.test(t))return{angle:"口碑扩散与票房预测模型",unit:"中国传媒大学 · 影视制片 / 华侨大学新闻与传播学院 · 受众研究",query:"点映口碑 票房预测 受众扩散"};
+  if(/短剧|投流|素材|免费模式/.test(t))return{angle:"微短剧投流机制与情绪叙事",unit:"华侨大学新闻与传播学院 · 短视频研究 / 中国传媒大学 · 戏剧影视",query:"微短剧 投流 情绪叙事 免费模式"};
+  if(/公司|资本|披露|融资|股价|财报/.test(t))return{angle:"影视资本披露与项目储备估值",unit:"中国传媒大学 · 文化产业 / 高校财经与传媒交叉方向",query:"影视公司 项目储备 资本披露 估值"};
+  return{angle:"影视项目舆情扩散与受众反馈",unit:"华侨大学新闻与传播学院 · 舆情研究",query:"影视项目 舆情扩散 受众反馈"};
+}
+function academicLeads(){
+  return (D[state.date].clusters||[]).slice(0,3).map((c,i)=>{
+    const p=researchProfile(c);
+    const q=p.query+" "+c.entity;
+    return{
+      title:c.entity,
+      meta:(c.sub||"")+" · "+((c.angles||[]).slice(0,2).join(" / ")||"今日信号")+" · "+(c.actionText||""),
+      angle:p.angle,unit:p.unit,
+      scholar:"https://xueshu.baidu.com/s?wd="+encodeURIComponent(q),
+      edu:"https://www.baidu.com/s?wd="+encodeURIComponent("site:edu.cn "+p.unit+" "+p.query),
+      web:"https://www.baidu.com/s?wd="+encodeURIComponent(q+" 研究报告")
+    };
+  });
+}
+function renderAside(){
+  const d=D[state.date];
+  const leads=academicLeads();
+  const research=leads.map((x,i)=>{
+    const key=state.date+"-research-"+i,done=state.done.has(key);
+    return `<div class="research-item ${done?"done":""}"><div class="research-top"><input type="checkbox" id="${key}" data-todo="${key}" ${done?"checked":""}><label for="${key}"><span class="r-title">${esc(x.title)}</span><span class="r-meta">${esc(x.meta)}</span><span class="r-unit">研究抓手：${esc(x.angle)}｜建议对接：${esc(x.unit)}</span></label></div><div class="r-links"><a href="${esc(x.scholar)}" target="_blank" rel="noopener">查论文</a><a href="${esc(x.edu)}" target="_blank" rel="noopener">找高校研究者</a><a href="${esc(x.web)}" target="_blank" rel="noopener">看行业研究</a></div></div>`;
+  }).join("");
+  const pending=leads.filter((_,i)=>!state.done.has(state.date+"-research-"+i)).length;
+  $("aside").innerHTML=`
+    <div class="aside-card"><h2>学术联动 · ${pending} 条待跟进</h2>${research}<div class="meta" style="font-size:10px;color:var(--faint);margin-top:8px;line-height:1.55">链接为公开检索入口，不预设教师姓名；按今日信号关键词定位高校研究者与论文。</div></div>
+    <div class="aside-card"><h2>预警</h2>${d.alerts.map(a=>`<div class="alert-item"><b>${esc(a[0])}</b><span>${esc(a[1])}</span></div>`).join("")}</div>
+    <div class="aside-card"><h2>数据接入状态</h2><div class="cov-list">${(state.live?(state.live.sources||[]):[]).map(s=>`<span class="${s.mode==="direct"?"on":""}">${esc(s.name)} · ${s.mode==="direct"?"直连":s.mode==="adapter"?"需凭证":"公开页"}</span>`).join("")||`<span>网关未连接</span>`}</div><div class="meta" style="font-size:11px;color:var(--faint);margin-top:9px">猫眼 / 豆瓣 / The Numbers / 腾讯新闻 / 微博 / 东财 / 财经快讯 / 全网搜索 / 番茄 / 起点 / 晋江 / 七猫 / 红果 / 海外短剧榜 / 艾媒平台榜 / 百度影视榜 / 抖音热点 已直连；豆瓣阅读、咪咕、QQ阅读、大V、小红书、猫眼宣发 / 灯塔 / 艺恩营销 / DataEye / Sensor Tower 需凭证导入。</div></div>
+    <div class="aside-card"><h2>信源覆盖</h2><div class="cov-list">${d.sources.map(s=>`<span class="${d.clusters.some(c=>c.sources.some(x=>x.m===s))?"on":""}">${esc(s)}</span>`).join("")}</div><div class="meta" style="font-size:11px;color:var(--faint);margin-top:9px">${esc(d.sourceNote)}</div></div>`;
+}
+function allItems(){
+  const out=[];
+  Object.entries(D).forEach(([date,d])=>{
+    d.clusters.forEach(c=>{
+      out.push({type:"风向",title:c.entity+" "+c.sub,meta:date+" · "+c.outlets+" 家信源 · 热度 "+c.heat});
+      c.sources.forEach(s=>out.push({type:"信源",title:s.t,meta:date+" · "+s.m+" · "+s.a}));
+    });
+    d.projects.forEach(p=>out.push({type:"项目",title:p.name,meta:date+" · "+p.meta}));
+    d.deals.forEach(x=>out.push({type:"资本",title:x[0]+" "+x[1],meta:date+" · "+x[2]}));
+    d.alerts.forEach(a=>out.push({type:"预警",title:a[0],meta:date+" · "+a[1]}));
+  });
+  const L=state.live||{},IP=L.ip||{};
+  (IP.lists||[]).forEach(l=>(l.books||[]).forEach(b=>out.push({type:"IP",title:b.name,meta:l.platform+" "+l.type+" · "+b.author+" · "+(b.metric||b.heat||"")})));
+  (((IP.platform_rank||{}).items)||[]).forEach(x=>out.push({type:"IP平台",title:x.name,meta:"艾媒金榜年度榜 · 第 "+x.rank+" 名 · "+(x.score||"")}));
+  const M=L.marketing||{};
+  (((M.baidu||{}).boards)||[]).forEach(b=>(b.items||[]).forEach(x=>out.push({type:"百度电影",title:x.name,meta:b.type+" · 热搜指数 "+(x.hot||"")})));
+  (((L.streaming||{}).signals)||[]).forEach(x=>out.push({type:"平台周榜",title:x.title,meta:(x.platform||"")+" · "+(x.metric||"")+" · "+(x.kind||"公开快照")}));
+  const AD=L.adaptationIP&&L.adaptationIP.item;
+  if(AD)out.push({type:"改编源头",title:AD.headline||(AD.novel+" → "+AD.adaptation),meta:AD.platform+" · "+AD.metric+" · "+AD.stage});
+  (((M.douyin||{}).film)||[]).forEach(x=>out.push({type:"抖音热点",title:x.word,meta:"影视相关 · 热度 "+fmtHeat(x.heat)}));
+  (M.resonance||[]).forEach(x=>out.push({type:"宣发共振",title:x.movie+" × "+x.word,meta:"微博热搜 · 热度 "+fmtHeat(x.heat)}));
+  (((L.weibo||{}).risk)||[]).forEach(x=>out.push({type:"热搜风险",title:x.word,meta:"微博热搜 · 热度 "+fmtHeat(x.heat)+" · "+(x.category||x.source||"")}));
+  (((L.weibo||{}).entertainment)||[]).forEach(x=>out.push({type:"文娱热搜",title:x.word,meta:"微博热搜 · "+(x.category||x.source||"")}));
+  ((L.hongguo||{}).shows||[]).forEach(x=>out.push({type:"红果",title:x.name,meta:x.heat+" · "+x.score+" · "+x.tags}));
+  ((L.overseasShort||{}).boards||[]).forEach(b=>(b.rows||[]).forEach(x=>out.push({type:"海外短剧",title:x.name,meta:b.board+" · 榜位 "+x.rank+" · "+(x.company||"")})));
+  return out;
+}
+let searchTimer=null,searchSeq=0;
+function renderSearch(){
+  const p=$("searchPanel"),q=state.search.trim().toLowerCase();
+  $("searchClear").classList.toggle("hidden",!q);
+  if(!q){p.classList.add("hidden");p.innerHTML="";state.webSearch=null;return;}
+  const hits=allItems().filter(x=>(x.title+x.meta).toLowerCase().includes(q)).slice(0,20);
+  const mark=s=>esc(s).replace(new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"ig"),m=>`<mark>${m}</mark>`);
+  p.classList.remove("hidden");
+  const web=state.webSearch;
+  const webHtml=(web&&web.query.toLowerCase()===q)?
+    `<div class="sp-head" style="margin-top:12px;border-top:1px solid var(--line);padding-top:11px">全网实时检索 · 百度 <b>${web.engines.baidu}</b> + 必应 <b>${web.engines.bing}</b> 条${web.errors.length?" · 部分引擎失败":""}</div>`+
+    (web.results.length?web.results.map(x=>`<a class="sres" href="${esc(x.url)}" target="_blank" rel="noopener"><span class="type">${esc(x.engine)}</span>${mark(x.title)}<div class="m">${esc(x.source||x.engine)}</div>${x.digest?`<div class="m">${mark(x.digest)}</div>`:""}</a>`).join(""):`<div class="m">全网暂无结果。</div>`)
+    :`<div class="sp-head" style="margin-top:12px;border-top:1px solid var(--line);padding-top:11px">全网实时检索中…</div>`;
+  p.innerHTML=`<div class="sp-head">本地情报库命中 <b>${hits.length}</b> 条</div>`+
+    (hits.length?hits.map(x=>`<div class="sres"><span class="type">${esc(x.type)}</span>${mark(x.title)}<div class="m">${mark(x.meta)}</div></div>`).join(""):`<div class="m">本地库无命中，下面看全网实时结果。</div>`)+webHtml;
+}
+async function runWebSearch(q){
+  const seq=++searchSeq;
+  state.webSearch=null;
+  try{
+    const d=await apiGet("/api/search?q="+encodeURIComponent(q));
+    if(seq!==searchSeq)return;
+    state.webSearch=d;
+  }catch(e){state.webSearch={query:q,engines:{baidu:0,bing:0},results:[],errors:[String(e.message||e)]};}
+  renderSearch();
+}
+function render(){renderHead();renderMain();renderAside();renderSearch();}
+
+$("tabs").addEventListener("click",e=>{const b=e.target.closest("[data-tab]");if(!b)return;state.tab=b.dataset.tab;render();});
+$("main").addEventListener("click",e=>{const t=e.target.closest("[data-toggle]");if(!t)return;const k=t.dataset.toggle;state.open.has(k)?state.open.delete(k):state.open.add(k);renderMain();});
+$("aside").addEventListener("change",e=>{const t=e.target.closest("[data-todo]");if(!t)return;t.checked?state.done.add(t.dataset.todo):state.done.delete(t.dataset.todo);renderAside();});
+$("prev").addEventListener("click",()=>{const i=dates.indexOf(state.date);if(i<dates.length-1){state.date=dates[i+1];state.open.clear();state.done.clear();render();}});
+$("next").addEventListener("click",()=>{const i=dates.indexOf(state.date);if(i>0){state.date=dates[i-1];state.open.clear();state.done.clear();render();}});
+$("searchInput").addEventListener("input",e=>{
+  state.search=e.target.value;renderSearch();
+  clearTimeout(searchTimer);
+  const q=state.search.trim();
+  if(q.length>=2)searchTimer=setTimeout(()=>runWebSearch(q),450);
+});
+$("searchClear").addEventListener("click",()=>{state.search="";$("searchInput").value="";clearTimeout(searchTimer);searchSeq++;renderSearch();});
+$("methodOpen").addEventListener("click",()=>$("methodModal").classList.add("show"));
+$("methodClose").addEventListener("click",()=>$("methodModal").classList.remove("show"));
+$("methodModal").addEventListener("click",e=>{if(e.target===$("methodModal"))$("methodModal").classList.remove("show");});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("methodModal").classList.remove("show");});
+
+async function loadLive(){
+  try{
+    state.live=await apiGet("/api/dashboard");
+    state.liveSource="gateway";
+    state.liveError=null;
+  }catch(e){
+    const raw=String(e.message||e);
+    const gatewayError=/failed to fetch|networkerror/i.test(raw)?"本地网关未启动或浏览器阻止请求":raw;
+    try{
+      const r=await fetch("./snapshot.json",{cache:"no-store"});
+      if(!r.ok)throw new Error("快照 HTTP "+r.status);
+      state.live=await r.json();
+      state.liveSource="snapshot";
+      state.liveError="网关未连接 · 使用静态快照 "+(state.live.generated_at||"").slice(0,19).replace("T"," ")+"（"+gatewayError+"）";
+    }catch(e2){
+      state.live=null;
+      state.liveSource=null;
+      state.liveError=gatewayError+" / 快照不可用："+String(e2.message||e2);
+    }
+  }
+  render();
+}
+const initTab=new URLSearchParams(location.search).get("tab");
+if(initTab&&TABS.some(t=>t[0]===initTab))state.tab=initTab;
+render();
+loadLive();
+setInterval(loadLive,5*60*1000);
+</script>
+</body>
+</html>
