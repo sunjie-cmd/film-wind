@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-01T06:27:39.903Z",
+  "generated_at": "2026-12-01T06:51:33.061Z",
   "boxoffice": {
     "source": "猫眼专业版",
     "source_url": "https://piaofang.maoyan.com/dashboard-ajax/movie",
-    "updated_at": "2026-12-01T06:27:33.060Z",
+    "updated_at": "2026-12-01T06:51:27.307Z",
     "calendar": {
       "selectDate": "2026-12-01",
       "selectMaxDate": "2027-01-30",
@@ -16,12 +16,12 @@
         "id": 1589333,
         "name": "泥面人",
         "release": "上映5天",
-        "box": 91914054,
-        "box_text": "2614.4万",
-        "split_box_text": "2322.8万",
-        "today_text": "91.91万",
-        "box_rate": "20.5%",
-        "show_count": 53050,
+        "box": 100366698,
+        "box_text": "2622.9万",
+        "split_box_text": "2330.3万",
+        "today_text": "100.36万",
+        "box_rate": "20.7%",
+        "show_count": 53060,
         "show_rate": "16.2%",
         "avg_seat": "0.3%",
         "avg_show": "0.5"
@@ -31,42 +31,42 @@
         "id": 1552906,
         "name": "神探之痕迹",
         "release": "上映62天",
-        "box": 58946863,
+        "box": 64847484,
         "box_text": "7.83亿",
         "split_box_text": "6.95亿",
-        "today_text": "58.94万",
-        "box_rate": "13.2%",
-        "show_count": 33327,
+        "today_text": "64.84万",
+        "box_rate": "13.3%",
+        "show_count": 33267,
         "show_rate": "10.2%",
         "avg_seat": "0.4%",
-        "avg_show": "0.5"
+        "avg_show": "0.6"
       },
       {
         "rank": 3,
         "id": 1528132,
         "name": "饥饿游戏：收获日出",
         "release": "上映12天",
-        "box": 52563225,
-        "box_text": "7017.9万",
-        "split_box_text": "6259.6万",
-        "today_text": "52.56万",
-        "box_rate": "11.7%",
-        "show_count": 38930,
+        "box": 57591124,
+        "box_text": "7023.0万",
+        "split_box_text": "6264.0万",
+        "today_text": "57.59万",
+        "box_rate": "11.8%",
+        "show_count": 38916,
         "show_rate": "11.9%",
         "avg_seat": "0.2%",
-        "avg_show": "0.3"
+        "avg_show": "0.4"
       },
       {
         "rank": 4,
         "id": 1594939,
         "name": "魔法秘境",
         "release": "上映5天",
-        "box": 44276247,
-        "box_text": "2550.8万",
-        "split_box_text": "2300.2万",
-        "today_text": "44.27万",
-        "box_rate": "9.9%",
-        "show_count": 44083,
+        "box": 47545458,
+        "box_text": "2554.0万",
+        "split_box_text": "2303.2万",
+        "today_text": "47.54万",
+        "box_rate": "9.8%",
+        "show_count": 44030,
         "show_rate": "13.5%",
         "avg_seat": "0.2%",
         "avg_show": "0.3"
@@ -76,27 +76,27 @@
         "id": 1586199,
         "name": "生化危机：爆发夜",
         "release": "上映58天",
-        "box": 29673680,
+        "box": 32937800,
         "box_text": "5.70亿",
         "split_box_text": "5.07亿",
-        "today_text": "29.67万",
-        "box_rate": "6.6%",
-        "show_count": 34069,
+        "today_text": "32.93万",
+        "box_rate": "6.8%",
+        "show_count": 34087,
         "show_rate": "10.4%",
         "avg_seat": "0.2%",
-        "avg_show": "0.2"
+        "avg_show": "0.3"
       },
       {
         "rank": 6,
         "id": 1604748,
         "name": "什么意思夫妇",
         "release": "上映62天",
-        "box": 22729158,
+        "box": 24877016,
         "box_text": "4.48亿",
         "split_box_text": "3.98亿",
-        "today_text": "22.72万",
-        "box_rate": "5.0%",
-        "show_count": 14733,
+        "today_text": "24.87万",
+        "box_rate": "5.1%",
+        "show_count": 14702,
         "show_rate": "4.5%",
         "avg_seat": "0.4%",
         "avg_show": "0.5"
@@ -106,89 +106,89 @@
         "id": 1855087,
         "name": "珠穆朗玛：云中彼岸",
         "release": "上映26天",
-        "box": 20322173,
-        "box_text": "3025.1万",
-        "split_box_text": "2689.4万",
-        "today_text": "20.32万",
-        "box_rate": "4.5%",
-        "show_count": 4800,
+        "box": 21671140,
+        "box_text": "3026.5万",
+        "split_box_text": "2690.6万",
+        "today_text": "21.67万",
+        "box_rate": "4.4%",
+        "show_count": 4802,
         "show_rate": "1.4%",
-        "avg_seat": "0.6%",
-        "avg_show": "0.9"
+        "avg_seat": "0.7%",
+        "avg_show": "1.0"
       },
       {
         "rank": 8,
         "id": 1462628,
         "name": "欢迎来龙餐馆",
         "release": "",
-        "box": 16383760,
+        "box": 17914118,
         "box_text": "24.17亿",
         "split_box_text": "21.50亿",
-        "today_text": "16.38万",
+        "today_text": "17.91万",
         "box_rate": "3.6%",
-        "show_count": 10159,
+        "show_count": 10175,
         "show_rate": "3.1%",
         "avg_seat": "0.5%",
-        "avg_show": "0.5"
+        "avg_show": "0.6"
       },
       {
         "rank": 9,
         "id": 1217236,
         "name": "悲伤逆流成河",
         "release": "",
-        "box": 12524774,
+        "box": 13493609,
         "box_text": "3.63亿",
         "split_box_text": "3.34亿",
-        "today_text": "12.52万",
-        "box_rate": "2.8%",
-        "show_count": 8397,
+        "today_text": "13.49万",
+        "box_rate": "2.7%",
+        "show_count": 8394,
         "show_rate": "2.5%",
-        "avg_seat": "0.3%",
-        "avg_show": "0.4"
+        "avg_seat": "0.4%",
+        "avg_show": "0.5"
       },
       {
         "rank": 10,
-        "id": 1164582,
-        "name": "沙丘",
-        "release": "",
-        "box": 12055874,
-        "box_text": "2.66亿",
-        "split_box_text": "2.39亿",
-        "today_text": "12.05万",
-        "box_rate": "2.7%",
-        "show_count": 1372,
-        "show_rate": "0.4%",
-        "avg_seat": "0.4%",
-        "avg_show": "1.6"
-      },
-      {
-        "rank": 11,
         "id": 1515986,
         "name": "指尖谋杀",
         "release": "上映4天",
-        "box": 11979158,
-        "box_text": "410.6万",
-        "split_box_text": "362.3万",
-        "today_text": "11.97万",
-        "box_rate": "2.6%",
-        "show_count": 24854,
+        "box": 13085385,
+        "box_text": "411.7万",
+        "split_box_text": "363.3万",
+        "today_text": "13.08万",
+        "box_rate": "2.7%",
+        "show_count": 24860,
         "show_rate": "7.6%",
         "avg_seat": "0.1%",
-        "avg_show": "0.1"
+        "avg_show": "0.2"
+      },
+      {
+        "rank": 11,
+        "id": 1164582,
+        "name": "沙丘",
+        "release": "",
+        "box": 12485324,
+        "box_text": "2.66亿",
+        "split_box_text": "2.39亿",
+        "today_text": "12.48万",
+        "box_rate": "2.5%",
+        "show_count": 1371,
+        "show_rate": "0.4%",
+        "avg_seat": "0.5%",
+        "avg_show": "1.7"
       },
       {
         "rank": 12,
         "id": 1525868,
         "name": "八仙！",
         "release": "",
-        "box": 8076058,
+        "box": 8596497,
         "box_text": "20.76亿",
         "split_box_text": "18.58亿",
-        "today_text": "8.07万",
-        "box_rate": "1.8%",
+        "today_text": "8.59万",
+        "box_rate": "1.7%",
         "show_count": 4947,
         "show_rate": "1.5%",
-        "avg_seat": "0.4%",
+        "avg_seat": "0.5%",
         "avg_show": "0.5"
       },
       {
@@ -196,15 +196,15 @@
         "id": 1619582,
         "name": "马兰花开的声音",
         "release": "上映7天",
-        "box": 7373263,
-        "box_text": "117.5万",
-        "split_box_text": "114.4万",
-        "today_text": "7.37万",
-        "box_rate": "1.6%",
-        "show_count": 7959,
+        "box": 7602315,
+        "box_text": "117.8万",
+        "split_box_text": "114.6万",
+        "today_text": "7.60万",
+        "box_rate": "1.5%",
+        "show_count": 7983,
         "show_rate": "2.4%",
         "avg_seat": "0.2%",
-        "avg_show": "0.2"
+        "avg_show": "0.3"
       },
       {
         "rank": 14,
@@ -215,8 +215,8 @@
         "box_text": "10.4万",
         "split_box_text": "9.2万",
         "today_text": "6.64万",
-        "box_rate": "1.4%",
-        "show_count": 4009,
+        "box_rate": "1.3%",
+        "show_count": 4022,
         "show_rate": "1.2%",
         "avg_seat": "0.4%",
         "avg_show": "0.5"
@@ -226,14 +226,14 @@
         "id": 1374350,
         "name": "试探",
         "release": "上映11天",
-        "box": 4813365,
-        "box_text": "1247.6万",
-        "split_box_text": "1155.2万",
-        "today_text": "4.81万",
-        "box_rate": "1.0%",
-        "show_count": 6298,
+        "box": 5432681,
+        "box_text": "1248.2万",
+        "split_box_text": "1155.8万",
+        "today_text": "5.43万",
+        "box_rate": "1.1%",
+        "show_count": 6312,
         "show_rate": "1.9%",
-        "avg_seat": "0.1%",
+        "avg_seat": "0.2%",
         "avg_show": "0.2"
       },
       {
@@ -241,74 +241,74 @@
         "id": 1545360,
         "name": "奥德赛",
         "release": "",
-        "box": 4133149,
+        "box": 4463065,
         "box_text": "7.87亿",
         "split_box_text": "7.10亿",
-        "today_text": "4.13万",
+        "today_text": "4.46万",
         "box_rate": "0.9%",
         "show_count": 876,
         "show_rate": "0.2%",
-        "avg_seat": "0.7%",
-        "avg_show": "0.8"
+        "avg_seat": "0.8%",
+        "avg_show": "0.9"
       },
       {
         "rank": 17,
         "id": 1492796,
         "name": "时间里的爱人",
         "release": "上映4天",
-        "box": 3824275,
-        "box_text": "96.8万",
-        "split_box_text": "86.3万",
-        "today_text": "3.82万",
+        "box": 4015662,
+        "box_text": "97.0万",
+        "split_box_text": "86.5万",
+        "today_text": "4.01万",
         "box_rate": "0.8%",
         "show_count": 6755,
         "show_rate": "2.0%",
         "avg_seat": "0.1%",
-        "avg_show": "0.1"
+        "avg_show": "0.2"
       },
       {
         "rank": 18,
         "id": 1550255,
         "name": "勇敢女孩合唱团",
         "release": "上映43天",
-        "box": 3633323,
-        "box_text": "351.0万",
-        "split_box_text": "347.8万",
-        "today_text": "3.63万",
-        "box_rate": "0.8%",
+        "box": 3852544,
+        "box_text": "351.2万",
+        "split_box_text": "348.0万",
+        "today_text": "3.85万",
+        "box_rate": "0.7%",
         "show_count": 10,
         "show_rate": "<0.1%",
-        "avg_seat": "81.7%",
-        "avg_show": "91.6"
+        "avg_seat": "87.2%",
+        "avg_show": "97.5"
       },
       {
         "rank": 19,
         "id": 1528455,
         "name": "我的身后是祖国",
         "release": "上映7天",
-        "box": 2916659,
-        "box_text": "115.9万",
-        "split_box_text": "114.8万",
-        "today_text": "2.91万",
-        "box_rate": "0.6%",
+        "box": 3406468,
+        "box_text": "116.4万",
+        "split_box_text": "115.3万",
+        "today_text": "3.40万",
+        "box_rate": "0.7%",
         "show_count": 370,
         "show_rate": "0.1%",
-        "avg_seat": "2.7%",
-        "avg_show": "2.5"
+        "avg_seat": "3.1%",
+        "avg_show": "2.8"
       },
       {
         "rank": 20,
         "id": 1595625,
         "name": "空枪",
         "release": "",
-        "box": 2482898,
+        "box": 2765891,
         "box_text": "6.70亿",
         "split_box_text": "5.96亿",
-        "today_text": "2.48万",
+        "today_text": "2.76万",
         "box_rate": "0.5%",
-        "show_count": 1580,
+        "show_count": 1581,
         "show_rate": "0.4%",
-        "avg_seat": "0.5%",
+        "avg_seat": "0.6%",
         "avg_show": "0.6"
       },
       {
@@ -316,27 +316,27 @@
         "id": 1292,
         "name": "海上钢琴师",
         "release": "",
-        "box": 2317142,
+        "box": 2437547,
         "box_text": "1.57亿",
         "split_box_text": "1.42亿",
-        "today_text": "2.31万",
+        "today_text": "2.43万",
         "box_rate": "0.5%",
-        "show_count": 696,
+        "show_count": 695,
         "show_rate": "0.2%",
-        "avg_seat": "0.7%",
-        "avg_show": "0.8"
+        "avg_seat": "0.8%",
+        "avg_show": "0.9"
       },
       {
         "rank": 22,
         "id": 1365977,
         "name": "无可替代的你",
         "release": "上映21天",
-        "box": 1561284,
-        "box_text": "2124.1万",
-        "split_box_text": "1858.3万",
-        "today_text": "1.56万",
+        "box": 1701716,
+        "box_text": "2124.2万",
+        "split_box_text": "1858.5万",
+        "today_text": "1.70万",
         "box_rate": "0.3%",
-        "show_count": 2984,
+        "show_count": 2993,
         "show_rate": "0.9%",
         "avg_seat": "0.1%",
         "avg_show": "0.2"
@@ -346,12 +346,12 @@
         "id": 1863222,
         "name": "金哲",
         "release": "上映12天",
-        "box": 1495409,
+        "box": 1498107,
         "box_text": "128.9万",
         "split_box_text": "114.7万",
         "today_text": "1.49万",
         "box_rate": "0.3%",
-        "show_count": 469,
+        "show_count": 470,
         "show_rate": "0.1%",
         "avg_seat": "0.8%",
         "avg_show": "0.8"
@@ -366,17 +366,32 @@
         "split_box_text": "232.0万",
         "today_text": "1.28万",
         "box_rate": "0.2%",
-        "show_count": 34,
+        "show_count": 35,
         "show_rate": "<0.1%",
-        "avg_seat": "5.6%",
-        "avg_show": "5.0"
+        "avg_seat": "5.4%",
+        "avg_show": "4.9"
       },
       {
         "rank": 25,
+        "id": 1563514,
+        "name": "心迷宫之三重罪",
+        "release": "上映25天",
+        "box": 1269039,
+        "box_text": "2598.4万",
+        "split_box_text": "2278.4万",
+        "today_text": "1.26万",
+        "box_rate": "0.2%",
+        "show_count": 3417,
+        "show_rate": "1.0%",
+        "avg_seat": "0.1%",
+        "avg_show": "0.1"
+      },
+      {
+        "rank": 26,
         "id": 1365174,
         "name": "密档",
         "release": "上映96天",
-        "box": 1254840,
+        "box": 1259881,
         "box_text": "2285.7万",
         "split_box_text": "2251.8万",
         "today_text": "1.25万",
@@ -384,47 +399,32 @@
         "show_count": 19,
         "show_rate": "<0.1%",
         "avg_seat": "17.4%",
-        "avg_show": "17.1"
-      },
-      {
-        "rank": 26,
-        "id": 1528975,
-        "name": "小猪佩奇·完美假期",
-        "release": "上映62天",
-        "box": 1212153,
-        "box_text": "8451.5万",
-        "split_box_text": "7476.3万",
-        "today_text": "1.21万",
-        "box_rate": "0.2%",
-        "show_count": 1088,
-        "show_rate": "0.3%",
-        "avg_seat": "0.3%",
-        "avg_show": "0.4"
+        "avg_show": "17.2"
       },
       {
         "rank": 27,
-        "id": 1563514,
-        "name": "心迷宫之三重罪",
-        "release": "上映25天",
-        "box": 1149937,
-        "box_text": "2598.2万",
-        "split_box_text": "2278.2万",
-        "today_text": "1.14万",
+        "id": 1528975,
+        "name": "小猪佩奇·完美假期",
+        "release": "上映62天",
+        "box": 1231145,
+        "box_text": "8451.5万",
+        "split_box_text": "7476.3万",
+        "today_text": "1.23万",
         "box_rate": "0.2%",
-        "show_count": 3410,
-        "show_rate": "1.0%",
-        "avg_seat": "0.1%",
-        "avg_show": "0.1"
+        "show_count": 1089,
+        "show_rate": "0.3%",
+        "avg_seat": "0.3%",
+        "avg_show": "0.4"
       },
       {
         "rank": 28,
         "id": 1872517,
         "name": "突破腊子口",
         "release": "上映5天",
-        "box": 1098534,
+        "box": 1120394,
         "box_text": "14.8万",
         "split_box_text": "14.2万",
-        "today_text": "1.09万",
+        "today_text": "1.12万",
         "box_rate": "0.2%",
         "show_count": 394,
         "show_rate": "0.1%",
@@ -436,48 +436,63 @@
         "id": 1587931,
         "name": "痴迷",
         "release": "",
-        "box": 1012041,
+        "box": 1089570,
         "box_text": "2.41亿",
         "split_box_text": "2.14亿",
-        "today_text": "1.01万",
+        "today_text": "1.08万",
         "box_rate": "0.2%",
-        "show_count": 874,
+        "show_count": 876,
         "show_rate": "0.2%",
-        "avg_seat": "0.3%",
-        "avg_show": "0.3"
+        "avg_seat": "0.4%",
+        "avg_show": "0.4"
       },
       {
         "rank": 30,
-        "id": 1545588,
-        "name": "四渡",
-        "release": "",
-        "box": 922142,
-        "box_text": "3.05亿",
-        "split_box_text": "2.82亿",
-        "today_text": "0.92万",
-        "box_rate": "0.2%",
-        "show_count": 155,
-        "show_rate": "<0.1%",
-        "avg_seat": "1.9%",
-        "avg_show": "1.9"
-      },
-      {
-        "rank": 31,
         "id": 1608027,
         "name": "小羊肖恩3：怪兽来袭",
         "release": "上映39天",
-        "box": 910214,
-        "box_text": "1559.3万",
+        "box": 941530,
+        "box_text": "1559.4万",
         "split_box_text": "1409.1万",
-        "today_text": "0.91万",
-        "box_rate": "0.2%",
-        "show_count": 1076,
+        "today_text": "0.94万",
+        "box_rate": "0.1%",
+        "show_count": 1078,
         "show_rate": "0.3%",
         "avg_seat": "0.2%",
         "avg_show": "0.2"
       },
       {
+        "rank": 31,
+        "id": 1545588,
+        "name": "四渡",
+        "release": "",
+        "box": 939678,
+        "box_text": "3.05亿",
+        "split_box_text": "2.82亿",
+        "today_text": "0.93万",
+        "box_rate": "0.1%",
+        "show_count": 157,
+        "show_rate": "<0.1%",
+        "avg_seat": "1.9%",
+        "avg_show": "1.9"
+      },
+      {
         "rank": 32,
+        "id": 1575819,
+        "name": "老师您辛苦了",
+        "release": "上映80天",
+        "box": 915000,
+        "box_text": "929.4万",
+        "split_box_text": "924.8万",
+        "today_text": "0.91万",
+        "box_rate": "0.1%",
+        "show_count": 3,
+        "show_rate": "<0.1%",
+        "avg_seat": "42.1%",
+        "avg_show": "61.0"
+      },
+      {
+        "rank": 33,
         "id": 1581770,
         "name": "花谢花又开",
         "release": "点映",
@@ -492,76 +507,61 @@
         "avg_show": "172.0"
       },
       {
-        "rank": 33,
-        "id": 1575819,
-        "name": "老师您辛苦了",
-        "release": "上映80天",
-        "box": 840000,
-        "box_text": "929.3万",
-        "split_box_text": "924.7万",
-        "today_text": "0.84万",
-        "box_rate": "0.1%",
-        "show_count": 3,
-        "show_rate": "<0.1%",
-        "avg_seat": "38.5%",
-        "avg_show": "56.0"
-      },
-      {
         "rank": 34,
         "id": 1502289,
         "name": "我们仅有一次的人生",
         "release": "上映25天",
-        "box": 825465,
+        "box": 843942,
         "box_text": "2100.5万",
         "split_box_text": "1809.1万",
-        "today_text": "0.82万",
+        "today_text": "0.84万",
         "box_rate": "0.1%",
-        "show_count": 1693,
+        "show_count": 1697,
         "show_rate": "0.5%",
-        "avg_seat": "0.1%",
+        "avg_seat": "0.2%",
         "avg_show": "0.2"
       },
       {
         "rank": 35,
-        "id": 1484929,
-        "name": "循环街区",
-        "release": "上映5天",
-        "box": 733822,
-        "box_text": "32.0万",
-        "split_box_text": "28.9万",
-        "today_text": "0.73万",
-        "box_rate": "0.1%",
-        "show_count": 2267,
-        "show_rate": "0.6%",
-        "avg_seat": "0.0%",
-        "avg_show": "<0.1"
-      },
-      {
-        "rank": 36,
         "id": 1462222,
         "name": "二十四味",
         "release": "上映5天",
-        "box": 731643,
-        "box_text": "20.9万",
-        "split_box_text": "18.8万",
-        "today_text": "0.73万",
+        "box": 828465,
+        "box_text": "21.0万",
+        "split_box_text": "18.9万",
+        "today_text": "0.82万",
         "box_rate": "0.1%",
         "show_count": 630,
         "show_rate": "0.1%",
         "avg_seat": "0.3%",
-        "avg_show": "0.3"
+        "avg_show": "0.4"
+      },
+      {
+        "rank": 36,
+        "id": 1484929,
+        "name": "循环街区",
+        "release": "上映5天",
+        "box": 755267,
+        "box_text": "32.1万",
+        "split_box_text": "28.9万",
+        "today_text": "0.75万",
+        "box_rate": "0.1%",
+        "show_count": 2266,
+        "show_rate": "0.6%",
+        "avg_seat": "0.1%",
+        "avg_show": "0.1"
       },
       {
         "rank": 37,
         "id": 1566940,
         "name": "我没错！",
         "release": "上映18天",
-        "box": 585943,
+        "box": 610349,
         "box_text": "915.3万",
-        "split_box_text": "809.5万",
-        "today_text": "0.58万",
+        "split_box_text": "809.6万",
+        "today_text": "0.61万",
         "box_rate": "0.1%",
-        "show_count": 1617,
+        "show_count": 1620,
         "show_rate": "0.4%",
         "avg_seat": "0.1%",
         "avg_show": "0.1"
@@ -571,14 +571,14 @@
         "id": 1663974,
         "name": "七犬特攻·沙漠惊天",
         "release": "上映4天",
-        "box": 571464,
-        "box_text": "7.9万",
-        "split_box_text": "7.2万",
-        "today_text": "0.57万",
+        "box": 605344,
+        "box_text": "8.0万",
+        "split_box_text": "7.3万",
+        "today_text": "0.60万",
         "box_rate": "0.1%",
-        "show_count": 717,
+        "show_count": 721,
         "show_rate": "0.2%",
-        "avg_seat": "0.1%",
+        "avg_seat": "0.2%",
         "avg_show": "0.2"
       },
       {
@@ -586,18 +586,48 @@
         "id": 1216378,
         "name": "像风一样自由",
         "release": "上映5天",
-        "box": 449864,
+        "box": 457961,
         "box_text": "4.1万",
         "split_box_text": "3.8万",
-        "today_text": "0.44万",
-        "box_rate": "0.1%",
-        "show_count": 448,
+        "today_text": "0.45万",
+        "box_rate": "<0.1%",
+        "show_count": 449,
         "show_rate": "0.1%",
         "avg_seat": "0.4%",
         "avg_show": "0.4"
       },
       {
         "rank": 40,
+        "id": 1375786,
+        "name": "去你的岛",
+        "release": "",
+        "box": 447242,
+        "box_text": "1.74亿",
+        "split_box_text": "1.54亿",
+        "today_text": "0.44万",
+        "box_rate": "<0.1%",
+        "show_count": 421,
+        "show_rate": "0.1%",
+        "avg_seat": "0.3%",
+        "avg_show": "0.3"
+      },
+      {
+        "rank": 41,
+        "id": 1521734,
+        "name": "汪汪队立大功大电影3：勇闯恐龙岛",
+        "release": "",
+        "box": 433763,
+        "box_text": "8840.1万",
+        "split_box_text": "7960.3万",
+        "today_text": "0.43万",
+        "box_rate": "<0.1%",
+        "show_count": 205,
+        "show_rate": "<0.1%",
+        "avg_seat": "0.6%",
+        "avg_show": "0.6"
+      },
+      {
+        "rank": 42,
         "id": 1531069,
         "name": "夫妻一场",
         "release": "上映19天",
@@ -610,36 +640,6 @@
         "show_rate": "<0.1%",
         "avg_seat": "4.9%",
         "avg_show": "3.6"
-      },
-      {
-        "rank": 41,
-        "id": 1521734,
-        "name": "汪汪队立大功大电影3：勇闯恐龙岛",
-        "release": "",
-        "box": 417700,
-        "box_text": "8840.0万",
-        "split_box_text": "7960.2万",
-        "today_text": "0.41万",
-        "box_rate": "<0.1%",
-        "show_count": 205,
-        "show_rate": "<0.1%",
-        "avg_seat": "0.6%",
-        "avg_show": "0.6"
-      },
-      {
-        "rank": 42,
-        "id": 1375786,
-        "name": "去你的岛",
-        "release": "",
-        "box": 406453,
-        "box_text": "1.74亿",
-        "split_box_text": "1.54亿",
-        "today_text": "0.40万",
-        "box_rate": "<0.1%",
-        "show_count": 420,
-        "show_rate": "0.1%",
-        "avg_seat": "0.3%",
-        "avg_show": "0.3"
       },
       {
         "rank": 43,
@@ -658,6 +658,21 @@
       },
       {
         "rank": 44,
+        "id": 1599810,
+        "name": "阴阳路惊魂",
+        "release": "上映33天",
+        "box": 373478,
+        "box_text": "468.7万",
+        "split_box_text": "412.4万",
+        "today_text": "0.37万",
+        "box_rate": "<0.1%",
+        "show_count": 593,
+        "show_rate": "0.1%",
+        "avg_seat": "0.2%",
+        "avg_show": "0.2"
+      },
+      {
+        "rank": 45,
         "id": 1418966,
         "name": "落凡尘",
         "release": "",
@@ -672,26 +687,26 @@
         "avg_show": "5.7"
       },
       {
-        "rank": 45,
-        "id": 1599810,
-        "name": "阴阳路惊魂",
-        "release": "上映33天",
-        "box": 358261,
-        "box_text": "468.7万",
-        "split_box_text": "412.4万",
-        "today_text": "0.35万",
+        "rank": 46,
+        "id": 1469922,
+        "name": "清气满乾坤",
+        "release": "上映24天",
+        "box": 349447,
+        "box_text": "61.8万",
+        "split_box_text": "58.7万",
+        "today_text": "0.34万",
         "box_rate": "<0.1%",
-        "show_count": 592,
-        "show_rate": "0.1%",
-        "avg_seat": "0.2%",
-        "avg_show": "0.2"
+        "show_count": 64,
+        "show_rate": "<0.1%",
+        "avg_seat": "1.5%",
+        "avg_show": "1.6"
       },
       {
-        "rank": 46,
+        "rank": 47,
         "id": 246966,
         "name": "疾速追杀",
         "release": "上映33天",
-        "box": 316452,
+        "box": 317941,
         "box_text": "2972.9万",
         "split_box_text": "2656.6万",
         "today_text": "0.31万",
@@ -702,56 +717,56 @@
         "avg_show": "0.1"
       },
       {
-        "rank": 47,
+        "rank": 48,
         "id": 1511601,
         "name": "民宿惊魂",
         "release": "上映32天",
-        "box": 306988,
+        "box": 310607,
         "box_text": "842.0万",
         "split_box_text": "710.7万",
-        "today_text": "0.30万",
+        "today_text": "0.31万",
         "box_rate": "<0.1%",
-        "show_count": 624,
+        "show_count": 618,
         "show_rate": "0.1%",
         "avg_seat": "0.1%",
         "avg_show": "0.2"
       },
       {
-        "rank": 48,
+        "rank": 49,
         "id": 1578266,
         "name": "重生2",
         "release": "上映60天",
-        "box": 275588,
+        "box": 305065,
         "box_text": "7295.9万",
         "split_box_text": "6490.4万",
-        "today_text": "0.27万",
+        "today_text": "0.30万",
         "box_rate": "<0.1%",
-        "show_count": 663,
+        "show_count": 662,
         "show_rate": "0.2%",
         "avg_seat": "0.1%",
         "avg_show": "0.1"
       },
       {
-        "rank": 49,
-        "id": 1469922,
-        "name": "清气满乾坤",
-        "release": "上映24天",
-        "box": 271885,
-        "box_text": "61.7万",
-        "split_box_text": "58.6万",
+        "rank": 50,
+        "id": 1519941,
+        "name": "乌龙镇",
+        "release": "上映4天",
+        "box": 272803,
+        "box_text": "30.1万",
+        "split_box_text": "29.2万",
         "today_text": "0.27万",
         "box_rate": "<0.1%",
-        "show_count": 64,
-        "show_rate": "<0.1%",
-        "avg_seat": "1.1%",
-        "avg_show": "1.2"
+        "show_count": 872,
+        "show_rate": "0.2%",
+        "avg_seat": "0.1%",
+        "avg_show": "0.1"
       },
       {
-        "rank": 50,
+        "rank": 51,
         "id": 1256044,
         "name": "戴帽子的猫",
         "release": "上映26天",
-        "box": 268356,
+        "box": 268638,
         "box_text": "872.0万",
         "split_box_text": "797.7万",
         "today_text": "0.26万",
@@ -762,7 +777,7 @@
         "avg_show": "<0.1"
       },
       {
-        "rank": 51,
+        "rank": 52,
         "id": 1413457,
         "name": "彩色的明天",
         "release": "上映3天",
@@ -777,37 +792,37 @@
         "avg_show": "2.2"
       },
       {
-        "rank": 52,
-        "id": 1519941,
-        "name": "乌龙镇",
-        "release": "上映4天",
-        "box": 265570,
-        "box_text": "30.1万",
-        "split_box_text": "29.2万",
-        "today_text": "0.26万",
-        "box_rate": "<0.1%",
-        "show_count": 871,
-        "show_rate": "0.2%",
-        "avg_seat": "0.1%",
-        "avg_show": "<0.1"
-      },
-      {
         "rank": 53,
         "id": 1640476,
         "name": "生日快乐",
         "release": "上映40天",
-        "box": 231626,
+        "box": 242671,
         "box_text": "469.8万",
         "split_box_text": "421.7万",
-        "today_text": "0.23万",
+        "today_text": "0.24万",
         "box_rate": "<0.1%",
-        "show_count": 166,
+        "show_count": 165,
         "show_rate": "<0.1%",
-        "avg_seat": "0.3%",
+        "avg_seat": "0.4%",
         "avg_show": "0.4"
       },
       {
         "rank": 54,
+        "id": 1447558,
+        "name": "霹雳英雄：素还真",
+        "release": "上映12天",
+        "box": 228471,
+        "box_text": "112.8万",
+        "split_box_text": "102.1万",
+        "today_text": "0.22万",
+        "box_rate": "<0.1%",
+        "show_count": 440,
+        "show_rate": "0.1%",
+        "avg_seat": "0.1%",
+        "avg_show": "0.2"
+      },
+      {
+        "rank": 55,
         "id": 1519742,
         "name": "塞伦盖提大草原",
         "release": "展映",
@@ -822,41 +837,41 @@
         "avg_show": "44.0"
       },
       {
-        "rank": 55,
-        "id": 1447558,
-        "name": "霹雳英雄：素还真",
-        "release": "上映12天",
-        "box": 217985,
-        "box_text": "112.8万",
-        "split_box_text": "102.1万",
-        "today_text": "0.21万",
-        "box_rate": "<0.1%",
-        "show_count": 440,
-        "show_rate": "0.1%",
-        "avg_seat": "0.1%",
-        "avg_show": "0.1"
-      },
-      {
         "rank": 56,
         "id": 1775181,
         "name": "追光者",
         "release": "上映70天",
-        "box": 192845,
+        "box": 193642,
         "box_text": "244.9万",
         "split_box_text": "243.6万",
         "today_text": "0.19万",
         "box_rate": "<0.1%",
         "show_count": 6,
         "show_rate": "<0.1%",
-        "avg_seat": "6.0%",
-        "avg_show": "8.7"
+        "avg_seat": "6.7%",
+        "avg_show": "8.5"
       },
       {
         "rank": 57,
+        "id": 1487834,
+        "name": "熊孩子·探险熊兵",
+        "release": "",
+        "box": 156824,
+        "box_text": "186.6万",
+        "split_box_text": "177.9万",
+        "today_text": "0.15万",
+        "box_rate": "<0.1%",
+        "show_count": 1,
+        "show_rate": "<0.1%",
+        "avg_seat": "54.0%",
+        "avg_show": "40.0"
+      },
+      {
+        "rank": 58,
         "id": 75313,
         "name": "杀死比尔：血色全传",
         "release": "上映89天",
-        "box": 145985,
+        "box": 146522,
         "box_text": "4957.5万",
         "split_box_text": "4483.6万",
         "today_text": "0.14万",
@@ -864,21 +879,6 @@
         "show_count": 37,
         "show_rate": "<0.1%",
         "avg_seat": "1.1%",
-        "avg_show": "0.7"
-      },
-      {
-        "rank": 58,
-        "id": 1600025,
-        "name": "梦寻苏毗女儿国",
-        "release": "上映29天",
-        "box": 141302,
-        "box_text": "114.1万",
-        "split_box_text": "108.9万",
-        "today_text": "0.14万",
-        "box_rate": "<0.1%",
-        "show_count": 58,
-        "show_rate": "<0.1%",
-        "avg_seat": "0.8%",
         "avg_show": "0.8"
       },
       {
@@ -886,18 +886,33 @@
         "id": 1519937,
         "name": "三国第一部：争洛阳",
         "release": "",
-        "box": 133694,
+        "box": 143462,
         "box_text": "1.04亿",
         "split_box_text": "9343.7万",
-        "today_text": "0.13万",
+        "today_text": "0.14万",
         "box_rate": "<0.1%",
-        "show_count": 225,
+        "show_count": 224,
         "show_rate": "<0.1%",
         "avg_seat": "0.2%",
         "avg_show": "0.2"
       },
       {
         "rank": 60,
+        "id": 1600025,
+        "name": "梦寻苏毗女儿国",
+        "release": "上映29天",
+        "box": 143441,
+        "box_text": "114.1万",
+        "split_box_text": "108.9万",
+        "today_text": "0.14万",
+        "box_rate": "<0.1%",
+        "show_count": 58,
+        "show_rate": "<0.1%",
+        "avg_seat": "0.9%",
+        "avg_show": "0.9"
+      },
+      {
+        "rank": 61,
         "id": 1528418,
         "name": "长大的儿童",
         "release": "上映16天",
@@ -912,7 +927,7 @@
         "avg_show": "3.2"
       },
       {
-        "rank": 61,
+        "rank": 62,
         "id": 1371106,
         "name": "敦煌英雄",
         "release": "上映68天",
@@ -927,52 +942,67 @@
         "avg_show": "2.3"
       },
       {
-        "rank": 62,
+        "rank": 63,
         "id": 1812825,
         "name": "武汉任务",
         "release": "上映44天",
-        "box": 86761,
+        "box": 86808,
         "box_text": "32.4万",
         "split_box_text": "32.1万",
         "today_text": "0.08万",
         "box_rate": "<0.1%",
         "show_count": 1,
         "show_rate": "<0.1%",
-        "avg_seat": "20.1%",
-        "avg_show": "27.0"
-      },
-      {
-        "rank": 63,
-        "id": 1366184,
-        "name": "深度安静",
-        "release": "上映13天",
-        "box": 70779,
-        "box_text": "33.6万",
-        "split_box_text": "31.0万",
-        "today_text": "0.07万",
-        "box_rate": "<0.1%",
-        "show_count": 137,
-        "show_rate": "<0.1%",
-        "avg_seat": "0.0%",
-        "avg_show": "0.1"
+        "avg_seat": "22.3%",
+        "avg_show": "30.0"
       },
       {
         "rank": 64,
+        "id": 1668176,
+        "name": "那山那水",
+        "release": "",
+        "box": 77270,
+        "box_text": "387.6万",
+        "split_box_text": "385.5万",
+        "today_text": "0.07万",
+        "box_rate": "<0.1%",
+        "show_count": 1,
+        "show_rate": "<0.1%",
+        "avg_seat": "35.8%",
+        "avg_show": "28.0"
+      },
+      {
+        "rank": 65,
         "id": 1478932,
         "name": "登月（第一部）",
         "release": "",
-        "box": 70000,
+        "box": 74000,
         "box_text": "336.7万",
         "split_box_text": "327.0万",
         "today_text": "0.07万",
         "box_rate": "<0.1%",
         "show_count": 2,
         "show_rate": "<0.1%",
-        "avg_seat": "10.5%",
-        "avg_show": "9.0"
+        "avg_seat": "11.1%",
+        "avg_show": "9.5"
       },
       {
-        "rank": 65,
+        "rank": 66,
+        "id": 1366184,
+        "name": "深度安静",
+        "release": "上映13天",
+        "box": 71228,
+        "box_text": "33.6万",
+        "split_box_text": "31.0万",
+        "today_text": "0.07万",
+        "box_rate": "<0.1%",
+        "show_count": 139,
+        "show_rate": "<0.1%",
+        "avg_seat": "0.1%",
+        "avg_show": "0.1"
+      },
+      {
+        "rank": 67,
         "id": 1583836,
         "name": "请把后背交给我",
         "release": "",
@@ -987,37 +1017,37 @@
         "avg_show": "3.3"
       },
       {
-        "rank": 66,
-        "id": 1668176,
-        "name": "那山那水",
-        "release": "",
-        "box": 61275,
-        "box_text": "387.6万",
-        "split_box_text": "385.5万",
-        "today_text": "0.06万",
-        "box_rate": "<0.1%",
-        "show_count": 1,
-        "show_rate": "<0.1%",
-        "avg_seat": "28.1%",
-        "avg_show": "22.0"
-      },
-      {
-        "rank": 67,
+        "rank": 68,
         "id": 1502821,
         "name": "凤凰山下·词",
         "release": "上映4天",
-        "box": 50108,
+        "box": 50337,
         "box_text": "1.6万",
         "split_box_text": "1.5万",
         "today_text": "0.05万",
         "box_rate": "<0.1%",
         "show_count": 12,
         "show_rate": "<0.1%",
-        "avg_seat": "1.1%",
-        "avg_show": "1.2"
+        "avg_seat": "1.2%",
+        "avg_show": "1.3"
       },
       {
-        "rank": 68,
+        "rank": 69,
+        "id": 1499664,
+        "name": "愤怒的老虎",
+        "release": "上映40天",
+        "box": 45839,
+        "box_text": "335.9万",
+        "split_box_text": "296.5万",
+        "today_text": "0.04万",
+        "box_rate": "<0.1%",
+        "show_count": 12,
+        "show_rate": "<0.1%",
+        "avg_seat": "1.2%",
+        "avg_show": "1.4"
+      },
+      {
+        "rank": 70,
         "id": 1520561,
         "name": "谢谢你的包容",
         "release": "上映18天",
@@ -1028,11 +1058,26 @@
         "box_rate": "<0.1%",
         "show_count": 18,
         "show_rate": "<0.1%",
-        "avg_seat": "0.7%",
+        "avg_seat": "0.8%",
         "avg_show": "0.6"
       },
       {
-        "rank": 69,
+        "rank": 71,
+        "id": 1455644,
+        "name": "牛来",
+        "release": "",
+        "box": 29954,
+        "box_text": "6437.2万",
+        "split_box_text": "5521.6万",
+        "today_text": "0.02万",
+        "box_rate": "<0.1%",
+        "show_count": 48,
+        "show_rate": "<0.1%",
+        "avg_seat": "0.3%",
+        "avg_show": "0.3"
+      },
+      {
+        "rank": 72,
         "id": 1510966,
         "name": "爷爷奶奶那些事",
         "release": "上映22天",
@@ -1047,7 +1092,7 @@
         "avg_show": "0.2"
       },
       {
-        "rank": 70,
+        "rank": 73,
         "id": 1522873,
         "name": "抓特务",
         "release": "",
@@ -1062,7 +1107,7 @@
         "avg_show": "0.7"
       },
       {
-        "rank": 71,
+        "rank": 74,
         "id": 1478862,
         "name": "世界日出时",
         "release": "上映4天",
@@ -1077,7 +1122,7 @@
         "avg_show": "0.7"
       },
       {
-        "rank": 72,
+        "rank": 75,
         "id": 1500534,
         "name": "一个夜晚与三个夏天",
         "release": "上映50天",
@@ -1092,22 +1137,7 @@
         "avg_show": "0.8"
       },
       {
-        "rank": 73,
-        "id": 1499664,
-        "name": "愤怒的老虎",
-        "release": "上映40天",
-        "box": 25436,
-        "box_text": "335.9万",
-        "split_box_text": "296.5万",
-        "today_text": "0.02万",
-        "box_rate": "<0.1%",
-        "show_count": 12,
-        "show_rate": "<0.1%",
-        "avg_seat": "0.7%",
-        "avg_show": "0.8"
-      },
-      {
-        "rank": 74,
+        "rank": 76,
         "id": 1516940,
         "name": "象行记",
         "release": "上映40天",
@@ -1122,22 +1152,7 @@
         "avg_show": "0.2"
       },
       {
-        "rank": 75,
-        "id": 1455644,
-        "name": "牛来",
-        "release": "",
-        "box": 25146,
-        "box_text": "6437.2万",
-        "split_box_text": "5521.6万",
-        "today_text": "0.02万",
-        "box_rate": "<0.1%",
-        "show_count": 48,
-        "show_rate": "<0.1%",
-        "avg_seat": "0.2%",
-        "avg_show": "0.3"
-      },
-      {
-        "rank": 76,
+        "rank": 77,
         "id": 298609,
         "name": "笑傲江湖2：东方不败",
         "release": "上映33天",
@@ -1152,7 +1167,7 @@
         "avg_show": "0.2"
       },
       {
-        "rank": 77,
+        "rank": 78,
         "id": 1595704,
         "name": "三星堆：未来往事",
         "release": "上映40天",
@@ -1167,7 +1182,7 @@
         "avg_show": "0.2"
       },
       {
-        "rank": 78,
+        "rank": 79,
         "id": 1528825,
         "name": "琴弓师",
         "release": "上映15天",
@@ -1182,7 +1197,7 @@
         "avg_show": "0.5"
       },
       {
-        "rank": 79,
+        "rank": 80,
         "id": 1452520,
         "name": "一生交给党",
         "release": "",
@@ -1197,7 +1212,7 @@
         "avg_show": "1.5"
       },
       {
-        "rank": 80,
+        "rank": 81,
         "id": 1300512,
         "name": "大熊雨林",
         "release": "上映88天",
@@ -1212,11 +1227,11 @@
         "avg_show": "0.3"
       },
       {
-        "rank": 81,
+        "rank": 82,
         "id": 1526676,
         "name": "佟佟的异想世界",
         "release": "上映5天",
-        "box": 6400,
+        "box": 6432,
         "box_text": "1.5万",
         "split_box_text": "1.4万",
         "today_text": "0.00万",
@@ -1227,7 +1242,7 @@
         "avg_show": "0.1"
       },
       {
-        "rank": 82,
+        "rank": 83,
         "id": 1514180,
         "name": "一朵山花别样红",
         "release": "上映26天",
@@ -1242,7 +1257,7 @@
         "avg_show": "0.3"
       },
       {
-        "rank": 83,
+        "rank": 84,
         "id": 1528327,
         "name": "数到三",
         "release": "上映96天",
@@ -1257,7 +1272,7 @@
         "avg_show": "0.3"
       },
       {
-        "rank": 84,
+        "rank": 85,
         "id": 246082,
         "name": "夏洛特烦恼",
         "release": "",
@@ -1272,7 +1287,7 @@
         "avg_show": "0.3"
       },
       {
-        "rank": 85,
+        "rank": 86,
         "id": 1523881,
         "name": "忽如一夜春风来",
         "release": "上映21天",
@@ -1287,7 +1302,7 @@
         "avg_show": "<0.1"
       },
       {
-        "rank": 86,
+        "rank": 87,
         "id": 1545615,
         "name": "河的女儿",
         "release": "",
@@ -1302,11 +1317,11 @@
         "avg_show": "0.1"
       },
       {
-        "rank": 87,
+        "rank": 88,
         "id": 1589519,
         "name": "我的世界没有我",
         "release": "",
-        "box": 3821,
+        "box": 3843,
         "box_text": "1151.8万",
         "split_box_text": "1137.2万",
         "today_text": "0.00万",
@@ -1317,7 +1332,7 @@
         "avg_show": "<0.1"
       },
       {
-        "rank": 88,
+        "rank": 89,
         "id": 1547596,
         "name": "麻将女王",
         "release": "上映26天",
@@ -1332,7 +1347,7 @@
         "avg_show": "0.2"
       },
       {
-        "rank": 89,
+        "rank": 90,
         "id": 1413048,
         "name": "蔓延",
         "release": "点映",
@@ -1345,6 +1360,21 @@
         "show_rate": "<0.1%",
         "avg_seat": "0.1%",
         "avg_show": "0.2"
+      },
+      {
+        "rank": 91,
+        "id": 1358853,
+        "name": "神奇画笔之南极王国",
+        "release": "上映25天",
+        "box": 3000,
+        "box_text": "9.3万",
+        "split_box_text": "8.0万",
+        "today_text": "0.00万",
+        "box_rate": "<0.1%",
+        "show_count": 24,
+        "show_rate": "<0.1%",
+        "avg_seat": "0.0%",
+        "avg_show": "<0.1"
       }
     ],
     "_cache": "fresh"
@@ -1352,13 +1382,13 @@
   "douban": {
     "source": "豆瓣电影",
     "source_url": "https://movie.douban.com/chart",
-    "updated_at": "2026-12-01T06:27:33.143Z",
+    "updated_at": "2026-12-01T06:51:27.134Z",
     "movies": [
       {
         "rank": 1,
         "name": "可能的爱",
         "rating": "8.6",
-        "votes": "95017",
+        "votes": "95044",
         "url": "https://movie.douban.com/subject/36847425/",
         "intro": "2026-09-06(威尼斯电影节) / 2026-09-23(韩国) / 2026-11-06(韩国网络) / 全度妍 / 薛景求 / 赵寅成 / 赵汝贞 / 郑燮 / 曺柔理 / 崔珉 / 姜昌权 / 全云重 / 李柱焕 / 韩国 / 李沧东 / 166分钟 / 可能的爱 / 剧情 / 爱情 / 李沧东 Chang"
       },
@@ -1366,7 +1396,7 @@
         "rank": 2,
         "name": "黑球",
         "rating": "8.7",
-        "votes": "51342",
+        "votes": "51354",
         "url": "https://movie.douban.com/subject/37215318/",
         "intro": "2026-05-21(戛纳电影节) / 2026-09-25(西班牙) / 2026-12-16(法国) / 吉塔里卡·德拉富恩特 / 米格尔·贝尔纳尔德阿尤 / 米洛·基菲斯 / 卡洛斯·冈萨雷斯 / 佩内洛普·克鲁兹 / 纳塔利娅·德·莫利纳 / 安东尼奥·德·拉·托雷 / 格伦·克洛斯 / 洛拉·杜埃尼亚斯..."
       },
@@ -1374,7 +1404,7 @@
         "rank": 3,
         "name": "一切如你所见",
         "rating": "8.6",
-        "votes": "27344",
+        "votes": "27360",
         "url": "https://movie.douban.com/subject/38643086/",
         "intro": "2026-09-06(特柳赖德电影节) / 2026-10-16(美国) / 伊丽莎白·霍姆斯 / 内森·菲尔德 / 比利·埃文斯 / 阿曼达·塞弗里德 / 克里斯托弗·阿波特 / 兰斯·奥本海姆 / 加里·维尔姆斯 / 菲利普·安德瑞·波铁洛 / 尼克·乔克西 / 埃丽卡·艾农 / 美国..."
       },
@@ -1398,7 +1428,7 @@
         "rank": 6,
         "name": "峡湾",
         "rating": "8.0",
-        "votes": "13400",
+        "votes": "13416",
         "url": "https://movie.douban.com/subject/37168181/",
         "intro": "2026-05-18(戛纳电影节) / 2026-06-13(罗马尼亚) / 2026-08-19(法国) / 2026-09-04(挪威) / 2026-10-02(瑞典) / 塞巴斯蒂安·斯坦 / 雷娜特·赖因斯夫 / 丽莎·卡勒希德 / 艾伦·多丽特·彼得森 / 丽莎·洛文·孔斯利 / 亨里克·伦德·奥尔森 / "
       },
@@ -1406,7 +1436,7 @@
         "rank": 7,
         "name": "懦夫",
         "rating": "7.5",
-        "votes": "6655",
+        "votes": "6659",
         "url": "https://movie.douban.com/subject/37148241/",
         "intro": "2026-05-21(戛纳电影节) / 2026-10-21(比利时) / 2026-11-18(法国) / 伊曼纽尔·马基亚 / 瓦伦丁·坎帕涅 / 威廉·德·史瑞佛 / 鲍里斯·布沙 / 马蒂厄·卡彭蒂埃 / 马科斯·科洛尼 / 杰罗姆·德·法卢瓦兹 / 阿伦·迪诺夫 / 弗雷德里科·厄拉利 / 安娜埃尔·富尼耶."
       },
@@ -1414,7 +1444,7 @@
         "rank": 8,
         "name": "突如其来",
         "rating": "7.7",
-        "votes": "11139",
+        "votes": "11142",
         "url": "https://movie.douban.com/subject/37342630/",
         "intro": "2026-05-15(戛纳电影节) / 2026-06-19(日本) / 2026-08-12(法国) / 2026(中国大陆) / 维尔日妮·埃菲拉 / 冈本多绪 / 长塚京三 / 黑崎煌代 / 让-查理·克里切特 / 玛丽·布奈尔 / 罗曼·科塔德 / 玛丽·德纳尔诺 / 加百列·达曼尼 / 艾洛伊斯·扬哈德..."
       },
@@ -1422,7 +1452,7 @@
         "rank": 9,
         "name": "八仙！",
         "rating": "8.2",
-        "votes": "526702",
+        "votes": "526727",
         "url": "https://movie.douban.com/subject/36882191/",
         "intro": "2026-07-18(中国大陆) / 陈浩 / 李绍哲 / 立冬 / 果子哥哥 / 董天弋 / 喻鹏力 / 黄豫硕 / 张运气 / 邓先森 / 曹知善 / 中国大陆 / 牟正洋 / 2026-07-08 21:20 / 144分钟 / 喜剧 / 动画 / 奇幻 / 冒险 / 牟正洋 / 汉语普通话"
       },
@@ -1430,7 +1460,7 @@
         "rank": 10,
         "name": "逃出布迪秀",
         "rating": "7.3",
-        "votes": "45887",
+        "votes": "45894",
         "url": "https://movie.douban.com/subject/37446297/",
         "intro": "2026-01-22(圣丹斯电影节) / 2026-08-28(美国) / 德莱尼·奎因 / 科甘-迈克尔·凯 / 克里斯汀·米利欧缇 / 凯莱布·威廉姆斯 / 托弗·格雷斯 / 特里斯坦·博德斯 / 麦迪逊·波兰 / 卢克·斯皮克曼 / 帕顿·奥斯瓦尔特 / 克林特·霍华德 / 美国 / 加斯帕·凯利..."
       }
@@ -1441,7 +1471,7 @@
     "source": "The Numbers",
     "source_url": "https://www.the-numbers.com/box-office-chart/weekend/2026/11/27",
     "chart_date": "2026-11-27",
-    "updated_at": "2026-12-01T06:27:34.651Z",
+    "updated_at": "2026-12-01T06:51:24.906Z",
     "movies": [
       {
         "rank": 1,
@@ -1528,18 +1558,8 @@
   },
   "insights": {
     "source": "公开新闻页面",
-    "updated_at": "2026-12-01T06:27:33.145Z",
+    "updated_at": "2026-12-01T06:51:28.972Z",
     "articles": [
-      {
-        "title": "国内首部获龙标AI电影上映，产业链迎来新变量",
-        "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/136047.html",
-        "tag": "AI 电影",
-        "headline": "国内首部获龙标AI电影上映，产业链迎来新变量",
-        "summary": "",
-        "date": "",
-        "fetched_at": "2026-12-01T06:27:33.009Z",
-        "ok": true
-      },
       {
         "title": "从网文IP到虚拟艺人：AI如何重排影视产业链的价值版图",
         "url": "https://news.qq.com/rain/a/20261126A0D34200",
@@ -1547,7 +1567,7 @@
         "headline": "从网文IP到虚拟艺人：AI如何重排影视产业链的价值版图",
         "summary": "文丨卓玛编辑丨李壮微短剧及漫剧市场规模已达千亿元，逼近电影票房两倍。AI正沿IP、制作、平台三环节重排影视产业链：网文IP是源头，制作成本降八成，平台分账重构变现，原生AI艺人也已登场。 2026年以来，AI影视内容加速从概念验证走向规模化落地。AI剧漫剧供给爆发式增长，前8个月上线的43万部微短剧中，AI剧占比超九成；国内首部获公映许可的AI院线长片《三星堆：未来往事》也于10月登上大银幕。AI已深度渗透影视产业，但热闹之下，分化同样清晰——爆款仍依赖IP，商业化尚待验证。短剧千亿市场规模打底机构看好AI影视财信",
         "date": "2026-11-26T17:31:08+08:00",
-        "fetched_at": "2026-12-01T06:27:33.039Z",
+        "fetched_at": "2026-12-01T06:51:25.578Z",
         "ok": true
       },
       {
@@ -1557,7 +1577,17 @@
         "headline": "人工智能技术驱动中国影视产业变革",
         "summary": "7月22日拍摄的位于天府长岛数字文创园内的元创岛OPC社区。园内已有70余家数字文创企业落户。新华社记者 胥冰洁 摄 新华社北京9月17日电 题：人工智能技术驱动中国影视产业变革 新华社记者 在位于江苏苏州的影视相关产业园一间办公室内，秦文山盯着屏幕上的视频时间轴，画面、音效、字幕、特效层层叠叠。他敲下回车键，后台...",
         "date": "2026-09-17T15:12:59+08:00",
-        "fetched_at": "2026-12-01T06:27:33.145Z",
+        "fetched_at": "2026-12-01T06:51:26.777Z",
+        "ok": true
+      },
+      {
+        "title": "国内首部获龙标AI电影上映，产业链迎来新变量",
+        "url": "https://jnzstatic.cs.com.cn/zzb/htmlInfo/136047.html",
+        "tag": "AI 电影",
+        "headline": "国内首部获龙标AI电影上映，产业链迎来新变量",
+        "summary": "",
+        "date": "",
+        "fetched_at": "2026-12-01T06:51:28.972Z",
         "ok": true
       }
     ],
@@ -1566,16 +1596,16 @@
   "weibo": {
     "source": "微博热搜",
     "source_url": "https://weibo.com/",
-    "updated_at": "2026-12-01T06:27:33.071Z",
+    "updated_at": "2026-12-01T06:51:27.468Z",
     "captured_date": "2026-12-01",
-    "total": 51,
+    "total": 54,
     "entertainment": [
       {
         "rank": 2,
         "word": "星光大赏首批阵容官宣",
-        "heat": 1005803,
+        "heat": 942232,
         "category": "",
-        "label": "沸",
+        "label": "热",
         "flag_desc": "盛典",
         "url": "https://s.weibo.com/weibo?q=%23%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23",
         "source": "热搜榜"
@@ -1583,7 +1613,7 @@
       {
         "rank": 11,
         "word": "郑中基宣布离婚",
-        "heat": 322526,
+        "heat": 396125,
         "category": "",
         "label": "新",
         "flag_desc": "",
@@ -1591,19 +1621,9 @@
         "source": "热搜榜"
       },
       {
-        "rank": 14,
-        "word": "王耀庆被曝离婚仅托人别追问",
-        "heat": 320036,
-        "category": "",
-        "label": "热",
-        "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%80%E5%BA%86%E8%A2%AB%E6%9B%9D%E7%A6%BB%E5%A9%9A%E4%BB%85%E6%89%98%E4%BA%BA%E5%88%AB%E8%BF%BD%E9%97%AE%23",
-        "source": "热搜榜"
-      },
-      {
-        "rank": 23,
+        "rank": 12,
         "word": "曝王耀庆已离婚",
-        "heat": 313577,
+        "heat": 393685,
         "category": "",
         "label": "热",
         "flag_desc": "",
@@ -1611,9 +1631,19 @@
         "source": "热搜榜"
       },
       {
-        "rank": 27,
+        "rank": 22,
+        "word": "王耀庆被曝离婚仅托人别追问",
+        "heat": 370415,
+        "category": "",
+        "label": "热",
+        "flag_desc": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%80%E5%BA%86%E8%A2%AB%E6%9B%9D%E7%A6%BB%E5%A9%9A%E4%BB%85%E6%89%98%E4%BA%BA%E5%88%AB%E8%BF%BD%E9%97%AE%23",
+        "source": "热搜榜"
+      },
+      {
+        "rank": 25,
         "word": "张杰跨年演唱会官宣",
-        "heat": 309923,
+        "heat": 341560,
         "category": "",
         "label": "新",
         "flag_desc": "",
@@ -1621,19 +1651,9 @@
         "source": "热搜榜"
       },
       {
-        "rank": 28,
-        "word": "XLG官宣ZmjjKK加入",
-        "heat": 303172,
-        "category": "",
-        "label": "",
-        "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5%23",
-        "source": "热搜榜"
-      },
-      {
         "rank": 30,
         "word": "2026尖叫之夜阵容持续官宣",
-        "heat": 301392,
+        "heat": 315708,
         "category": "",
         "label": "",
         "flag_desc": "综艺",
@@ -1641,13 +1661,13 @@
         "source": "热搜榜"
       },
       {
-        "rank": 48,
-        "word": "先出发再说官宣李沁",
-        "heat": 200056,
+        "rank": 37,
+        "word": "XLG官宣ZmjjKK加入",
+        "heat": 229121,
         "category": "",
         "label": "",
-        "flag_desc": "综艺",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%85%88%E5%87%BA%E5%8F%91%E5%86%8D%E8%AF%B4%E5%AE%98%E5%AE%A3%E6%9D%8E%E6%B2%81%23",
+        "flag_desc": "",
+        "url": "https://s.weibo.com/weibo?q=%23XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5%23",
         "source": "热搜榜"
       }
     ],
@@ -1655,9 +1675,9 @@
       {
         "rank": 2,
         "word": "星光大赏首批阵容官宣",
-        "heat": 1005803,
+        "heat": 942232,
         "category": "",
-        "label": "沸",
+        "label": "热",
         "flag_desc": "盛典",
         "url": "https://s.weibo.com/weibo?q=%23%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23",
         "source": "热搜榜"
@@ -1665,7 +1685,7 @@
       {
         "rank": 11,
         "word": "郑中基宣布离婚",
-        "heat": 322526,
+        "heat": 396125,
         "category": "",
         "label": "新",
         "flag_desc": "",
@@ -1673,19 +1693,9 @@
         "source": "热搜榜"
       },
       {
-        "rank": 14,
-        "word": "王耀庆被曝离婚仅托人别追问",
-        "heat": 320036,
-        "category": "",
-        "label": "热",
-        "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%80%E5%BA%86%E8%A2%AB%E6%9B%9D%E7%A6%BB%E5%A9%9A%E4%BB%85%E6%89%98%E4%BA%BA%E5%88%AB%E8%BF%BD%E9%97%AE%23",
-        "source": "热搜榜"
-      },
-      {
-        "rank": 23,
+        "rank": 12,
         "word": "曝王耀庆已离婚",
-        "heat": 313577,
+        "heat": 393685,
         "category": "",
         "label": "热",
         "flag_desc": "",
@@ -1693,9 +1703,19 @@
         "source": "热搜榜"
       },
       {
-        "rank": 27,
+        "rank": 22,
+        "word": "王耀庆被曝离婚仅托人别追问",
+        "heat": 370415,
+        "category": "",
+        "label": "热",
+        "flag_desc": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E7%8E%8B%E8%80%80%E5%BA%86%E8%A2%AB%E6%9B%9D%E7%A6%BB%E5%A9%9A%E4%BB%85%E6%89%98%E4%BA%BA%E5%88%AB%E8%BF%BD%E9%97%AE%23",
+        "source": "热搜榜"
+      },
+      {
+        "rank": 25,
         "word": "张杰跨年演唱会官宣",
-        "heat": 309923,
+        "heat": 341560,
         "category": "",
         "label": "新",
         "flag_desc": "",
@@ -1703,19 +1723,9 @@
         "source": "热搜榜"
       },
       {
-        "rank": 28,
-        "word": "XLG官宣ZmjjKK加入",
-        "heat": 303172,
-        "category": "",
-        "label": "",
-        "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5%23",
-        "source": "热搜榜"
-      },
-      {
         "rank": 30,
         "word": "2026尖叫之夜阵容持续官宣",
-        "heat": 301392,
+        "heat": 315708,
         "category": "",
         "label": "",
         "flag_desc": "综艺",
@@ -1723,23 +1733,13 @@
         "source": "热搜榜"
       },
       {
-        "rank": 48,
-        "word": "先出发再说官宣李沁",
-        "heat": 200056,
-        "category": "",
-        "label": "",
-        "flag_desc": "综艺",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%85%88%E5%87%BA%E5%8F%91%E5%86%8D%E8%AF%B4%E5%AE%98%E5%AE%A3%E6%9D%8E%E6%B2%81%23",
-        "source": "热搜榜"
-      },
-      {
-        "rank": 49,
-        "word": "第一个被AI干掉的竟是演员行业",
-        "heat": 197909,
+        "rank": 37,
+        "word": "XLG官宣ZmjjKK加入",
+        "heat": 229121,
         "category": "",
         "label": "",
         "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%AC%AC%E4%B8%80%E4%B8%AA%E8%A2%ABAI%E5%B9%B2%E6%8E%89%E7%9A%84%E7%AB%9F%E6%98%AF%E6%BC%94%E5%91%98%E8%A1%8C%E4%B8%9A%23",
+        "url": "https://s.weibo.com/weibo?q=%23XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5%23",
         "source": "热搜榜"
       }
     ],
@@ -1747,7 +1747,7 @@
       {
         "rank": 1,
         "word": "41岁HIV感染者全网征婚想生子",
-        "heat": 1679952,
+        "heat": 1960566,
         "category": "",
         "label": "新",
         "flag_desc": "",
@@ -1757,9 +1757,9 @@
       {
         "rank": 2,
         "word": "星光大赏首批阵容官宣",
-        "heat": 1005803,
+        "heat": 942232,
         "category": "",
-        "label": "沸",
+        "label": "热",
         "flag_desc": "盛典",
         "url": "https://s.weibo.com/weibo?q=%23%E6%98%9F%E5%85%89%E5%A4%A7%E8%B5%8F%E9%A6%96%E6%89%B9%E9%98%B5%E5%AE%B9%E5%AE%98%E5%AE%A3%23",
         "source": "热搜榜"
@@ -1767,7 +1767,7 @@
       {
         "rank": 3,
         "word": "第21届非遗大会开幕",
-        "heat": 904381,
+        "heat": 744439,
         "category": "",
         "label": "",
         "flag_desc": "",
@@ -1776,72 +1776,72 @@
       },
       {
         "rank": 3,
-        "word": "李昀锐喊你冬天上淘宝闪购",
-        "heat": 893766,
+        "word": "大拇哥的要强宣言",
+        "heat": 738931,
         "category": "",
-        "label": "官宣",
+        "label": "火热",
         "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%8E%E6%98%80%E9%94%90%E5%96%8A%E4%BD%A0%E5%86%AC%E5%A4%A9%E4%B8%8A%E6%B7%98%E5%AE%9D%E9%97%AA%E8%B4%AD%23",
+        "url": "https://s.weibo.com/weibo?q=%23%E5%A4%A7%E6%8B%87%E5%93%A5%E7%9A%84%E8%A6%81%E5%BC%BA%E5%AE%A3%E8%A8%80%23",
         "source": "话题榜"
       },
       {
         "rank": 4,
-        "word": "娃哈哈员工称工资从6000多降到400多",
-        "heat": 807881,
+        "word": "过日子人买立白就选拼多多",
+        "heat": 693027,
         "category": "",
-        "label": "新",
+        "label": "好物",
+        "flag_desc": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E8%BF%87%E6%97%A5%E5%AD%90%E4%BA%BA%E4%B9%B0%E7%AB%8B%E7%99%BD%E5%B0%B1%E9%80%89%E6%8B%BC%E5%A4%9A%E5%A4%9A%23",
+        "source": "热搜榜"
+      },
+      {
+        "rank": 4,
+        "word": "金正恩抵达北京",
+        "heat": 683234,
+        "category": "",
+        "label": "",
+        "flag_desc": "",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC%23",
+        "source": "热搜榜"
+      },
+      {
+        "rank": 5,
+        "word": "娃哈哈员工称工资从6000多降到400多",
+        "heat": 631501,
+        "category": "",
+        "label": "",
         "flag_desc": "",
         "url": "https://s.weibo.com/weibo?q=%23%E5%A8%83%E5%93%88%E5%93%88%E5%91%98%E5%B7%A5%E7%A7%B0%E5%B7%A5%E8%B5%84%E4%BB%8E6000%E5%A4%9A%E9%99%8D%E5%88%B0400%E5%A4%9A%23",
         "source": "热搜榜"
       },
       {
-        "rank": 5,
-        "word": "稀土",
-        "heat": 591868,
+        "rank": 6,
+        "word": "41岁HIV感染者公开征婚父亲发声",
+        "heat": 590103,
         "category": "",
         "label": "新",
         "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E7%A8%80%E5%9C%9F%23",
+        "url": "https://s.weibo.com/weibo?q=%2341%E5%B2%81HIV%E6%84%9F%E6%9F%93%E8%80%85%E5%85%AC%E5%BC%80%E5%BE%81%E5%A9%9A%E7%88%B6%E4%BA%B2%E5%8F%91%E5%A3%B0%23",
         "source": "热搜榜"
       },
       {
         "rank": 6,
-        "word": "小米汽车手机涨价",
-        "heat": 572014,
+        "word": "杨洋和亚瑟士一起舒适开跑",
+        "heat": 557727,
         "category": "",
-        "label": "新",
+        "label": "官宣",
         "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E5%B0%8F%E7%B1%B3%E6%B1%BD%E8%BD%A6%E6%89%8B%E6%9C%BA%E6%B6%A8%E4%BB%B7%23",
-        "source": "热搜榜"
-      },
-      {
-        "rank": 7,
-        "word": "日本月台推人致死男子供述作案动机",
-        "heat": 487811,
-        "category": "",
-        "label": "新",
-        "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E6%97%A5%E6%9C%AC%E6%9C%88%E5%8F%B0%E6%8E%A8%E4%BA%BA%E8%87%B4%E6%AD%BB%E7%94%B7%E5%AD%90%E4%BE%9B%E8%BF%B0%E4%BD%9C%E6%A1%88%E5%8A%A8%E6%9C%BA%23",
-        "source": "热搜榜"
+        "url": "https://s.weibo.com/weibo?q=%23%E6%9D%A8%E6%B4%8B%E5%92%8C%E4%BA%9A%E7%91%9F%E5%A3%AB%E4%B8%80%E8%B5%B7%E8%88%92%E9%80%82%E5%BC%80%E8%B7%91%23",
+        "source": "话题榜"
       },
       {
         "rank": 8,
-        "word": "iPhone18 9GB内存引吐槽",
-        "heat": 457928,
+        "word": "阿乐星愿跨年云盛典",
+        "heat": 546543,
         "category": "",
-        "label": "新",
+        "label": "荐",
         "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23iPhone18%209GB%E5%86%85%E5%AD%98%E5%BC%95%E5%90%90%E6%A7%BD%23",
-        "source": "热搜榜"
-      },
-      {
-        "rank": 9,
-        "word": "金正恩抵达北京",
-        "heat": 383727,
-        "category": "",
-        "label": "",
-        "flag_desc": "",
-        "url": "https://s.weibo.com/weibo?q=%23%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC%23",
+        "url": "https://s.weibo.com/weibo?q=%23%E9%98%BF%E4%B9%90%E6%98%9F%E6%84%BF%E8%B7%A8%E5%B9%B4%E4%BA%91%E7%9B%9B%E5%85%B8%23",
         "source": "热搜榜"
       }
     ],
@@ -1849,13 +1849,1119 @@
     "_cache": "fresh"
   },
   "stocks": {
-    "stocks": [],
-    "error": "TypeError: fetch failed"
+    "source": "东方财富 · 影视板块 BK0486",
+    "source_url": "https://quote.eastmoney.com/center/boardlist.html",
+    "date": "2026-12-01",
+    "updated_at": "2026-12-01T06:51:30.591Z",
+    "total": 128,
+    "stocks": [
+      {
+        "code": "300251",
+        "name": "光线传媒",
+        "price": 11.04,
+        "change": -4.17,
+        "change_amt": -0.48,
+        "volume": 647378,
+        "amount": 724459523.49,
+        "market_cap": 32386816289,
+        "main_flow": -89885932
+      },
+      {
+        "code": "300133",
+        "name": "华策影视",
+        "price": 8.35,
+        "change": -4.35,
+        "change_amt": -0.38,
+        "volume": 1456713,
+        "amount": 1232811675.37,
+        "market_cap": 15653886491,
+        "main_flow": -77930395
+      },
+      {
+        "code": "001330",
+        "name": "博纳影业",
+        "price": 5.44,
+        "change": -4.56,
+        "change_amt": -0.26,
+        "volume": 945526,
+        "amount": 521064311,
+        "market_cap": 7477383273,
+        "main_flow": -22797479
+      },
+      {
+        "code": "002739",
+        "name": "儒意电影",
+        "price": 10.33,
+        "change": -4.62,
+        "change_amt": -0.5,
+        "volume": 557082,
+        "amount": 582449873.07,
+        "market_cap": 21814674054,
+        "main_flow": -12000338
+      },
+      {
+        "code": "600977",
+        "name": "中国电影",
+        "price": 16.22,
+        "change": -3.57,
+        "change_amt": -0.6,
+        "volume": 448772,
+        "amount": 732073462,
+        "market_cap": 30282740000,
+        "main_flow": -65276447
+      },
+      {
+        "code": "601595",
+        "name": "上海电影",
+        "price": 33.14,
+        "change": -3.33,
+        "change_amt": -1.14,
+        "volume": 389063,
+        "amount": 1328346617,
+        "market_cap": 14853348000,
+        "main_flow": -74119312
+      },
+      {
+        "code": "300528",
+        "name": "幸福蓝海",
+        "price": 14.27,
+        "change": -5.31,
+        "change_amt": -0.8,
+        "volume": 202556,
+        "amount": 294830164,
+        "market_cap": 5317116931,
+        "main_flow": -7732255
+      },
+      {
+        "code": "600088",
+        "name": "中视传媒",
+        "price": 12.05,
+        "change": -5.34,
+        "change_amt": -0.68,
+        "volume": 162169,
+        "amount": 198778635,
+        "market_cap": 4792362120,
+        "main_flow": -22684049
+      },
+      {
+        "code": "000892",
+        "name": "ST欢瑞",
+        "price": 3.24,
+        "change": 5.19,
+        "change_amt": 0.16,
+        "volume": 1249077,
+        "amount": 408323402.18,
+        "market_cap": 3178376733,
+        "main_flow": 8233476
+      },
+      {
+        "code": "605168",
+        "name": "三人行",
+        "price": 40.49,
+        "change": 1.1,
+        "change_amt": 0.44,
+        "volume": 139259,
+        "amount": 582703973,
+        "market_cap": 8535979763,
+        "main_flow": -5798722
+      },
+      {
+        "code": "601098",
+        "name": "中南传媒",
+        "price": 11.36,
+        "change": 1.07,
+        "change_amt": 0.12,
+        "volume": 135011,
+        "amount": 153243879,
+        "market_cap": 20402560000,
+        "main_flow": -3427712
+      },
+      {
+        "code": "002027",
+        "name": "分众传媒",
+        "price": 5.3,
+        "change": 0.76,
+        "change_amt": 0.04,
+        "volume": 1678199,
+        "amount": 891948791.08,
+        "market_cap": 76543658548,
+        "main_flow": 538289
+      },
+      {
+        "code": "000719",
+        "name": "中原传媒",
+        "price": 12.29,
+        "change": 0.57,
+        "change_amt": 0.07,
+        "volume": 167456,
+        "amount": 206838402.69,
+        "market_cap": 12575174075,
+        "main_flow": -1105038
+      },
+      {
+        "code": "601900",
+        "name": "南方传媒",
+        "price": 14.44,
+        "change": 0.42,
+        "change_amt": 0.06,
+        "volume": 107411,
+        "amount": 155104747,
+        "market_cap": 12735648157,
+        "main_flow": -4584361
+      },
+      {
+        "code": "601928",
+        "name": "凤凰传媒",
+        "price": 8.92,
+        "change": 0.34,
+        "change_amt": 0.03,
+        "volume": 186472,
+        "amount": 166594369,
+        "market_cap": 22700508000,
+        "main_flow": -3779198
+      },
+      {
+        "code": "600757",
+        "name": "长江传媒",
+        "price": 8.21,
+        "change": 0,
+        "change_amt": 0,
+        "volume": 173380,
+        "amount": 142108164,
+        "market_cap": 9964068741,
+        "main_flow": -331965
+      },
+      {
+        "code": "600037",
+        "name": "歌华有线",
+        "price": 6.22,
+        "change": -0.16,
+        "change_amt": -0.01,
+        "volume": 166749,
+        "amount": 103285112,
+        "market_cap": 8656858438,
+        "main_flow": 12268831
+      },
+      {
+        "code": "603825",
+        "name": "ST华扬",
+        "price": 5.77,
+        "change": -0.17,
+        "change_amt": -0.01,
+        "volume": 13852,
+        "amount": 8105214,
+        "market_cap": 1461751905,
+        "main_flow": 16509
+      },
+      {
+        "code": "603444",
+        "name": "吉比特",
+        "price": 323.68,
+        "change": -0.27,
+        "change_amt": -0.87,
+        "volume": 9297,
+        "amount": 301499400,
+        "market_cap": 23318263572,
+        "main_flow": 12638242
+      },
+      {
+        "code": "603729",
+        "name": "ST龙韵",
+        "price": 10.85,
+        "change": -0.37,
+        "change_amt": -0.04,
+        "volume": 6995,
+        "amount": 7535342,
+        "market_cap": 999991335,
+        "main_flow": 1098004
+      },
+      {
+        "code": "600358",
+        "name": "国旅联合",
+        "price": 4.5,
+        "change": -0.44,
+        "change_amt": -0.02,
+        "volume": 48214,
+        "amount": 21604618,
+        "market_cap": 5234199341,
+        "main_flow": -1100277
+      },
+      {
+        "code": "000793",
+        "name": "ST华闻",
+        "price": 1.74,
+        "change": -0.57,
+        "change_amt": -0.01,
+        "volume": 95717,
+        "amount": 16799930,
+        "market_cap": 7645455609,
+        "main_flow": -445410
+      },
+      {
+        "code": "601858",
+        "name": "中国科传",
+        "price": 17.16,
+        "change": -0.58,
+        "change_amt": -0.1,
+        "volume": 103322,
+        "amount": 179074227,
+        "market_cap": 13564980000,
+        "main_flow": 18895132
+      },
+      {
+        "code": "601801",
+        "name": "皖新传媒",
+        "price": 5.09,
+        "change": -0.78,
+        "change_amt": -0.04,
+        "volume": 118369,
+        "amount": 60102826,
+        "market_cap": 9965869996,
+        "main_flow": 2539448
+      },
+      {
+        "code": "002555",
+        "name": "三七互娱",
+        "price": 14.13,
+        "change": -0.91,
+        "change_amt": -0.13,
+        "volume": 246220,
+        "amount": 347856942.95,
+        "market_cap": 31081734633,
+        "main_flow": -4037008
+      },
+      {
+        "code": "603888",
+        "name": "新华网",
+        "price": 15.54,
+        "change": -0.96,
+        "change_amt": -0.15,
+        "volume": 88732,
+        "amount": 137830147,
+        "market_cap": 11533974247,
+        "main_flow": 546785
+      },
+      {
+        "code": "601921",
+        "name": "浙版传媒",
+        "price": 7.17,
+        "change": -0.97,
+        "change_amt": -0.07,
+        "volume": 136252,
+        "amount": 97234255,
+        "market_cap": 15933333339,
+        "main_flow": 5560929
+      },
+      {
+        "code": "301299",
+        "name": "卓创资讯",
+        "price": 37.41,
+        "change": -1.16,
+        "change_amt": -0.44,
+        "volume": 10834,
+        "amount": 40874066,
+        "market_cap": 2269388614,
+        "main_flow": -793828
+      },
+      {
+        "code": "300770",
+        "name": "新媒股份",
+        "price": 38.92,
+        "change": -1.22,
+        "change_amt": -0.48,
+        "volume": 57442,
+        "amount": 223355591.86,
+        "market_cap": 8867477962,
+        "main_flow": -21049785
+      },
+      {
+        "code": "603000",
+        "name": "人民网",
+        "price": 14.91,
+        "change": -1.26,
+        "change_amt": -0.19,
+        "volume": 115479,
+        "amount": 172859137,
+        "market_cap": 16485853645,
+        "main_flow": 5640761
+      },
+      {
+        "code": "002602",
+        "name": "世纪华通",
+        "price": 10.89,
+        "change": -1.36,
+        "change_amt": -0.15,
+        "volume": 831058,
+        "amount": 906450026.29,
+        "market_cap": 80266730487,
+        "main_flow": 42462298
+      },
+      {
+        "code": "603096",
+        "name": "新经典",
+        "price": 14.82,
+        "change": -1.59,
+        "change_amt": -0.24,
+        "volume": 46178,
+        "amount": 68525859,
+        "market_cap": 2285757128,
+        "main_flow": -3860156
+      },
+      {
+        "code": "002605",
+        "name": "姚记科技",
+        "price": 15.96,
+        "change": -1.85,
+        "change_amt": -0.3,
+        "volume": 45624,
+        "amount": 72781102,
+        "market_cap": 6668006811,
+        "main_flow": -2968404
+      },
+      {
+        "code": "600996",
+        "name": "贵广网络",
+        "price": 5.47,
+        "change": -1.97,
+        "change_amt": -0.11,
+        "volume": 196272,
+        "amount": 107561775,
+        "market_cap": 6819995201,
+        "main_flow": -2536309
+      },
+      {
+        "code": "002517",
+        "name": "恺英网络",
+        "price": 14.16,
+        "change": -2.01,
+        "change_amt": -0.29,
+        "volume": 395097,
+        "amount": 563628919.05,
+        "market_cap": 30252036193,
+        "main_flow": -10924736
+      },
+      {
+        "code": "002558",
+        "name": "巨人网络",
+        "price": 19.05,
+        "change": -2.11,
+        "change_amt": -0.41,
+        "volume": 469732,
+        "amount": 901921863.61,
+        "market_cap": 36205705548,
+        "main_flow": -31497266
+      },
+      {
+        "code": "300805",
+        "name": "电声股份",
+        "price": 7.04,
+        "change": -2.22,
+        "change_amt": -0.16,
+        "volume": 73674,
+        "amount": 52294080,
+        "market_cap": 2988072750,
+        "main_flow": -1748779
+      },
+      {
+        "code": "603230",
+        "name": "内蒙新华",
+        "price": 9.47,
+        "change": -2.37,
+        "change_amt": -0.23,
+        "volume": 79669,
+        "amount": 75792622,
+        "market_cap": 3347862810,
+        "main_flow": -2940419
+      },
+      {
+        "code": "300002",
+        "name": "神州泰岳",
+        "price": 7.55,
+        "change": -2.45,
+        "change_amt": -0.19,
+        "volume": 265226,
+        "amount": 202444223.73,
+        "market_cap": 14852162688,
+        "main_flow": -5555261
+      },
+      {
+        "code": "002624",
+        "name": "完美世界",
+        "price": 9.09,
+        "change": -2.47,
+        "change_amt": -0.23,
+        "volume": 462451,
+        "amount": 422306901.46,
+        "market_cap": 17634312792,
+        "main_flow": 14577697
+      },
+      {
+        "code": "600373",
+        "name": "中文传媒",
+        "price": 6.57,
+        "change": -2.52,
+        "change_amt": -0.17,
+        "volume": 171665,
+        "amount": 113022685,
+        "market_cap": 8852146784,
+        "main_flow": 7104056
+      },
+      {
+        "code": "000156",
+        "name": "华数传媒",
+        "price": 7.26,
+        "change": -2.55,
+        "change_amt": -0.19,
+        "volume": 245985,
+        "amount": 179687778.97,
+        "market_cap": 13452289529,
+        "main_flow": 7126135
+      },
+      {
+        "code": "600959",
+        "name": "江苏有线",
+        "price": 3.02,
+        "change": -2.58,
+        "change_amt": -0.08,
+        "volume": 383980,
+        "amount": 116278247,
+        "market_cap": 15102167412,
+        "main_flow": -24443514
+      },
+      {
+        "code": "600640",
+        "name": "国脉文化",
+        "price": 10.11,
+        "change": -2.6,
+        "change_amt": -0.27,
+        "volume": 73772,
+        "amount": 75360086,
+        "market_cap": 8002584047,
+        "main_flow": 501666
+      },
+      {
+        "code": "002919",
+        "name": "名臣健康",
+        "price": 14.92,
+        "change": -2.61,
+        "change_amt": -0.4,
+        "volume": 29171,
+        "amount": 43667586,
+        "market_cap": 3970750105,
+        "main_flow": -757590
+      },
+      {
+        "code": "300295",
+        "name": "*ST三六",
+        "price": 8.8,
+        "change": -2.65,
+        "change_amt": -0.24,
+        "volume": 37688,
+        "amount": 33459512,
+        "market_cap": 1668600683,
+        "main_flow": -602398
+      },
+      {
+        "code": "600551",
+        "name": "时代出版",
+        "price": 6.91,
+        "change": -2.68,
+        "change_amt": -0.19,
+        "volume": 75856,
+        "amount": 52850452,
+        "market_cap": 4685361701,
+        "main_flow": -2376950
+      },
+      {
+        "code": "601949",
+        "name": "中国出版",
+        "price": 5.05,
+        "change": -2.7,
+        "change_amt": -0.14,
+        "volume": 186992,
+        "amount": 94734855,
+        "market_cap": 9615038673,
+        "main_flow": -205557
+      },
+      {
+        "code": "301102",
+        "name": "兆讯传媒",
+        "price": 7.14,
+        "change": -2.72,
+        "change_amt": -0.2,
+        "volume": 52023,
+        "amount": 37463587.35,
+        "market_cap": 2898840000,
+        "main_flow": -1103520
+      },
+      {
+        "code": "300242",
+        "name": "佳云科技",
+        "price": 3.19,
+        "change": -2.74,
+        "change_amt": -0.09,
+        "volume": 130323,
+        "amount": 41939542,
+        "market_cap": 2024231165,
+        "main_flow": -5117830
+      },
+      {
+        "code": "002174",
+        "name": "游族网络",
+        "price": 9.28,
+        "change": -2.83,
+        "change_amt": -0.27,
+        "volume": 203674,
+        "amount": 190528570.5,
+        "market_cap": 9092645774,
+        "main_flow": -820605
+      },
+      {
+        "code": "002238",
+        "name": "天威视讯",
+        "price": 5.8,
+        "change": -2.85,
+        "change_amt": -0.17,
+        "volume": 165308,
+        "amount": 97724127.7,
+        "market_cap": 4654843128,
+        "main_flow": -1610159
+      },
+      {
+        "code": "300027",
+        "name": "ST华谊",
+        "price": 1.36,
+        "change": -2.86,
+        "change_amt": -0.04,
+        "volume": 292906,
+        "amount": 40058365.01,
+        "market_cap": 3773328050,
+        "main_flow": -3143679
+      },
+      {
+        "code": "000917",
+        "name": "电广传媒",
+        "price": 5.67,
+        "change": -2.91,
+        "change_amt": -0.17,
+        "volume": 201367,
+        "amount": 114666177,
+        "market_cap": 8037544436,
+        "main_flow": -2774269
+      },
+      {
+        "code": "300113",
+        "name": "顺网科技",
+        "price": 14.19,
+        "change": -3.14,
+        "change_amt": -0.46,
+        "volume": 187315,
+        "amount": 268548526.24,
+        "market_cap": 9566385486,
+        "main_flow": -19908357
+      },
+      {
+        "code": "300987",
+        "name": "川网传媒",
+        "price": 12.21,
+        "change": -3.17,
+        "change_amt": -0.4,
+        "volume": 63735,
+        "amount": 78239729.85,
+        "market_cap": 2116823280,
+        "main_flow": 2410602
+      },
+      {
+        "code": "600633",
+        "name": "浙数文化",
+        "price": 9.58,
+        "change": -3.33,
+        "change_amt": -0.33,
+        "volume": 190709,
+        "amount": 184044658,
+        "market_cap": 12148153442,
+        "main_flow": -20865858
+      },
+      {
+        "code": "002264",
+        "name": "新 华 都",
+        "price": 5.51,
+        "change": -3.33,
+        "change_amt": -0.19,
+        "volume": 228917,
+        "amount": 127071533.56,
+        "market_cap": 3966160263,
+        "main_flow": -10439140
+      },
+      {
+        "code": "300533",
+        "name": "冰川网络",
+        "price": 12.65,
+        "change": -3.44,
+        "change_amt": -0.45,
+        "volume": 58958,
+        "amount": 75467519,
+        "market_cap": 4152321489,
+        "main_flow": -3048367
+      },
+      {
+        "code": "002095",
+        "name": "生 意 宝",
+        "price": 14.89,
+        "change": -3.44,
+        "change_amt": -0.53,
+        "volume": 71825,
+        "amount": 108012970.02,
+        "market_cap": 3763000800,
+        "main_flow": -12664669
+      },
+      {
+        "code": "603258",
+        "name": "电魂网络",
+        "price": 13.23,
+        "change": -3.5,
+        "change_amt": -0.48,
+        "volume": 106473,
+        "amount": 143062000,
+        "market_cap": 3211777643,
+        "main_flow": -2667210
+      },
+      {
+        "code": "601999",
+        "name": "出版传媒",
+        "price": 6.33,
+        "change": -3.51,
+        "change_amt": -0.23,
+        "volume": 134775,
+        "amount": 86414984,
+        "market_cap": 3487290051,
+        "main_flow": -2137667
+      },
+      {
+        "code": "603999",
+        "name": "读者传媒",
+        "price": 5.65,
+        "change": -3.58,
+        "change_amt": -0.21,
+        "volume": 120182,
+        "amount": 68431518,
+        "market_cap": 3254400000,
+        "main_flow": -1994862
+      },
+      {
+        "code": "600986",
+        "name": "浙文互联",
+        "price": 6.13,
+        "change": -3.62,
+        "change_amt": -0.23,
+        "volume": 506784,
+        "amount": 313859030,
+        "market_cap": 9117603000,
+        "main_flow": -35770922
+      },
+      {
+        "code": "600228",
+        "name": "返利科技",
+        "price": 8.78,
+        "change": -3.62,
+        "change_amt": -0.33,
+        "volume": 226016,
+        "amount": 201796854,
+        "market_cap": 3658383909,
+        "main_flow": -14438136
+      },
+      {
+        "code": "600831",
+        "name": "广电网络",
+        "price": 2.66,
+        "change": -3.62,
+        "change_amt": -0.1,
+        "volume": 171792,
+        "amount": 46146702,
+        "market_cap": 1891118999,
+        "main_flow": -232889
+      },
+      {
+        "code": "300043",
+        "name": "星辉娱乐",
+        "price": 3.96,
+        "change": -3.65,
+        "change_amt": -0.15,
+        "volume": 295632,
+        "amount": 117995006,
+        "market_cap": 4927025668,
+        "main_flow": -18523881
+      },
+      {
+        "code": "603103",
+        "name": "横店影视",
+        "price": 17.87,
+        "change": -3.72,
+        "change_amt": -0.69,
+        "volume": 129447,
+        "amount": 234147218,
+        "market_cap": 11333154000,
+        "main_flow": -7678631
+      },
+      {
+        "code": "601019",
+        "name": "山东出版",
+        "price": 6.91,
+        "change": -3.76,
+        "change_amt": -0.27,
+        "volume": 241238,
+        "amount": 167563565,
+        "market_cap": 14420479000,
+        "main_flow": 15577957
+      },
+      {
+        "code": "002400",
+        "name": "省广集团",
+        "price": 5.56,
+        "change": -3.81,
+        "change_amt": -0.22,
+        "volume": 560906,
+        "amount": 314936843.11,
+        "market_cap": 9692954432,
+        "main_flow": -38381256
+      },
+      {
+        "code": "600556",
+        "name": "天下秀",
+        "price": 4.03,
+        "change": -3.82,
+        "change_amt": -0.16,
+        "volume": 600337,
+        "amount": 244309221,
+        "market_cap": 7285222997,
+        "main_flow": -38704943
+      },
+      {
+        "code": "603602",
+        "name": "纵横通信",
+        "price": 10.44,
+        "change": -3.87,
+        "change_amt": -0.42,
+        "volume": 39250,
+        "amount": 41585950,
+        "market_cap": 2412240237,
+        "main_flow": -3506597
+      },
+      {
+        "code": "000681",
+        "name": "视觉中国",
+        "price": 13.89,
+        "change": -3.88,
+        "change_amt": -0.56,
+        "volume": 216173,
+        "amount": 303819978.15,
+        "market_cap": 9731020586,
+        "main_flow": -24043995
+      },
+      {
+        "code": "300459",
+        "name": "汤姆猫",
+        "price": 3.43,
+        "change": -3.92,
+        "change_amt": -0.14,
+        "volume": 1134464,
+        "amount": 393130322.51,
+        "market_cap": 12059231521,
+        "main_flow": -60172222
+      },
+      {
+        "code": "300654",
+        "name": "世纪天鸿",
+        "price": 9.49,
+        "change": -3.95,
+        "change_amt": -0.39,
+        "volume": 150536,
+        "amount": 143845705.7,
+        "market_cap": 3474524845,
+        "main_flow": -19310535
+      },
+      {
+        "code": "002291",
+        "name": "遥望科技",
+        "price": 5.11,
+        "change": -3.95,
+        "change_amt": -0.21,
+        "volume": 380328,
+        "amount": 197199201.02,
+        "market_cap": 4740906504,
+        "main_flow": -30392063
+      },
+      {
+        "code": "002878",
+        "name": "元隆雅图",
+        "price": 10.92,
+        "change": -3.96,
+        "change_amt": -0.45,
+        "volume": 82798,
+        "amount": 91725020,
+        "market_cap": 2860949659,
+        "main_flow": -10026705
+      },
+      {
+        "code": "300315",
+        "name": "掌趣科技",
+        "price": 3.57,
+        "change": -4.29,
+        "change_amt": -0.16,
+        "volume": 941036,
+        "amount": 339654255.88,
+        "market_cap": 9666171281,
+        "main_flow": -47357300
+      },
+      {
+        "code": "300788",
+        "name": "中信出版",
+        "price": 33.41,
+        "change": -4.3,
+        "change_amt": -1.5,
+        "volume": 89901,
+        "amount": 302277850.5,
+        "market_cap": 6352962116,
+        "main_flow": -17770121
+      },
+      {
+        "code": "002181",
+        "name": "粤 传 媒",
+        "price": 8.84,
+        "change": -4.33,
+        "change_amt": -0.4,
+        "volume": 505133,
+        "amount": 452309090.52,
+        "market_cap": 10263754258,
+        "main_flow": -47347719
+      },
+      {
+        "code": "300299",
+        "name": "富春股份",
+        "price": 4.97,
+        "change": -4.42,
+        "change_amt": -0.23,
+        "volume": 411846,
+        "amount": 206952406.25,
+        "market_cap": 3466619422,
+        "main_flow": -10139385
+      },
+      {
+        "code": "300061",
+        "name": "旗天科技",
+        "price": 6,
+        "change": -4.46,
+        "change_amt": -0.28,
+        "volume": 234268,
+        "amount": 142848282.31,
+        "market_cap": 3953962062,
+        "main_flow": -13362355
+      },
+      {
+        "code": "600637",
+        "name": "东方明珠",
+        "price": 7.27,
+        "change": -4.47,
+        "change_amt": -0.34,
+        "volume": 472480,
+        "amount": 346291878,
+        "market_cap": 24441011670,
+        "main_flow": -38180370
+      },
+      {
+        "code": "002995",
+        "name": "天地在线",
+        "price": 15.15,
+        "change": -4.48,
+        "change_amt": -0.71,
+        "volume": 86330,
+        "amount": 133003482,
+        "market_cap": 2688435372,
+        "main_flow": -10094351
+      },
+      {
+        "code": "002354",
+        "name": "天娱数科",
+        "price": 6.97,
+        "change": -4.52,
+        "change_amt": -0.33,
+        "volume": 1870124,
+        "amount": 1320555611.94,
+        "market_cap": 11532463165,
+        "main_flow": -117652122
+      },
+      {
+        "code": "300494",
+        "name": "盛天网络",
+        "price": 9.67,
+        "change": -4.54,
+        "change_amt": -0.46,
+        "volume": 166025,
+        "amount": 162376562.89,
+        "market_cap": 4743232435,
+        "main_flow": -9833866
+      },
+      {
+        "code": "300612",
+        "name": "宣亚国际",
+        "price": 10.38,
+        "change": -4.6,
+        "change_amt": -0.5,
+        "volume": 86031,
+        "amount": 90489571.74,
+        "market_cap": 1900795938,
+        "main_flow": -3595174
+      },
+      {
+        "code": "601811",
+        "name": "新华文轩",
+        "price": 14.83,
+        "change": -4.63,
+        "change_amt": -0.72,
+        "volume": 196678,
+        "amount": 295443304,
+        "market_cap": 18297862030,
+        "main_flow": -25347528
+      },
+      {
+        "code": "603721",
+        "name": "中广天择",
+        "price": 17.49,
+        "change": -4.63,
+        "change_amt": -0.85,
+        "volume": 64067,
+        "amount": 113683030,
+        "market_cap": 2273700000,
+        "main_flow": -10777387
+      },
+      {
+        "code": "300418",
+        "name": "昆仑万维",
+        "price": 35.62,
+        "change": -4.71,
+        "change_amt": -1.76,
+        "volume": 441933,
+        "amount": 1602639202.04,
+        "market_cap": 45772936548,
+        "main_flow": -149474185
+      },
+      {
+        "code": "301025",
+        "name": "读客文化",
+        "price": 10.11,
+        "change": -4.71,
+        "change_amt": -0.5,
+        "volume": 135527,
+        "amount": 139060155.32,
+        "market_cap": 4047128034,
+        "main_flow": -3241099
+      },
+      {
+        "code": "301551",
+        "name": "无线传媒",
+        "price": 22.34,
+        "change": -4.73,
+        "change_amt": -1.11,
+        "volume": 101074,
+        "amount": 228605252.98,
+        "market_cap": 8936223400,
+        "main_flow": 2275706
+      },
+      {
+        "code": "000802",
+        "name": "北京文化",
+        "price": 3.35,
+        "change": -4.83,
+        "change_amt": -0.17,
+        "volume": 456649,
+        "amount": 155374924,
+        "market_cap": 2398265854,
+        "main_flow": -19352661
+      },
+      {
+        "code": "000665",
+        "name": "湖北广电",
+        "price": 3.52,
+        "change": -4.86,
+        "change_amt": -0.18,
+        "volume": 298086,
+        "amount": 106664198.65,
+        "market_cap": 4002766222,
+        "main_flow": -22133245
+      },
+      {
+        "code": "300148",
+        "name": "天舟文化",
+        "price": 3.31,
+        "change": -4.89,
+        "change_amt": -0.17,
+        "volume": 389648,
+        "amount": 130604135,
+        "market_cap": 2806199275,
+        "main_flow": -8077408
+      },
+      {
+        "code": "300031",
+        "name": "宝通科技",
+        "price": 19.17,
+        "change": -5,
+        "change_amt": -1.01,
+        "volume": 319317,
+        "amount": 619247832.03,
+        "market_cap": 8027374143,
+        "main_flow": -37365385
+      },
+      {
+        "code": "300781",
+        "name": "因赛集团",
+        "price": 23.95,
+        "change": -5.11,
+        "change_amt": -1.29,
+        "volume": 55708,
+        "amount": 135709975.56,
+        "market_cap": 3931999393,
+        "main_flow": -2354679
+      },
+      {
+        "code": "002712",
+        "name": "思美传媒",
+        "price": 4.44,
+        "change": -5.33,
+        "change_amt": -0.25,
+        "volume": 420305,
+        "amount": 188708093.4,
+        "market_cap": 2416586319,
+        "main_flow": -14281272
+      },
+      {
+        "code": "002425",
+        "name": "凯撒文化",
+        "price": 3.17,
+        "change": -5.37,
+        "change_amt": -0.18,
+        "volume": 1169290,
+        "amount": 377883667.84,
+        "market_cap": 3032628259,
+        "main_flow": -26828119
+      },
+      {
+        "code": "300071",
+        "name": "福石控股",
+        "price": 3.8,
+        "change": -5.47,
+        "change_amt": -0.22,
+        "volume": 610785,
+        "amount": 235317498,
+        "market_cap": 3662760477,
+        "main_flow": -41920576
+      }
+    ],
+    "_cache": "fresh"
   },
   "reports": {
     "source": "东方财富 · 券商研报",
     "source_url": "https://data.eastmoney.com/report/",
-    "updated_at": "2026-12-01T06:27:33.050Z",
+    "updated_at": "2026-12-01T06:51:28.547Z",
     "total_scanned": 200,
     "film_reports": [
       {
@@ -1995,109 +3101,19 @@
   },
   "flash": {
     "source": "同花顺 / 新浪财经",
-    "updated_at": "2026-12-01T06:27:33.151Z",
-    "total_scanned": 80,
-    "film_flash": [
-      {
-        "title": "影视院线板块重挫",
-        "digest": "影视院线板块重挫，文投控股跌超6%，百纳千成、慈文传媒、金逸影视、华智数媒等跟跌。",
-        "time": "1796101508",
-        "url": "https://news.10jqka.com.cn/20261201/c682400405.shtml",
-        "source": "同花顺"
-      }
+    "updated_at": "2026-12-01T06:51:29.750Z",
+    "total_scanned": 0,
+    "film_flash": [],
+    "latest": [],
+    "errors": [
+      "TypeError: fetch failed",
+      "TypeError: fetch failed"
     ],
-    "latest": [
-      {
-        "title": "上期所低硫燃油主力合约大涨5%",
-        "digest": "上期所低硫燃油主力合约大涨5%，报4902元/吨。",
-        "time": "1796106289",
-        "url": "https://news.10jqka.com.cn/20261201/c682402405.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "4只稀土ETF涨幅扩大至5%",
-        "digest": "稀土ETF持续拉升，稀土ETF富国（159713）、稀土ETF易方达（159715）、稀土ETF华泰柏瑞（516780）、稀土ETF嘉实（516150）均涨超5%，位居ETF涨幅榜前列。",
-        "time": "1796105833",
-        "url": "https://news.10jqka.com.cn/20261201/c682402123.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "埃森科特首次与特朗普通电话讨论伊朗及加沙局势",
-        "digest": "当地时间12月1日，以色列正直党发表声明称，受命组建新政府的以色列正直党领导人埃森科特11月30日晚首次与美国总统特朗普通电话，双方就应对伊朗、加沙地带局势及扩大地区关系正常化等议题进行了深入讨论。声明称，埃森科特在通话中感谢特朗普对以色列的坚定支持，并表示期待进一步深化美以战略伙伴关系。双方重点围绕应对伊朗威胁、解除巴勒斯坦伊斯兰抵抗运动（哈马斯）武装、实现加沙地带非军事化以及扩大中东地区所谓“亚伯拉罕协议”展开讨论。（央视新闻）",
-        "time": "1796105711",
-        "url": "https://news.10jqka.com.cn/20261201/c682402079.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "朝鲜劳动党总书记、国务委员长金正恩抵达北京",
-        "digest": "12月1日，应中共中央总书记、中华人民共和国主席习近平邀请对中国进行国事访问的朝鲜劳动党总书记、朝鲜民主主义人民共和国国务委员长金正恩抵达北京。(新华社)",
-        "time": "1796105538",
-        "url": "https://news.10jqka.com.cn/20261201/c682402018.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "稀土永磁板块持续拉升，北方稀土涨停",
-        "digest": "稀土永磁板块持续拉升，北方稀土、中科磁业、盛和资源、中国稀土、九菱科技、宇晶股份、宁波韵升、中稀有色涨停。消息面上，中国稀土集团有限公司整合湖南稀土金属材料研究院等14家国有、民营企业，加大产业链上下游延伸力度，补齐稀土科研及精深加工领域短板，强化战略性矿产影响力、控制力。",
-        "time": "1796105378",
-        "url": "https://news.10jqka.com.cn/20261201/c682401961.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "大商所液化石油气（LPG）主力合约大涨5%",
-        "digest": "大商所液化石油气（LPG）主力合约大涨5%，报5688元/吨。",
-        "time": "1796105159",
-        "url": "https://news.10jqka.com.cn/20261201/c682401812.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "多只稀土ETF拉升涨超3%",
-        "digest": "稀土ETF富国（159713）、稀土ETF易方达（159715）、稀土ETF华泰柏瑞（516780）、稀土ETF嘉实（516150）均涨超3%。",
-        "time": "1796105158",
-        "url": "https://news.10jqka.com.cn/20261201/c682401813.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "新里程投资成立智康机器人公司",
-        "digest": "企查查APP显示，近日，西安新里程智康机器人有限公司成立，经营范围包含：智能机器人销售；智能机器人的研发；人工智能行业应用系统集成服务；人工智能基础软件开发；康复辅具适配服务。企查查股权穿透显示，该公司由新里程全资持股。（人民财讯）",
-        "time": "1796105090",
-        "url": "https://news.10jqka.com.cn/20261201/c682401794.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "小金属板块短线拉升，中国稀土涨停",
-        "digest": "小金属板块短线拉升，中国稀土涨停，中稀有色、北方稀土、盛和资源、中矿资源、中国铀业等纷纷走高。相关ETF方面，工业有色ETF易方达（159032）涨0.61%，成交额550.8万元。",
-        "time": "1796104570",
-        "url": "https://news.10jqka.com.cn/20261201/c682401572.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "日本药企ASKA与腾迈医药达成战略合作",
-        "digest": "12月1日，据腾迈医药消息，近日，日本知名制药企业ASKA制药宣布正式引入腾迈医药（TandemAI）自主研发的新一代AI药物发现平台TandemViz ，用于支持创新药物研发中的分子设计与化合物优化工作。（界面新闻）",
-        "time": "1796103912",
-        "url": "https://news.10jqka.com.cn/20261201/c682401361.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "零跑汽车11月全球交付111823台，连续5个月月销超10万台",
-        "digest": "零跑汽车公布11月交付数据，全球交付111823台，实现连续5个月月销超10万台。今年1-11月海外出口累计超20万台，提前完成全年出口目标。截至2026年11月底，零跑全球累计交付突破200万台，成为国内首家实现200万台下线的造车新势力，全面迈向主流车企。规模与效益同步增长，三季度全球交付达310052台，单季度营收创历史新高，达317亿元；实现连续季度盈利，前三季度净利润创新高；国内市占率提升至7.2%，稳居新势力第一。",
-        "time": "1796103543",
-        "url": "https://news.10jqka.com.cn/20261201/c682401228.shtml",
-        "source": "同花顺"
-      },
-      {
-        "title": "COMEX白银期货涨超1%",
-        "digest": "COMEX白银期货涨超1%，现报43.91美元/盎司。",
-        "time": "1796103300",
-        "url": "https://news.10jqka.com.cn/20261201/c682401119.shtml",
-        "source": "同花顺"
-      }
-    ],
-    "errors": [],
     "_cache": "fresh"
   },
   "ip": {
     "source": "网文 IP 源头榜",
-    "updated_at": "2026-12-01T06:27:39.651Z",
+    "updated_at": "2026-12-01T06:51:31.319Z",
     "lists": [
       {
         "type": "热门榜",
@@ -2109,7 +3125,7 @@
             "bookId": "1630324483249155",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1630324483249155",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o07ffc00dce077d0f7188ee5397d6015d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=fqw7SybB85XJpDFc8J7lePZ4AyY%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o07ffc00dce077d0f7188ee5397d6015d~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=JarPgcj3v%2BpFPj4RPKtC8wEaBB4%3D"
           },
           {
             "rank": 2,
@@ -2118,7 +3134,7 @@
             "bookId": "6698512561156918275",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/6698512561156918275",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/fe560001917ec645700c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=Prbjio9UiJDW38Xs9nsQgHZ7XGU%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/fe560001917ec645700c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=s5815H9dlAy1IFVpjHBC7hDKSN4%3D"
           },
           {
             "rank": 3,
@@ -2127,7 +3143,7 @@
             "bookId": "1625353478176782",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1625353478176782",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/fee30000302998e763e3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=0AfXjvDhUHuTEow42UGHPkTkIE4%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/fee30000302998e763e3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=Ix3FaQbpECNwfU2EQCgt5VVKU4k%3D"
           },
           {
             "rank": 4,
@@ -2136,7 +3152,7 @@
             "bookId": "6730119336171670536",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/6730119336171670536",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0e837f956c518384f7a6d5a9549537c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=MlkS9yftGdLie9ykMlNrWOTIgzM%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oa0e837f956c518384f7a6d5a9549537c~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=ZhpimuyIhg3dYLqTo3BYCrbiEoE%3D"
           },
           {
             "rank": 5,
@@ -2145,7 +3161,7 @@
             "bookId": "1619002277549060",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1619002277549060",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/ffb000008bcec5324e49~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=JvFxodIzBfzM1eiOk6l4vf%2Fo8%2Bc%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/ffb000008bcec5324e49~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=yfqqymrp1yKmtG9bv3rR0%2FQMoXw%3D"
           },
           {
             "rank": 6,
@@ -2154,7 +3170,7 @@
             "bookId": "1624278158883844",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1624278158883844",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/ff720000ea519af3fb64~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=ne0cA3xvrS5K5AODHwhffV7MUCo%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/ff720000ea519af3fb64~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=CkOPNWx2bkbj9sFQ7mvBpay37x0%3D"
           },
           {
             "rank": 7,
@@ -2163,7 +3179,7 @@
             "bookId": "1631142533641227",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1631142533641227",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3f1d8e3ef14404615cda48c818a44ae3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=shdr3bQvMHFawk%2B%2FR8lFwFCv7HY%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o3f1d8e3ef14404615cda48c818a44ae3~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=t4oaePALt3sj9VYVYMoXtJlWCbA%3D"
           },
           {
             "rank": 8,
@@ -2172,7 +3188,7 @@
             "bookId": "1624193943574542",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1624193943574542",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o29e69cd10cf07699bb701bec988e22aa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=S7MsRyv%2F9fLkjaq7ddAaba9AZpw%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o29e69cd10cf07699bb701bec988e22aa~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=ASHRc%2BHxfM5JuW2sovWuzy121lA%3D"
           },
           {
             "rank": 9,
@@ -2181,7 +3197,7 @@
             "bookId": "6693874279383043083",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/6693874279383043083",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/f8b416c62a0e4123a06a8b08588022ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=uE1fgduMwF5KvciN8N0HrzhquWc%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/f8b416c62a0e4123a06a8b08588022ef~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=gyAnTRLwpJPNmhB2BjwGLH35lXY%3D"
           },
           {
             "rank": 10,
@@ -2190,7 +3206,7 @@
             "bookId": "1621553079684110",
             "category": "热门榜",
             "url": "https://fanqienovel.com/page/1621553079684110",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/dc0a00064bdd2cdc10fe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=cxfPhR3hoq17vpHJ6Ld2aXztEEs%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/dc0a00064bdd2cdc10fe~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=5AOrsm%2B%2Fq2kAVyM%2F7nHzentdyZo%3D"
           }
         ],
         "platform": "番茄小说"
@@ -2205,7 +3221,7 @@
             "bookId": "6766157068916231182",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6766157068916231182",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/ff8a0000d616c19e3009~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=cOKQZagcvDadgRPgR9HVOxC%2BDY0%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/ff8a0000d616c19e3009~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=cPk1FwZ%2FlaCtBNSBdykuxbhPJWc%3D"
           },
           {
             "rank": 2,
@@ -2214,7 +3230,7 @@
             "bookId": "6710491544828251147",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6710491544828251147",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/fe300000ab8c066b5ede~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=lY0qpXOOEKL8tEmYISRFyniRTUo%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/fe300000ab8c066b5ede~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=c4lKwhLrf%2Fm9seMCCfdngWAanaM%3D"
           },
           {
             "rank": 3,
@@ -2223,7 +3239,7 @@
             "bookId": "1628345327911948",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/1628345327911948",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe5924cc3fe63fef9c6359adc288bd260~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=LSjf6WvVaIOzpAKfQkJaxLW8QuM%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe5924cc3fe63fef9c6359adc288bd260~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=bBYbV9SCv4Ku%2F4aCiv%2Bx5tqOq3E%3D"
           },
           {
             "rank": 4,
@@ -2232,7 +3248,7 @@
             "bookId": "6742284482226686979",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6742284482226686979",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/feec00007b7aa318c125~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=Fkx7t1hgyGuQUCSsDVmA92tuMOA%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/feec00007b7aa318c125~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=mHCBBEqPvUiFZYs8QMI8SJgMk90%3D"
           },
           {
             "rank": 5,
@@ -2241,7 +3257,7 @@
             "bookId": "6740800866741128199",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6740800866741128199",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00e376ca221e391374962f19846b377a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=cID0VtFhqg5dC23r846HHO8eMyY%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o00e376ca221e391374962f19846b377a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=IJIl8qybF2BO82cPRvgxTxAeVEo%3D"
           },
           {
             "rank": 6,
@@ -2250,7 +3266,7 @@
             "bookId": "6707567410615946254",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6707567410615946254",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/8672c7d303ec1430a7dd27ed1cd94d58~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=ogbTC0WeCJj31gbu%2FQuLJpiQqjc%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/8672c7d303ec1430a7dd27ed1cd94d58~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=GTOQ1JX5Di4Tq8ok%2FgQtL6D6Q4c%3D"
           },
           {
             "rank": 7,
@@ -2259,7 +3275,7 @@
             "bookId": "6687044045451037709",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6687044045451037709",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe3752460adddce3ea1f7998801c18f22~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=UajULzuwwZxJPvx%2FqBCyLY%2Bq%2FWo%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2oe3752460adddce3ea1f7998801c18f22~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=6nyviFndEeIwRI3A9Qc6Zad9lqg%3D"
           },
           {
             "rank": 8,
@@ -2268,7 +3284,7 @@
             "bookId": "6769501911100951565",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6769501911100951565",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/9a00f3c785d24bc43b58864eb94eb29a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=bzPjWU89uPCP%2F4owSczH47ziC3Q%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-images/9a00f3c785d24bc43b58864eb94eb29a~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=eZLDENDYlTuOEFC4RhQFWvt8H7s%3D"
           },
           {
             "rank": 9,
@@ -2277,7 +3293,7 @@
             "bookId": "6683094033801153549",
             "category": "完本榜",
             "url": "https://fanqienovel.com/page/6683094033801153549",
-            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o354fe791fef62d5deb6953ef0579af4f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796711253&x-signature=CIq28UwmWj2EgqMntNqTMUIOCd8%3D"
+            "cover": "https://p3-reading-sign.fqnovelpic.com/novel-pic/p2o354fe791fef62d5deb6953ef0579af4f~tplv-resize:225:0.image?lk3s=5b7047ff&x-expires=1796712688&x-signature=i%2FJaTjiEqD2Q3NG6c6xT4Y6k2Gs%3D"
           }
         ],
         "platform": "番茄小说"
@@ -2290,7 +3306,7 @@
             "rank": 1,
             "name": "神宠供应商",
             "author": "轻泉流响",
-            "metric": "9005月票",
+            "metric": "9193月票",
             "category": "轻小说",
             "words": "97.23万字",
             "url": "https://m.qidian.com/book/1050460263/",
@@ -2300,7 +3316,7 @@
             "rank": 2,
             "name": "请勿高考时渡劫",
             "author": "最白的乌鸦",
-            "metric": "8737月票",
+            "metric": "8893月票",
             "category": "都市",
             "words": "67.95万字",
             "url": "https://m.qidian.com/book/1049898328/",
@@ -2310,7 +3326,7 @@
             "rank": 3,
             "name": "玄鉴仙族",
             "author": "季越人",
-            "metric": "6522月票",
+            "metric": "6720月票",
             "category": "仙侠",
             "words": "659.32万字",
             "url": "https://m.qidian.com/book/1035420986/",
@@ -2318,29 +3334,29 @@
           },
           {
             "rank": 4,
-            "name": "千秋契",
-            "author": "姬叉",
-            "metric": "4731月票",
-            "category": "仙侠",
-            "words": "39.64万字",
-            "url": "https://m.qidian.com/book/1050046338/",
-            "intro": "齐衍有两个愿望。一是拜入天下最强最美的女修慕真人门下修行，二是和自己通讯玉符对面那个聊了好久的蠢萌妹妹见上一面。他不知道那个玉符连通的是万年前，意外遗失玉符的慕真人已经苦苦寻觅了她的“网恋哥哥”一万年"
-          },
-          {
-            "rank": 5,
             "name": "没钱修什么仙？",
             "author": "熊狼狗",
-            "metric": "4686月票",
+            "metric": "4788月票",
             "category": "仙侠",
             "words": "443.81万字",
             "url": "https://m.qidian.com/book/1042256511/",
             "intro": "老者：“你想报仇？”少年：“我被强者反复侮辱，被师尊视为垃圾，我怎么可能不想报仇？”老者摸了摸少年的脑袋，叹道：“好孩子，我来传功给你吧。”少年惊道：“前辈！这怎么行？”老者伸出手：“把你手机给我。”"
           },
           {
+            "rank": 5,
+            "name": "千秋契",
+            "author": "姬叉",
+            "metric": "4781月票",
+            "category": "仙侠",
+            "words": "39.64万字",
+            "url": "https://m.qidian.com/book/1050046338/",
+            "intro": "齐衍有两个愿望。一是拜入天下最强最美的女修慕真人门下修行，二是和自己通讯玉符对面那个聊了好久的蠢萌妹妹见上一面。他不知道那个玉符连通的是万年前，意外遗失玉符的慕真人已经苦苦寻觅了她的“网恋哥哥”一万年"
+          },
+          {
             "rank": 6,
             "name": "让仙门再次伟大",
             "author": "鹤守月满池",
-            "metric": "4442月票",
+            "metric": "4604月票",
             "category": "玄幻",
             "words": "234.55万字",
             "url": "https://m.qidian.com/book/1049107474/",
@@ -2350,9 +3366,9 @@
             "rank": 7,
             "name": "原来我是仙道天骄",
             "author": "醋六香",
-            "metric": "4029月票",
+            "metric": "4159月票",
             "category": "仙侠",
-            "words": "149.81万字",
+            "words": "150.35万字",
             "url": "https://m.qidian.com/book/1050032171/",
             "intro": "仙历14994年，七月。陈拙考入太清市炼丹职业技术学院，获批人造灵根，成为一名拥有单一木属性的人造灵根修仙者。原本，陈拙已经看到了自己的未来，老老实实修行个百余年，在流水线上为公司打工，看看有没有机会"
           },
@@ -2360,7 +3376,7 @@
             "rank": 8,
             "name": "夜无疆",
             "author": "辰东",
-            "metric": "3821月票",
+            "metric": "3938月票",
             "category": "玄幻",
             "words": "434.55万字",
             "url": "https://m.qidian.com/book/1040765595/",
@@ -2370,7 +3386,7 @@
             "rank": 9,
             "name": "剑烛大荒",
             "author": "爱潜水的乌贼",
-            "metric": "3323月票",
+            "metric": "3434月票",
             "category": "玄幻",
             "words": "107.63万字",
             "url": "https://m.qidian.com/book/1048862481/",
@@ -2380,7 +3396,7 @@
             "rank": 10,
             "name": "武道！",
             "author": "田隶",
-            "metric": "3148月票",
+            "metric": "3198月票",
             "category": "玄幻",
             "words": "179.78万字",
             "url": "https://m.qidian.com/book/1049534879/",
@@ -2429,7 +3445,7 @@
             "author": "醋六香",
             "metric": "",
             "category": "仙侠",
-            "words": "149.81万字",
+            "words": "150.35万字",
             "url": "https://m.qidian.com/book/1050032171/",
             "intro": "仙历14994年，七月。陈拙考入太清市炼丹职业技术学院，获批人造灵根，成为一名拥有单一木属性的人造灵根修仙者。原本，陈拙已经看到了自己的未来，老老实实修行个百余年，在流水线上为公司打工，看看有没有机会"
           },
@@ -2465,16 +3481,6 @@
           },
           {
             "rank": 8,
-            "name": "御魂者传奇",
-            "author": "沙之愚者",
-            "metric": "",
-            "category": "诸天无限",
-            "words": "4424.53万字",
-            "url": "https://m.qidian.com/book/3593166/",
-            "intro": "本书的每个分卷都是独立故事，全新人物、全新设定、全新世界！第一卷【美漫英雄】已完结第二卷【奇幻大陆】已完结第三卷【历史长河：上古篇】连载中……**********************本书互动沙窝扣"
-          },
-          {
-            "rank": 9,
             "name": "1979黄金时代",
             "author": "睡觉会变白",
             "metric": "",
@@ -2482,6 +3488,16 @@
             "words": "340.29万字",
             "url": "https://m.qidian.com/book/1039689097/",
             "intro": "这还是一个有点怀旧的故事，嗯………………"
+          },
+          {
+            "rank": 9,
+            "name": "御魂者传奇",
+            "author": "沙之愚者",
+            "metric": "",
+            "category": "诸天无限",
+            "words": "4424.53万字",
+            "url": "https://m.qidian.com/book/3593166/",
+            "intro": "本书的每个分卷都是独立故事，全新人物、全新设定、全新世界！第一卷【美漫英雄】已完结第二卷【奇幻大陆】已完结第三卷【历史长河：上古篇】连载中……**********************本书互动沙窝扣"
           },
           {
             "rank": 10,
@@ -2531,7 +3547,10 @@
             "category": "古代言情",
             "url": "https://www.jjwxc.net/onebook.php?novelid=7864399",
             "novelid": "7864399",
-            "metric": "详情抓取失败"
+            "metric": "35238 收藏",
+            "score": "1,253,298,432 积分",
+            "nutrition": "",
+            "words": "3732 字"
           },
           {
             "rank": 4,
@@ -2540,7 +3559,10 @@
             "category": "古代言情",
             "url": "https://www.jjwxc.net/onebook.php?novelid=7650796",
             "novelid": "7650796",
-            "metric": "详情抓取失败"
+            "metric": "101068 收藏",
+            "score": "1,499,439,104 积分",
+            "nutrition": "",
+            "words": "5505 字"
           },
           {
             "rank": 5,
@@ -2561,8 +3583,8 @@
             "category": "古代言情",
             "url": "https://www.jjwxc.net/onebook.php?novelid=8797022",
             "novelid": "8797022",
-            "metric": "230100 收藏",
-            "score": "3,507,184,384 积分",
+            "metric": "229401 收藏",
+            "score": "3,497,224,960 积分",
             "nutrition": "",
             "words": "3681 字"
           },
@@ -2623,102 +3645,6 @@
             "novelid": "8426234"
           }
         ]
-      },
-      {
-        "type": "大热榜 · 日榜",
-        "platform": "七猫中文网",
-        "books": [
-          {
-            "rank": 1,
-            "name": "盖世神医",
-            "author": "狐颜乱语",
-            "metric": "117.7万",
-            "words": "",
-            "category": "都市 · 都市高武",
-            "url": "https://www.qimao.com/shuku/195958/"
-          },
-          {
-            "rank": 2,
-            "name": "警报！真龙出狱！",
-            "author": "红透半边天",
-            "metric": "56.9万",
-            "words": "",
-            "category": "都市 · 都市高手",
-            "url": "https://www.qimao.com/shuku/1834789/"
-          },
-          {
-            "rank": 3,
-            "name": "鸿蒙霸体诀",
-            "author": "鱼初见",
-            "metric": "48.6万",
-            "words": "",
-            "category": "玄幻奇幻 · 东方玄幻",
-            "url": "https://www.qimao.com/shuku/1655407/"
-          },
-          {
-            "rank": 4,
-            "name": "逍遥四公子",
-            "author": "修果",
-            "metric": "43.9万",
-            "words": "",
-            "category": "历史 · 架空历史",
-            "url": "https://www.qimao.com/shuku/1809361/"
-          },
-          {
-            "rank": 5,
-            "name": "桃花劫",
-            "author": "推窗望岳",
-            "metric": "36.1万",
-            "words": "",
-            "category": "都市 · 商战职场",
-            "url": "https://www.qimao.com/shuku/2028957/"
-          },
-          {
-            "rank": 6,
-            "name": "吞天神体",
-            "author": "化十",
-            "metric": "32.1万",
-            "words": "",
-            "category": "玄幻奇幻 · 东方玄幻",
-            "url": "https://www.qimao.com/shuku/1880008/"
-          },
-          {
-            "rank": 7,
-            "name": "夫人在上！",
-            "author": "一嘟噜葡萄",
-            "metric": "30.5万",
-            "words": "",
-            "category": "历史 · 架空历史",
-            "url": "https://www.qimao.com/shuku/12465015/"
-          },
-          {
-            "rank": 8,
-            "name": "葬神棺",
-            "author": "浮生一诺",
-            "metric": "30.1万",
-            "words": "",
-            "category": "玄幻奇幻 · 东方玄幻",
-            "url": "https://www.qimao.com/shuku/1761978/"
-          },
-          {
-            "rank": 9,
-            "name": "让你当个替身，你咋君临天下",
-            "author": "骑着蜗牛追奔驰",
-            "metric": "29.8万",
-            "words": "",
-            "category": "历史 · 架空历史",
-            "url": "https://www.qimao.com/shuku/12647139/"
-          },
-          {
-            "rank": 10,
-            "name": "荒古武神",
-            "author": "化十",
-            "metric": "28.8万",
-            "words": "",
-            "category": "玄幻奇幻 · 东方玄幻",
-            "url": "https://www.qimao.com/shuku/216404/"
-          }
-        ]
       }
     ],
     "platform_rank": {
@@ -2726,7 +3652,7 @@
       "source_url": "https://www.cet.com.cn/wzsy/kjzx/10213947.shtml",
       "published": "2025-06-05",
       "period": "2024-01-01 至 2025-04-30",
-      "updated_at": "2026-12-01T06:27:39.651Z",
+      "updated_at": "2026-12-01T06:51:31.318Z",
       "items": [
         {
           "rank": 1,
@@ -2791,7 +3717,9 @@
       ],
       "note": "年度平台综合榜，含咪咕与阅文；非实时，不等于单平台阅读榜。"
     },
-    "errors": [],
+    "errors": [
+      "TypeError: fetch failed"
+    ],
     "note": "月票 / 收藏 / 在读 / 热度口径不同，不可横向换算；均不等于影视改编价值。",
     "access": [
       {
@@ -2824,7 +3752,7 @@
   "hongguo": {
     "source": "红果短剧官网",
     "source_url": "https://www.hongguoduanju.com/rank/hot-drama",
-    "updated_at": "2026-12-01T06:27:33.329Z",
+    "updated_at": "2026-12-01T06:51:30.789Z",
     "updated_text": "12月01日已更新·基于红果内观看/互动等综合热度排序",
     "shows": [
       {
@@ -2832,8 +3760,8 @@
         "name": "万妖图录传第十五季",
         "heat": "8945万热度",
         "score": "9.6分",
-        "favorite": "140.6万收藏",
-        "likes": "336.2万点赞",
+        "favorite": "140.8万收藏",
+        "likes": "336.8万点赞",
         "tags": "漫剧 · 玄幻 · 姜月初 · 紫翎",
         "url": "https://www.hongguoduanju.com/detail?series_id=7711774188112972825",
         "image": "https://p3-novel.byteimg.com/novel-pic/6fd80b6e1c3cf1b22a38c5bfa0b972f3~tplv-shrink:640:0.image"
@@ -2843,19 +3771,19 @@
         "name": "废土黑作坊：从造一级弹开始第二季",
         "heat": "7039万热度",
         "score": "9.1分",
-        "favorite": "99.6万收藏",
-        "likes": "270.4万点赞",
+        "favorite": "99.8万收藏",
+        "likes": "270.9万点赞",
         "tags": "漫剧 · 奇幻 · 苏默 · 神秘少女",
         "url": "https://www.hongguoduanju.com/detail?series_id=7711747072818416665",
-        "image": "https://p3-novel.byteimg.com/novel-pic/ffa8ac31261de899f02ca171a34d8ed4~tplv-shrink:640:0.image"
+        "image": "https://p6-novel.byteimg.com/novel-pic/ffa8ac31261de899f02ca171a34d8ed4~tplv-shrink:640:0.image"
       },
       {
         "rank": 3,
         "name": "聚宝仙盆之杂灵根才是真BOSS第十七季",
         "heat": "6953万热度",
-        "score": "9分",
-        "favorite": "58.4万收藏",
-        "likes": "141.4万点赞",
+        "score": "9.1分",
+        "favorite": "58.5万收藏",
+        "likes": "141.6万点赞",
         "tags": "漫剧 · 玄幻 · 贺平生 · 王敦",
         "url": "https://www.hongguoduanju.com/detail?series_id=7711540611190377496",
         "image": "https://p3-novel.byteimg.com/novel-pic/9281d954e01939ca9663144046d55082~tplv-shrink:640:0.image"
@@ -2865,8 +3793,8 @@
         "name": "根本没有这种副本",
         "heat": "6767万热度",
         "score": "9分",
-        "favorite": "201.7万收藏",
-        "likes": "485.9万点赞",
+        "favorite": "202万收藏",
+        "likes": "486.4万点赞",
         "tags": "漫剧 · 奇幻 · 林夜 · 楚宴",
         "url": "https://www.hongguoduanju.com/detail?series_id=7708746364141718552",
         "image": "https://p3-novel.byteimg.com/novel-pic/c34da9671f97f3359ddc08a11caa1cb4~tplv-shrink:640:0.image"
@@ -2876,30 +3804,30 @@
         "name": "皇帝城第二季：不肖子孙气晕朕",
         "heat": "6729万热度",
         "score": "",
-        "favorite": "36.9万收藏",
-        "likes": "84.5万点赞",
+        "favorite": "37.1万收藏",
+        "likes": "84.9万点赞",
         "tags": "漫剧 · 奇幻",
         "url": "https://www.hongguoduanju.com/detail?series_id=7712483604969835545",
-        "image": "https://p3-novel.byteimg.com/novel-pic/ca88c332ff5abcddb9f207d9d2cf5d10~tplv-shrink:640:0.image"
+        "image": "https://p6-novel.byteimg.com/novel-pic/ca88c332ff5abcddb9f207d9d2cf5d10~tplv-shrink:640:0.image"
       },
       {
         "rank": 6,
         "name": "初见玫瑰",
         "heat": "6503万热度",
         "score": "9.4分",
-        "favorite": "84.7万收藏",
-        "likes": "143.6万点赞",
+        "favorite": "84.8万收藏",
+        "likes": "143.8万点赞",
         "tags": "真人剧 · 爱情 · 黄云云 · 王凯沐",
         "url": "https://www.hongguoduanju.com/detail?series_id=7710503618658454553",
-        "image": "https://p6-novel.byteimg.com/novel-pic/59930ba5fc285e698119363af67f0b71~tplv-shrink:640:0.image"
+        "image": "https://p3-novel.byteimg.com/novel-pic/59930ba5fc285e698119363af67f0b71~tplv-shrink:640:0.image"
       },
       {
         "rank": 7,
         "name": "觉醒伪神：神明弃我我自为神9",
         "heat": "6435万热度",
-        "score": "9.3分",
+        "score": "9.5分",
         "favorite": "102.6万收藏",
-        "likes": "379.1万点赞",
+        "likes": "379.3万点赞",
         "tags": "漫剧 · 奇幻 · 陈昊宇 · 凯子",
         "url": "https://www.hongguoduanju.com/detail?series_id=7710822671759461438",
         "image": "https://p6-novel.byteimg.com/novel-pic/fc5e5d558aea5b9a6eaa04f8135fb4d9~tplv-shrink:640:0.image"
@@ -2909,19 +3837,19 @@
         "name": "灵葫仙缘：凡夫问道",
         "heat": "6427万热度",
         "score": "6.5分",
-        "favorite": "102.1万收藏",
-        "likes": "249万点赞",
+        "favorite": "102.5万收藏",
+        "likes": "250.3万点赞",
         "tags": "漫剧 · 玄幻 · 二狗子 · 沈娘",
         "url": "https://www.hongguoduanju.com/detail?series_id=7703596559572667454",
-        "image": "https://p3-novel.byteimg.com/novel-pic/db7268a8e4f5fa63152334ae651b373b~tplv-shrink:640:0.image"
+        "image": "https://p6-novel.byteimg.com/novel-pic/db7268a8e4f5fa63152334ae651b373b~tplv-shrink:640:0.image"
       },
       {
         "rank": 9,
         "name": "穿越八零，我把娘俩宠成宝",
         "heat": "6421万热度",
         "score": "8分",
-        "favorite": "211万收藏",
-        "likes": "754.1万点赞",
+        "favorite": "211.1万收藏",
+        "likes": "754.5万点赞",
         "tags": "AI剧 · 年代创业 · 赵乾志 · 陈芸",
         "url": "https://www.hongguoduanju.com/detail?series_id=7705824595416190014",
         "image": "https://p3-novel.byteimg.com/novel-pic/898c39547d16b1ddb3c5ab399559ecc1~tplv-shrink:640:0.image"
@@ -2931,11 +3859,11 @@
         "name": "大唐憨婿之我姐姐是太子妃第六季",
         "heat": "6257万热度",
         "score": "9.4分",
-        "favorite": "43.9万收藏",
-        "likes": "134万点赞",
+        "favorite": "44万收藏",
+        "likes": "134.3万点赞",
         "tags": "AI剧 · 古装 · 苏昊 · 苏瑛",
         "url": "https://www.hongguoduanju.com/detail?series_id=7711348853382843454",
-        "image": "https://p3-novel.byteimg.com/novel-pic/e42f641fa6c40418243835037114b344~tplv-shrink:640:0.image"
+        "image": "https://p6-novel.byteimg.com/novel-pic/e42f641fa6c40418243835037114b344~tplv-shrink:640:0.image"
       }
     ],
     "note": "红果热度是观看/互动/完播等加权综合值，不等于观看人数；2026 年 4 月起总榜不再区分真人剧与 AI 剧。",
@@ -2945,7 +3873,7 @@
     "source": "Short Drama Data",
     "source_url": "https://www.shortdramadata.com/zh/rankings/free/country/us",
     "market": "美国",
-    "updated_at": "2026-12-01T06:27:35.231Z",
+    "updated_at": "2026-12-01T06:51:29.136Z",
     "boards": [
       {
         "board": "iOS 免费榜",
@@ -3102,7 +4030,7 @@
   "streaming": {
     "source": "爱优腾芒周度冠军观测",
     "source_url": "https://news.qq.com/rain/a/20261130A07UHZ00",
-    "updated_at": "2026-12-01T06:27:39.651Z",
+    "updated_at": "2026-12-01T06:51:31.319Z",
     "as_of": "2026-W47（11/16–11/22）",
     "platforms": [
       {
@@ -3173,7 +4101,7 @@
   "adaptationIP": {
     "source": "网文热榜 · 起点 / 最新已确认开拍",
     "source_url": "https://www.dianyingjie.com.cn/2026/1123/413253.shtml",
-    "updated_at": "2026-12-01T06:27:39.651Z",
+    "updated_at": "2026-12-01T06:51:31.319Z",
     "as_of": "2026-11-30",
     "item": {
       "platform": "起点读书",
@@ -3190,7 +4118,7 @@
     "baidu": {
       "source": "百度热搜 · 电影榜",
       "source_url": "https://top.baidu.com/board?tab=movie",
-      "updated_at": "2026-12-01T06:27:39.829Z",
+      "updated_at": "2026-12-01T06:51:33.060Z",
       "boards": [
         {
           "type": "电影榜",
@@ -3275,86 +4203,86 @@
     "douyin": {
       "source": "抖音热点榜",
       "source_url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/",
-      "active_time": "2026-12-01 14:27:32",
-      "updated_at": "2026-12-01T06:27:39.903Z",
+      "active_time": "2026-12-01 14:49:59",
+      "updated_at": "2026-12-01T06:51:32.625Z",
       "total": 50,
       "film": [],
       "top": [
         {
           "rank": 1,
           "word": "金正恩抵达北京",
-          "heat": 12073594,
+          "heat": 12113647,
           "label": 1,
           "url": "https://www.douyin.com/search/%E9%87%91%E6%AD%A3%E6%81%A9%E6%8A%B5%E8%BE%BE%E5%8C%97%E4%BA%AC"
         },
         {
           "rank": 2,
-          "word": "让世界见识到中餐的厉害",
-          "heat": 11743227,
-          "label": 8,
-          "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3"
+          "word": "贾冰冷面一周揽九百万点赞",
+          "heat": 12095271,
+          "label": 1,
+          "url": "https://www.douyin.com/search/%E8%B4%BE%E5%86%B0%E5%86%B7%E9%9D%A2%E4%B8%80%E5%91%A8%E6%8F%BD%E4%B9%9D%E7%99%BE%E4%B8%87%E7%82%B9%E8%B5%9E"
         },
         {
           "rank": 3,
           "word": "前10月我国交通出行573.7亿人次",
-          "heat": 11664155,
+          "heat": 11528003,
           "label": 3,
           "url": "https://www.douyin.com/search/%E5%89%8D10%E6%9C%88%E6%88%91%E5%9B%BD%E4%BA%A4%E9%80%9A%E5%87%BA%E8%A1%8C573.7%E4%BA%BF%E4%BA%BA%E6%AC%A1"
         },
         {
           "rank": 4,
-          "word": "火箭110:105战胜湖人",
-          "heat": 11489055,
-          "label": 0,
-          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD110%3A105%E6%88%98%E8%83%9C%E6%B9%96%E4%BA%BA"
+          "word": "让世界见识到中餐的厉害",
+          "heat": 11459142,
+          "label": 8,
+          "url": "https://www.douyin.com/search/%E8%AE%A9%E4%B8%96%E7%95%8C%E8%A7%81%E8%AF%86%E5%88%B0%E4%B8%AD%E9%A4%90%E7%9A%84%E5%8E%89%E5%AE%B3"
         },
         {
           "rank": 5,
           "word": "丁俊晖击败卡特进16强",
-          "heat": 10536754,
+          "heat": 10539258,
           "label": 0,
           "url": "https://www.douyin.com/search/%E4%B8%81%E4%BF%8A%E6%99%96%E5%87%BB%E8%B4%A5%E5%8D%A1%E7%89%B9%E8%BF%9B16%E5%BC%BA"
         },
         {
           "rank": 6,
           "word": "等一场十二月的奇迹",
-          "heat": 10521019,
+          "heat": 10509375,
           "label": 3,
           "url": "https://www.douyin.com/search/%E7%AD%89%E4%B8%80%E5%9C%BA%E5%8D%81%E4%BA%8C%E6%9C%88%E7%9A%84%E5%A5%87%E8%BF%B9"
         },
         {
           "rank": 7,
           "word": "XLG官宣ZmjjKK加入",
-          "heat": 9403542,
+          "heat": 9327912,
           "label": 1,
           "url": "https://www.douyin.com/search/XLG%E5%AE%98%E5%AE%A3ZmjjKK%E5%8A%A0%E5%85%A5"
         },
         {
           "rank": 8,
           "word": "小米YU7GT官宣将涨价",
-          "heat": 9308713,
+          "heat": 9324834,
           "label": 0,
           "url": "https://www.douyin.com/search/%E5%B0%8F%E7%B1%B3YU7GT%E5%AE%98%E5%AE%A3%E5%B0%86%E6%B6%A8%E4%BB%B7"
         },
         {
           "rank": 9,
-          "word": "U17国足今晚迎战塞尔维亚",
-          "heat": 9280184,
+          "word": "火箭110:105战胜湖人",
+          "heat": 9323752,
           "label": 0,
-          "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E4%BB%8A%E6%99%9A%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
+          "url": "https://www.douyin.com/search/%E7%81%AB%E7%AE%AD110%3A105%E6%88%98%E8%83%9C%E6%B9%96%E4%BA%BA"
         },
         {
           "rank": 10,
-          "word": "2026年最后一个月来了",
-          "heat": 9207891,
+          "word": "U17国足今晚迎战塞尔维亚",
+          "heat": 9199368,
           "label": 0,
-          "url": "https://www.douyin.com/search/2026%E5%B9%B4%E6%9C%80%E5%90%8E%E4%B8%80%E4%B8%AA%E6%9C%88%E6%9D%A5%E4%BA%86"
+          "url": "https://www.douyin.com/search/U17%E5%9B%BD%E8%B6%B3%E4%BB%8A%E6%99%9A%E8%BF%8E%E6%88%98%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A"
         }
       ],
       "note": "抖音热度是平台自算分值，不等于播放量；影视词条按关键词筛选。"
     },
     "resonance": [],
-    "updated_at": "2026-12-01T06:27:39.903Z",
+    "updated_at": "2026-12-01T06:51:33.060Z",
     "note": "可直连的只是百度电影搜索热度、抖音热点与微博共振；爱优腾芒官方实时榜、猫眼实时想看、灯塔宣发工作台、艺恩全媒体营销指数、微博电影趋势 API 需账号或订阅，保留为 adapter 或公开入口观测。",
     "_cache": "fresh"
   },
@@ -3510,7 +4438,7 @@
       "电影",
       "珠穆朗玛：云中彼岸",
       "院线 · 猫眼专业版",
-      "75",
+      "74",
       "+2%"
     ],
     [
